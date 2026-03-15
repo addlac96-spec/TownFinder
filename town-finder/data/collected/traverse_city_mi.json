@@ -1,0 +1,144 @@
+{
+  "id": "traverse_city_mi",
+  "name": "Traverse City",
+  "state": "MI",
+  "county": "Grand Traverse County",
+  "lat": 44.7631,
+  "lon": -85.6206,
+  "population": 15678,
+  "elevation_ft": 597,
+  "region": "Great Lakes",
+  "description": "Michigan's Cherry Capital on Grand Traverse Bay, with a thriving wine country, walkable downtown, beaches, and excellent quality of life.",
+  "metro": {
+    "name": "Grand Rapids, MI",
+    "lat": 42.9634,
+    "lon": -85.6681,
+    "population": 198917,
+    "distance_miles": 135
+  },
+  "major_airport": {
+    "code": "TVC",
+    "name": "Cherry Capital Airport",
+    "lat": 44.7414,
+    "lon": -85.5822,
+    "distance_miles": 2
+  },
+  "static_data": {
+    "crime_score": 7.5,
+    "school_score": 8.2,
+    "real_estate_score": 6.0,
+    "median_home_price": 420000
+  },
+  "collected": {
+    "crime": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.2,
+      "raw": {
+        "score": 8.2,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 4.94,
+      "raw": {
+        "airport_code": "TVC",
+        "airport_name": "Cherry Capital Airport",
+        "airport_distance_miles": 2,
+        "airport_score": 10.0,
+        "metro_name": "Grand Rapids, MI",
+        "metro_population": 198917,
+        "metro_distance_miles": 135,
+        "metro_score": 1.56,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 9.0,
+      "raw": {
+        "population": 15678,
+        "elevation_ft": 597,
+        "region": "Great Lakes",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.23,
+      "raw": {
+        "avg_summer_high_f": 76.7,
+        "avg_winter_low_f": 21.2,
+        "annual_snowfall_inches": 22.9,
+        "annual_sunshine_hours": 2865,
+        "annual_precip_days": 141,
+        "fall_temp_swing_f": 12.1
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 6.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 5.01,
+      "raw": {
+        "median_home_value": 424590,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 9.47,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 2.85,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 0,
+        "downtown_amenities": 88,
+        "natural_features": 52,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 0,
+          "downtown": 10,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

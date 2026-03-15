@@ -1,0 +1,179 @@
+{
+  "id": "lewisburg_wv",
+  "name": "Lewisburg",
+  "state": "WV",
+  "county": "Greenbrier County",
+  "lat": 37.8018,
+  "lon": -80.4451,
+  "population": 3831,
+  "elevation_ft": 2300,
+  "region": "Shenandoah / Blue Ridge",
+  "description": "Lewisburg is consistently voted one of the best small towns in America, and it earns every accolade — a beautifully preserved antebellum streetscape, a vibrant arts community, world-class restaurants, and a warm, welcoming civic culture make it extraordinary for a town of fewer than 4,000 people. The Carnegie Hall arts center and the Greenbrier Valley Theatre anchor a cultural scene that draws visitors from across the region, while the nearby Greenbrier Resort (with its famous bunker) adds a note of Gilded Age grandeur. The surrounding Greenbrier River Valley is one of the most beautiful in the Appalachians, with excellent trout fishing, hiking, and the 77-mile Greenbrier River Trail rail-trail for cyclists. West Virginia's low cost of living, combined with Lewisburg's exceptional quality of life, makes it one of the best value-for-lifestyle propositions in the country. The Greenbrier Valley Airport provides the only direct commercial air access in the area.",
+  "metro": {
+    "name": "Beckley, WV",
+    "lat": 37.7782,
+    "lon": -81.1882,
+    "population": 16288,
+    "distance_miles": 47
+  },
+  "major_airport": {
+    "code": "LWB",
+    "name": "Greenbrier Valley Airport",
+    "lat": 37.8583,
+    "lon": -80.3994,
+    "distance_miles": 5
+  },
+  "static_data": {
+    "crime_score": 8.5,
+    "school_score": 7.0,
+    "real_estate_score": 9.2,
+    "median_home_price": 195000
+  },
+  "culture_tags": [
+    "Historic",
+    "Arts",
+    "Small town excellence",
+    "Affordable",
+    "Greenbrier Valley"
+  ],
+  "collected": {
+    "crime": {
+      "score": 8.5,
+      "raw": {
+        "score": 8.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.0,
+      "raw": {
+        "score": 7.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 7.6,
+      "raw": {
+        "airport_code": "LWB",
+        "airport_name": "Greenbrier Valley Airport",
+        "airport_distance_miles": 5,
+        "airport_score": 10.0,
+        "metro_name": "Beckley, WV",
+        "metro_population": 16288,
+        "metro_distance_miles": 47,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 3831,
+        "elevation_ft": 2300,
+        "region": "Shenandoah / Blue Ridge",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.21,
+      "raw": {
+        "avg_summer_high_f": 80.8,
+        "avg_winter_low_f": 26.5,
+        "annual_snowfall_inches": 7.3,
+        "annual_sunshine_hours": 3154,
+        "annual_precip_days": 133,
+        "fall_temp_swing_f": 20.1
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 7.23,
+      "raw": {
+        "median_home_value": 288702,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 4.4,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 2,
+          "dining": 2,
+          "services": 0,
+          "recreation": 4,
+          "transit": 0
+        },
+        "within_10min_walk": {
+          "daily_needs": 2,
+          "dining": 2,
+          "services": 1,
+          "recreation": 8,
+          "transit": 0
+        },
+        "within_20min_walk": {
+          "daily_needs": 4,
+          "dining": 5,
+          "services": 1,
+          "recreation": 9,
+          "transit": 0
+        },
+        "category_scores": {
+          "daily_needs": 5.0,
+          "dining": 2.0,
+          "services": 4.0,
+          "recreation": 8.7,
+          "transit": 1.0
+        },
+        "total_nodes_found": 19
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 6.45,
+      "raw": {
+        "historic_sites": 8,
+        "tourism_attractions": 34,
+        "parks_nature": 63,
+        "restaurants": 0,
+        "downtown_amenities": 10,
+        "natural_features": 241,
+        "sports_recreation": 120,
+        "component_scores": {
+          "historic": 5,
+          "tourism": 8.5,
+          "parks": 10,
+          "restaurants": 0,
+          "downtown": 5,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

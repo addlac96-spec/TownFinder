@@ -1,0 +1,151 @@
+{
+  "id": "christiansburg_va",
+  "name": "Christiansburg",
+  "state": "VA",
+  "county": "Montgomery County",
+  "lat": 37.1298,
+  "lon": -80.4087,
+  "population": 22051,
+  "elevation_ft": 2090,
+  "region": "Southwest Virginia / Appalachian",
+  "description": "Christiansburg is a small city in the New River Valley, adjacent to Blacksburg and Virginia Tech, which gives it access to the intellectual and cultural energy of a major university without being fully absorbed by it. It sits on a plateau at over 2,000 feet, with the Blue Ridge to the east, Appalachian ridges to the west, and the beautiful New River winding through the valley below. The Huckleberry Trail connects Christiansburg to Blacksburg for cyclists, and Claytor Lake State Park, Jefferson National Forest, and the Appalachian Trail are all within an easy drive. Montgomery County schools are some of the strongest in rural Virginia, benefiting from the educational culture of the university community. Roanoke's full amenities — including a regional hospital system and airport — are just 25 miles west.",
+  "metro": {
+    "name": "Roanoke, VA",
+    "lat": 37.271,
+    "lon": -79.9414,
+    "population": 100011,
+    "distance_miles": 25
+  },
+  "major_airport": {
+    "code": "ROA",
+    "name": "Roanoke-Blacksburg Regional Airport",
+    "lat": 37.3255,
+    "lon": -79.9754,
+    "distance_miles": 25
+  },
+  "static_data": {
+    "crime_score": 7.0,
+    "school_score": 7.8,
+    "real_estate_score": 8.0,
+    "median_home_price": 260000
+  },
+  "culture_tags": [
+    "University adjacent",
+    "Mountain access",
+    "Outdoor recreation",
+    "Good schools",
+    "Affordable"
+  ],
+  "collected": {
+    "crime": {
+      "score": 7.0,
+      "raw": {
+        "score": 7.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.8,
+      "raw": {
+        "score": 7.8,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 7.2,
+      "raw": {
+        "airport_code": "ROA",
+        "airport_name": "Roanoke-Blacksburg Regional Airport",
+        "airport_distance_miles": 25,
+        "airport_score": 9.0,
+        "metro_name": "Roanoke, VA",
+        "metro_population": 100011,
+        "metro_distance_miles": 25,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 7.8,
+      "raw": {
+        "population": 22051,
+        "elevation_ft": 2090,
+        "region": "Southwest Virginia / Appalachian",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.67,
+      "raw": {
+        "avg_summer_high_f": 83.3,
+        "avg_winter_low_f": 29.2,
+        "annual_snowfall_inches": 5.3,
+        "annual_sunshine_hours": 3295,
+        "annual_precip_days": 119,
+        "fall_temp_swing_f": 19.9
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 6.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 7.09,
+      "raw": {
+        "median_home_value": 295637,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 4.95,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 257,
+        "restaurants": 82,
+        "downtown_amenities": 7,
+        "natural_features": 221,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 10,
+          "restaurants": 8,
+          "downtown": 3,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

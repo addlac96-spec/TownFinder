@@ -1,0 +1,179 @@
+{
+  "id": "cooperstown_ny",
+  "name": "Cooperstown",
+  "state": "NY",
+  "county": "Otsego County",
+  "lat": 42.7001,
+  "lon": -74.9243,
+  "population": 1983,
+  "elevation_ft": 1267,
+  "region": "Upstate New York",
+  "description": "Cooperstown is one of the most beautifully situated and best-preserved small towns in the American Northeast — a 19th-century village on the southern tip of Otsego Lake (the 'Glimmerglass' of James Fenimore Cooper's Leatherstocking Tales) with a remarkably intact streetscape of Victorian and Federal architecture. The National Baseball Hall of Fame brings visitors from across the country, but the town's charms extend far beyond baseball: the Fenimore Art Museum holds a world-class collection of American folk and landscape art, and the Glimmerglass Festival is one of the finest regional opera companies in America. The Otsego Lake shoreline, covered bridge at Fly Creek, and surrounding Catskill foothills provide excellent outdoor recreation. It's a remarkably safe, quiet community with an educated, civic-minded population and strong public schools. Housing prices are moderate relative to most New York destinations, particularly considering the quality of life.",
+  "metro": {
+    "name": "Oneonta, NY",
+    "lat": 42.4534,
+    "lon": -75.0637,
+    "population": 13578,
+    "distance_miles": 22
+  },
+  "major_airport": {
+    "code": "ALB",
+    "name": "Albany International Airport",
+    "lat": 42.7483,
+    "lon": -73.8017,
+    "distance_miles": 63
+  },
+  "static_data": {
+    "crime_score": 9.0,
+    "school_score": 8.5,
+    "real_estate_score": 6.5,
+    "median_home_price": 350000
+  },
+  "culture_tags": [
+    "Historic",
+    "Baseball Hall of Fame",
+    "Arts",
+    "Lakeside",
+    "Small town character"
+  ],
+  "collected": {
+    "crime": {
+      "score": 9.0,
+      "raw": {
+        "score": 9.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.5,
+      "raw": {
+        "score": 8.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 4.5,
+      "raw": {
+        "airport_code": "ALB",
+        "airport_name": "Albany International Airport",
+        "airport_distance_miles": 63,
+        "airport_score": 4.5,
+        "metro_name": "Oneonta, NY",
+        "metro_population": 13578,
+        "metro_distance_miles": 22,
+        "metro_score": 4.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 8.1,
+      "raw": {
+        "population": 1983,
+        "elevation_ft": 1267,
+        "region": "Upstate New York",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.86,
+      "raw": {
+        "avg_summer_high_f": 75.5,
+        "avg_winter_low_f": 17.4,
+        "annual_snowfall_inches": 26.2,
+        "annual_sunshine_hours": 2803,
+        "annual_precip_days": 161,
+        "fall_temp_swing_f": 15.3
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 5.79,
+      "raw": {
+        "median_home_value": 365723,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 3.34,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 0,
+          "dining": 0,
+          "services": 4,
+          "recreation": 4,
+          "transit": 0
+        },
+        "within_10min_walk": {
+          "daily_needs": 0,
+          "dining": 2,
+          "services": 5,
+          "recreation": 4,
+          "transit": 0
+        },
+        "within_20min_walk": {
+          "daily_needs": 2,
+          "dining": 2,
+          "services": 6,
+          "recreation": 5,
+          "transit": 0
+        },
+        "category_scores": {
+          "daily_needs": 0.0,
+          "dining": 2.0,
+          "services": 8.3,
+          "recreation": 7.5,
+          "transit": 1.0
+        },
+        "total_nodes_found": 15
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 6.45,
+      "raw": {
+        "historic_sites": 42,
+        "tourism_attractions": 0,
+        "parks_nature": 175,
+        "restaurants": 8,
+        "downtown_amenities": 5,
+        "natural_features": 200,
+        "sports_recreation": 521,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 1,
+          "parks": 10,
+          "restaurants": 3,
+          "downtown": 3,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

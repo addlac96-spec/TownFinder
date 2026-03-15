@@ -1,0 +1,144 @@
+{
+  "id": "banner_elk_nc",
+  "name": "Banner Elk",
+  "state": "NC",
+  "county": "Avery County",
+  "lat": 36.1618,
+  "lon": -81.8707,
+  "population": 1087,
+  "elevation_ft": 3739,
+  "region": "Blue Ridge / Southern Appalachian",
+  "description": "High-elevation mountain community near Beech and Sugar mountains, with ski resorts, Lees-McRae College, and some of NC's best fall foliage.",
+  "metro": {
+    "name": "Boone, NC",
+    "lat": 36.2168,
+    "lon": -81.6746,
+    "population": 19205,
+    "distance_miles": 15
+  },
+  "major_airport": {
+    "code": "CLT",
+    "name": "Charlotte Douglas International",
+    "lat": 35.2144,
+    "lon": -80.9473,
+    "distance_miles": 115
+  },
+  "static_data": {
+    "crime_score": 9.0,
+    "school_score": 7.0,
+    "real_estate_score": 6.5,
+    "median_home_price": 370000
+  },
+  "collected": {
+    "crime": {
+      "score": 9.0,
+      "raw": {
+        "score": 9.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.0,
+      "raw": {
+        "score": 7.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 3.08,
+      "raw": {
+        "airport_code": "CLT",
+        "airport_name": "Charlotte Douglas International",
+        "airport_distance_miles": 115,
+        "airport_score": 0.95,
+        "metro_name": "Boone, NC",
+        "metro_population": 19205,
+        "metro_distance_miles": 15,
+        "metro_score": 4.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 8.3,
+      "raw": {
+        "population": 1087,
+        "elevation_ft": 3739,
+        "region": "Blue Ridge / Southern Appalachian",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.66,
+      "raw": {
+        "avg_summer_high_f": 74.8,
+        "avg_winter_low_f": 27.1,
+        "annual_snowfall_inches": 8.6,
+        "annual_sunshine_hours": 3288,
+        "annual_precip_days": 164,
+        "fall_temp_swing_f": 16.2
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 3.32,
+      "raw": {
+        "median_home_value": 568384,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 2.2,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 3.15,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 283,
+        "parks_nature": 0,
+        "restaurants": 0,
+        "downtown_amenities": 6,
+        "natural_features": 0,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 10,
+          "parks": 2,
+          "restaurants": 0,
+          "downtown": 3,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

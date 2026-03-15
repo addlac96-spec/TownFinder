@@ -1,0 +1,179 @@
+{
+  "id": "peterborough_nh",
+  "name": "Peterborough",
+  "state": "NH",
+  "county": "Hillsborough County",
+  "lat": 42.8734,
+  "lon": -71.9537,
+  "population": 6418,
+  "elevation_ft": 744,
+  "region": "New England Foothills",
+  "description": "Peterborough is the small New Hampshire town that inspired Thornton Wilder's 'Our Town,' and it retains the character that made it famous — a genuine, unselfconscious New England community with deep roots and a strong sense of itself. The MacDowell Colony (now MacDowell), America's oldest artists' retreat, has been operating in the surrounding forest since 1907, and alumni include Aaron Copland, Willa Cather, Leonard Bernstein, and dozens of Pulitzer Prize winners, giving the town an extraordinary artistic legacy. The Contoocook River runs through town, and Mount Monadnock is just 8 miles away, making outdoor recreation excellent. Peterborough's Main Street has a high-quality collection of independent shops, restaurants, and the beloved Toadstool Bookshop. It has one of the lowest crime rates of any town in this guide and an exceptionally engaged, educated community.",
+  "metro": {
+    "name": "Manchester, NH",
+    "lat": 42.9956,
+    "lon": -71.4548,
+    "population": 115644,
+    "distance_miles": 30
+  },
+  "major_airport": {
+    "code": "MHT",
+    "name": "Manchester-Boston Regional Airport",
+    "lat": 42.9326,
+    "lon": -71.4357,
+    "distance_miles": 30
+  },
+  "static_data": {
+    "crime_score": 9.2,
+    "school_score": 9.0,
+    "real_estate_score": 6.5,
+    "median_home_price": 385000
+  },
+  "culture_tags": [
+    "Arts",
+    "Literary heritage",
+    "Small town character",
+    "Outdoor recreation",
+    "Historic"
+  ],
+  "collected": {
+    "crime": {
+      "score": 9.2,
+      "raw": {
+        "score": 9.2,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 9.0,
+      "raw": {
+        "score": 9.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 8.4,
+      "raw": {
+        "airport_code": "MHT",
+        "airport_name": "Manchester-Boston Regional Airport",
+        "airport_distance_miles": 30,
+        "airport_score": 9.0,
+        "metro_name": "Manchester, NH",
+        "metro_population": 115644,
+        "metro_distance_miles": 30,
+        "metro_score": 8.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10.0,
+      "raw": {
+        "population": 6418,
+        "elevation_ft": 744,
+        "region": "New England Foothills",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.06,
+      "raw": {
+        "avg_summer_high_f": 77.8,
+        "avg_winter_low_f": 18.1,
+        "annual_snowfall_inches": 24.6,
+        "annual_sunshine_hours": 3052,
+        "annual_precip_days": 126,
+        "fall_temp_swing_f": 15.2
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 6.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 4.59,
+      "raw": {
+        "median_home_value": 455457,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 6.65,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 1,
+          "dining": 2,
+          "services": 0,
+          "recreation": 3,
+          "transit": 0
+        },
+        "within_10min_walk": {
+          "daily_needs": 4,
+          "dining": 11,
+          "services": 5,
+          "recreation": 5,
+          "transit": 0
+        },
+        "within_20min_walk": {
+          "daily_needs": 4,
+          "dining": 11,
+          "services": 5,
+          "recreation": 6,
+          "transit": 0
+        },
+        "category_scores": {
+          "daily_needs": 6.3,
+          "dining": 6.2,
+          "services": 8.3,
+          "recreation": 7.8,
+          "transit": 1.0
+        },
+        "total_nodes_found": 27
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 5.55,
+      "raw": {
+        "historic_sites": 311,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 23,
+        "downtown_amenities": 18,
+        "natural_features": 716,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 5,
+          "downtown": 7,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "id": "new_paltz_ny",
+  "name": "New Paltz",
+  "state": "NY",
+  "county": "Ulster County",
+  "lat": 41.7462,
+  "lon": -74.0887,
+  "population": 7107,
+  "elevation_ft": 197,
+  "region": "Upstate New York",
+  "description": "New Paltz is a small Hudson Valley college town (SUNY New Paltz) with an extraordinary historical legacy — Huguenot Street, established in 1678, is the oldest continuously inhabited street in the United States, with six original stone houses open for tours. The Shawangunk Ridge (the 'Gunks') immediately to the west is one of the world's premier rock climbing destinations and a spectacular hiking corridor, making New Paltz a genuine outdoor recreation hub. The town has an energetic, youthful character fed by the college, with a vibrant independent restaurant scene, farmers market, and community arts organizations. The Hudson River is five miles east, the Catskills are visible to the west, and both Woodstock and Kingston are within easy reach. New York City is reachable in about 90 minutes, making New Paltz an appealing base for remote workers who want genuine small-town living with great outdoor access.",
+  "metro": {
+    "name": "Poughkeepsie, NY",
+    "lat": 41.7004,
+    "lon": -73.9209,
+    "population": 30515,
+    "distance_miles": 12
+  },
+  "major_airport": {
+    "code": "SWF",
+    "name": "Stewart International Airport",
+    "lat": 41.5041,
+    "lon": -74.1048,
+    "distance_miles": 23
+  },
+  "static_data": {
+    "crime_score": 8.0,
+    "school_score": 8.2,
+    "real_estate_score": 5.2,
+    "median_home_price": 420000
+  },
+  "culture_tags": [
+    "College town",
+    "Rock climbing",
+    "Historic",
+    "Outdoor recreation",
+    "NYC accessible"
+  ],
+  "collected": {
+    "crime": {
+      "score": 8.0,
+      "raw": {
+        "score": 8.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.2,
+      "raw": {
+        "score": 8.2,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 6.3,
+      "raw": {
+        "airport_code": "SWF",
+        "airport_name": "Stewart International Airport",
+        "airport_distance_miles": 23,
+        "airport_score": 9.0,
+        "metro_name": "Poughkeepsie, NY",
+        "metro_population": 30515,
+        "metro_distance_miles": 12,
+        "metro_score": 4.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10.0,
+      "raw": {
+        "population": 7107,
+        "elevation_ft": 197,
+        "region": "Upstate New York",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.88,
+      "raw": {
+        "avg_summer_high_f": 81.5,
+        "avg_winter_low_f": 22.7,
+        "annual_snowfall_inches": 15.2,
+        "annual_sunshine_hours": 3044,
+        "annual_precip_days": 131,
+        "fall_temp_swing_f": 17.1
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 5.2,
+      "raw": {
+        "median_home_value": 420000,
+        "estimated": true
+      },
+      "source": "Pre-researched estimate (Zillow / Realtor.com)",
+      "error": "Zillow CSV not available; using bundled estimate"
+    },
+    "walkability": {
+      "score": 7.36,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 6,
+          "dining": 12,
+          "services": 1,
+          "recreation": 2,
+          "transit": 0
+        },
+        "within_10min_walk": {
+          "daily_needs": 11,
+          "dining": 13,
+          "services": 1,
+          "recreation": 7,
+          "transit": 1
+        },
+        "within_20min_walk": {
+          "daily_needs": 19,
+          "dining": 17,
+          "services": 1,
+          "recreation": 11,
+          "transit": 3
+        },
+        "category_scores": {
+          "daily_needs": 9.1,
+          "dining": 6.6,
+          "services": 4.0,
+          "recreation": 9.1,
+          "transit": 7.0
+        },
+        "total_nodes_found": 53
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 9.7,
+      "raw": {
+        "historic_sites": 300,
+        "tourism_attractions": 693,
+        "parks_nature": 1194,
+        "restaurants": 68,
+        "downtown_amenities": 60,
+        "natural_features": 413,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 10,
+          "parks": 10,
+          "restaurants": 8,
+          "downtown": 10,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

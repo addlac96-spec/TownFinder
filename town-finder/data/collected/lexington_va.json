@@ -1,0 +1,179 @@
+{
+  "id": "lexington_va",
+  "name": "Lexington",
+  "state": "VA",
+  "county": "Independent City",
+  "lat": 37.784,
+  "lon": -79.4428,
+  "population": 7000,
+  "elevation_ft": 1076,
+  "region": "Shenandoah / Blue Ridge",
+  "description": "Lexington is one of Virginia's most atmospheric small cities — a compact, walkable college town where VMI cadets in dress uniforms share the sidewalks with Washington & Lee University students and tourists exploring Civil War history. Stonewall Jackson lived here, Robert E. Lee is buried here, and the town's antebellum architecture has changed remarkably little. Set at the foot of the Blue Ridge Mountains in the upper Shenandoah Valley, Lexington is surrounded by George Washington and Jefferson National Forests, the Maury River gorge, and the Natural Bridge State Park just a short drive south. The small but lively downtown has excellent restaurants, independent bookshops, and a strong arts community punching far above the town's modest size. Daily life feels genuinely unhurried — it's a place where history is lived, not performed.",
+  "metro": {
+    "name": "Roanoke, VA",
+    "lat": 37.271,
+    "lon": -79.9414,
+    "population": 100011,
+    "distance_miles": 40
+  },
+  "major_airport": {
+    "code": "ROA",
+    "name": "Roanoke-Blacksburg Regional Airport",
+    "lat": 37.3255,
+    "lon": -79.9754,
+    "distance_miles": 42
+  },
+  "static_data": {
+    "crime_score": 8.8,
+    "school_score": 8.2,
+    "real_estate_score": 7.5,
+    "median_home_price": 295000
+  },
+  "culture_tags": [
+    "Historic",
+    "College town",
+    "Civil War",
+    "Mountain access",
+    "Walkable"
+  ],
+  "collected": {
+    "crime": {
+      "score": 8.8,
+      "raw": {
+        "score": 8.8,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.2,
+      "raw": {
+        "score": 8.2,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 8.0,
+      "raw": {
+        "airport_code": "ROA",
+        "airport_name": "Roanoke-Blacksburg Regional Airport",
+        "airport_distance_miles": 42,
+        "airport_score": 8.0,
+        "metro_name": "Roanoke, VA",
+        "metro_population": 100011,
+        "metro_distance_miles": 40,
+        "metro_score": 8.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 7000,
+        "elevation_ft": 1076,
+        "region": "Shenandoah / Blue Ridge",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.6,
+      "raw": {
+        "avg_summer_high_f": 85.1,
+        "avg_winter_low_f": 28.4,
+        "annual_snowfall_inches": 5.3,
+        "annual_sunshine_hours": 3313,
+        "annual_precip_days": 110,
+        "fall_temp_swing_f": 20.8
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 6.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 6.01,
+      "raw": {
+        "median_home_value": 349671,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 7.94,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 10,
+          "dining": 12,
+          "services": 1,
+          "recreation": 2,
+          "transit": 0
+        },
+        "within_10min_walk": {
+          "daily_needs": 12,
+          "dining": 15,
+          "services": 3,
+          "recreation": 9,
+          "transit": 0
+        },
+        "within_20min_walk": {
+          "daily_needs": 18,
+          "dining": 17,
+          "services": 6,
+          "recreation": 22,
+          "transit": 0
+        },
+        "category_scores": {
+          "daily_needs": 9.2,
+          "dining": 7.0,
+          "services": 7.0,
+          "recreation": 10.0,
+          "transit": 1.0
+        },
+        "total_nodes_found": 63
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 7.5,
+      "raw": {
+        "historic_sites": 46,
+        "tourism_attractions": 125,
+        "parks_nature": 95,
+        "restaurants": 0,
+        "downtown_amenities": 0,
+        "natural_features": 407,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 10,
+          "parks": 10,
+          "restaurants": 0,
+          "downtown": 0,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

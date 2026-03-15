@@ -1,0 +1,179 @@
+{
+  "id": "brevard_nc",
+  "name": "Brevard",
+  "state": "NC",
+  "county": "Transylvania County",
+  "lat": 35.2337,
+  "lon": -82.7343,
+  "population": 8248,
+  "elevation_ft": 2230,
+  "region": "Blue Ridge / Southern Appalachian",
+  "description": "Brevard calls itself the 'Land of Waterfalls,' and it earns the title — Transylvania County has more than 250 named waterfalls, many accessible by foot within minutes of downtown. The city is surrounded on nearly all sides by Pisgah National Forest, making it one of the most forest-immersed towns in the eastern United States, with mountain biking, hiking, and fly-fishing at a world-class level. Downtown Brevard has a lively arts and music scene, including the renowned Brevard Music Center which brings classical musicians from around the world each summer. The resident colony of white squirrels — a local legend — and a laid-back, outdoor-oriented culture give the town a distinctive, lovable character. It's close enough to Asheville (32 miles) to access urban amenities while retaining a fully independent, small-town feel.",
+  "metro": {
+    "name": "Asheville, NC",
+    "lat": 35.5951,
+    "lon": -82.5515,
+    "population": 94589,
+    "distance_miles": 32
+  },
+  "major_airport": {
+    "code": "AVL",
+    "name": "Asheville Regional Airport",
+    "lat": 35.4362,
+    "lon": -82.5418,
+    "distance_miles": 24
+  },
+  "static_data": {
+    "crime_score": 8.0,
+    "school_score": 7.5,
+    "real_estate_score": 7.2,
+    "median_home_price": 310000
+  },
+  "culture_tags": [
+    "Outdoor recreation",
+    "Arts",
+    "Music",
+    "National Forest",
+    "Waterfalls"
+  ],
+  "collected": {
+    "crime": {
+      "score": 8.0,
+      "raw": {
+        "score": 8.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 8.4,
+      "raw": {
+        "airport_code": "AVL",
+        "airport_name": "Asheville Regional Airport",
+        "airport_distance_miles": 24,
+        "airport_score": 9.0,
+        "metro_name": "Asheville, NC",
+        "metro_population": 94589,
+        "metro_distance_miles": 32,
+        "metro_score": 8.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 8248,
+        "elevation_ft": 2230,
+        "region": "Blue Ridge / Southern Appalachian",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 6.86,
+      "raw": {
+        "avg_summer_high_f": 81.1,
+        "avg_winter_low_f": 34.2,
+        "annual_snowfall_inches": 2.6,
+        "annual_sunshine_hours": 3284,
+        "annual_precip_days": 152,
+        "fall_temp_swing_f": 17.9
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 5.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 4.62,
+      "raw": {
+        "median_home_value": 453779,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 6.47,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 4,
+          "dining": 12,
+          "services": 2,
+          "recreation": 0,
+          "transit": 0
+        },
+        "within_10min_walk": {
+          "daily_needs": 5,
+          "dining": 14,
+          "services": 2,
+          "recreation": 3,
+          "transit": 0
+        },
+        "within_20min_walk": {
+          "daily_needs": 9,
+          "dining": 16,
+          "services": 2,
+          "recreation": 6,
+          "transit": 0
+        },
+        "category_scores": {
+          "daily_needs": 7.0,
+          "dining": 6.8,
+          "services": 5.5,
+          "recreation": 7.8,
+          "transit": 1.0
+        },
+        "total_nodes_found": 33
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 4.28,
+      "raw": {
+        "historic_sites": 93,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 42,
+        "downtown_amenities": 0,
+        "natural_features": 0,
+        "sports_recreation": 1271,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 6.5,
+          "downtown": 0,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

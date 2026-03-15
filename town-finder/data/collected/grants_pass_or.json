@@ -1,0 +1,144 @@
+{
+  "id": "grants_pass_or",
+  "name": "Grants Pass",
+  "state": "OR",
+  "county": "Josephine County",
+  "lat": 42.4388,
+  "lon": -123.3284,
+  "population": 38988,
+  "elevation_ft": 948,
+  "region": "Pacific Northwest",
+  "description": "Rogue River white-water hub with a mild Siskiyou Mountain climate, growing food and wine scene, and outdoor recreation — at an affordable price.",
+  "metro": {
+    "name": "Medford, OR",
+    "lat": 42.3265,
+    "lon": -122.8756,
+    "population": 83450,
+    "distance_miles": 28
+  },
+  "major_airport": {
+    "code": "MFR",
+    "name": "Rogue Valley International-Medford Airport",
+    "lat": 42.3742,
+    "lon": -122.8735,
+    "distance_miles": 29
+  },
+  "static_data": {
+    "crime_score": 5.8,
+    "school_score": 6.5,
+    "real_estate_score": 7.5,
+    "median_home_price": 285000
+  },
+  "collected": {
+    "crime": {
+      "score": 5.8,
+      "raw": {
+        "score": 5.8,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 6.5,
+      "raw": {
+        "score": 6.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 8.4,
+      "raw": {
+        "airport_code": "MFR",
+        "airport_name": "Rogue Valley International-Medford Airport",
+        "airport_distance_miles": 29,
+        "airport_score": 9.0,
+        "metro_name": "Medford, OR",
+        "metro_population": 83450,
+        "metro_distance_miles": 28,
+        "metro_score": 8.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 6.0,
+      "raw": {
+        "population": 38988,
+        "elevation_ft": 948,
+        "region": "Pacific Northwest",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.92,
+      "raw": {
+        "avg_summer_high_f": 88.8,
+        "avg_winter_low_f": 34.2,
+        "annual_snowfall_inches": 10.4,
+        "annual_sunshine_hours": 3446,
+        "annual_precip_days": 96,
+        "fall_temp_swing_f": 24.5
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 5.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 5.46,
+      "raw": {
+        "median_home_value": 390299,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 7.7,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 1.85,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 0,
+        "downtown_amenities": 0,
+        "natural_features": 186,
+        "sports_recreation": 606,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 0,
+          "downtown": 0,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "id": "keene_nh",
+  "name": "Keene",
+  "state": "NH",
+  "county": "Cheshire County",
+  "lat": 42.9334,
+  "lon": -72.2776,
+  "population": 23409,
+  "elevation_ft": 495,
+  "region": "New England Foothills",
+  "description": "Keene has one of the widest and most handsome Main Streets in New England, a broad avenue lined with 19th-century commercial buildings that leads to a classic central common. Keene State College anchors a young, educated population, and the city has a genuine civic pride that shows in its public art, active downtown association, and the annual Pumpkin Festival (which Keene held the world record for the most carved jack-o-lanterns displayed simultaneously). The surrounding Monadnock Region is New Hampshire's most visited hiking area — Mount Monadnock is the second most climbed mountain in the world — and the rivers and forests surrounding Keene offer excellent outdoor recreation year-round. Manchester and its airport are just 45 minutes east, and the Boston area is reachable in under two hours. It offers New Hampshire's advantage of no income tax and no sales tax.",
+  "metro": {
+    "name": "Manchester, NH",
+    "lat": 42.9956,
+    "lon": -71.4548,
+    "population": 115644,
+    "distance_miles": 45
+  },
+  "major_airport": {
+    "code": "MHT",
+    "name": "Manchester-Boston Regional Airport",
+    "lat": 42.9326,
+    "lon": -71.4357,
+    "distance_miles": 44
+  },
+  "static_data": {
+    "crime_score": 7.8,
+    "school_score": 8.0,
+    "real_estate_score": 7.0,
+    "median_home_price": 310000
+  },
+  "culture_tags": [
+    "Walkable",
+    "College town",
+    "Outdoor recreation",
+    "Historic",
+    "No income tax"
+  ],
+  "collected": {
+    "crime": {
+      "score": 7.8,
+      "raw": {
+        "score": 7.8,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.0,
+      "raw": {
+        "score": 8.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 8.0,
+      "raw": {
+        "airport_code": "MHT",
+        "airport_name": "Manchester-Boston Regional Airport",
+        "airport_distance_miles": 44,
+        "airport_score": 8.0,
+        "metro_name": "Manchester, NH",
+        "metro_population": 115644,
+        "metro_distance_miles": 45,
+        "metro_score": 8.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 7.5,
+      "raw": {
+        "population": 23409,
+        "elevation_ft": 495,
+        "region": "New England Foothills",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.54,
+      "raw": {
+        "avg_summer_high_f": 80.2,
+        "avg_winter_low_f": 19.7,
+        "annual_snowfall_inches": 21.7,
+        "annual_sunshine_hours": 3025,
+        "annual_precip_days": 131,
+        "fall_temp_swing_f": 15.9
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 6.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 6.31,
+      "raw": {
+        "median_home_value": 334720,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 8.84,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 9,
+          "dining": 15,
+          "services": 3,
+          "recreation": 4,
+          "transit": 8
+        },
+        "within_10min_walk": {
+          "daily_needs": 21,
+          "dining": 22,
+          "services": 3,
+          "recreation": 8,
+          "transit": 12
+        },
+        "within_20min_walk": {
+          "daily_needs": 27,
+          "dining": 22,
+          "services": 4,
+          "recreation": 17,
+          "transit": 23
+        },
+        "category_scores": {
+          "daily_needs": 10.0,
+          "dining": 7.9,
+          "services": 7.0,
+          "recreation": 9.7,
+          "transit": 10.0
+        },
+        "total_nodes_found": 95
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 8.5,
+      "raw": {
+        "historic_sites": 108,
+        "tourism_attractions": 169,
+        "parks_nature": 871,
+        "restaurants": 0,
+        "downtown_amenities": 58,
+        "natural_features": 703,
+        "sports_recreation": 735,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 10,
+          "parks": 10,
+          "restaurants": 0,
+          "downtown": 10,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "walla_walla_wa",
+  "name": "Walla Walla",
+  "state": "WA",
+  "county": "Walla Walla County",
+  "lat": 46.0646,
+  "lon": -118.343,
+  "population": 33799,
+  "elevation_ft": 949,
+  "region": "Pacific Northwest",
+  "description": "Washington's wine country gem, with over 100 wineries, Whitman College, a walkable historic downtown, and a mild Blue Mountains backdrop.",
+  "metro": {
+    "name": "Walla Walla",
+    "lat": 46.0646,
+    "lon": -118.343,
+    "population": 33799,
+    "distance_miles": 0
+  },
+  "major_airport": {
+    "code": "ALW",
+    "name": "Walla Walla Regional Airport",
+    "lat": 46.0949,
+    "lon": -118.2887,
+    "distance_miles": 4
+  },
+  "static_data": {
+    "crime_score": 6.8,
+    "school_score": 7.5,
+    "real_estate_score": 7.5,
+    "median_home_price": 295000
+  },
+  "collected": {
+    "crime": {
+      "score": 6.8,
+      "raw": {
+        "score": 6.8,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 5.8,
+      "raw": {
+        "airport_code": "ALW",
+        "airport_name": "Walla Walla Regional Airport",
+        "airport_distance_miles": 4,
+        "airport_score": 10.0,
+        "metro_name": "Walla Walla",
+        "metro_population": 33799,
+        "metro_distance_miles": 0.0,
+        "metro_score": 3.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 7.5,
+      "raw": {
+        "population": 33799,
+        "elevation_ft": 949,
+        "region": "Pacific Northwest",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.25,
+      "raw": {
+        "avg_summer_high_f": 87.6,
+        "avg_winter_low_f": 31.3,
+        "annual_snowfall_inches": 6.9,
+        "annual_sunshine_hours": 3338,
+        "annual_precip_days": 95,
+        "fall_temp_swing_f": 18.1
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 5.32,
+      "raw": {
+        "median_home_value": 400990,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 3.55,
+      "raw": {
+        "historic_sites": 17,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 0,
+        "downtown_amenities": 52,
+        "natural_features": 0,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 7,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 0,
+          "downtown": 10,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

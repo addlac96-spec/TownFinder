@@ -1,0 +1,144 @@
+{
+  "id": "whitefish_mt",
+  "name": "Whitefish",
+  "state": "MT",
+  "county": "Flathead County",
+  "lat": 48.4115,
+  "lon": -114.3365,
+  "population": 8317,
+  "elevation_ft": 3028,
+  "region": "Montana / Northern Rockies",
+  "description": "Gateway to Glacier National Park with world-class skiing, a vibrant downtown, Whitefish Lake, and a growing arts and culinary scene.",
+  "metro": {
+    "name": "Kalispell, MT",
+    "lat": 48.196,
+    "lon": -114.312,
+    "population": 26064,
+    "distance_miles": 14
+  },
+  "major_airport": {
+    "code": "FCA",
+    "name": "Glacier Park International Airport",
+    "lat": 48.3105,
+    "lon": -114.2559,
+    "distance_miles": 12
+  },
+  "static_data": {
+    "crime_score": 8.5,
+    "school_score": 8.2,
+    "real_estate_score": 3.5,
+    "median_home_price": 690000
+  },
+  "collected": {
+    "crime": {
+      "score": 8.5,
+      "raw": {
+        "score": 8.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.2,
+      "raw": {
+        "score": 8.2,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 6.7,
+      "raw": {
+        "airport_code": "FCA",
+        "airport_name": "Glacier Park International Airport",
+        "airport_distance_miles": 12,
+        "airport_score": 10.0,
+        "metro_name": "Kalispell, MT",
+        "metro_population": 26064,
+        "metro_distance_miles": 14,
+        "metro_score": 4.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 8317,
+        "elevation_ft": 3028,
+        "region": "Montana / Northern Rockies",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.11,
+      "raw": {
+        "avg_summer_high_f": 75.9,
+        "avg_winter_low_f": 17.6,
+        "annual_snowfall_inches": 21.7,
+        "annual_sunshine_hours": 3264,
+        "annual_precip_days": 111,
+        "fall_temp_swing_f": 17.4
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 1.55,
+      "raw": {
+        "median_home_value": 834744,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 2.9,
+      "raw": {
+        "historic_sites": 8,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 0,
+        "downtown_amenities": 30,
+        "natural_features": 0,
+        "sports_recreation": 208,
+        "component_scores": {
+          "historic": 5,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 0,
+          "downtown": 8.5,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

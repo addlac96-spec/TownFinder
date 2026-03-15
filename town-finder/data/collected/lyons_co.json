@@ -1,0 +1,151 @@
+{
+  "id": "lyons_co",
+  "name": "Lyons",
+  "state": "CO",
+  "county": "Boulder County",
+  "lat": 40.2246,
+  "lon": -105.2716,
+  "population": 2222,
+  "elevation_ft": 5374,
+  "region": "Colorado Front Range",
+  "description": "Lyons is a tiny, spirited mountain town at the confluence of the North and South St. Vrain rivers, where the flatirons and red rock canyons of the Front Range give way to genuine Rockies terrain. It's beloved among Boulder County's outdoor community for its extraordinary outdoor access — world-class rock climbing at Eldorado Canyon, trout fishing, mountain biking, and hiking are all within minutes of Main Street. The town hosts RockyGrass bluegrass festival each July and Planet Bluegrass events throughout the year, giving it a music culture far outsized for its 2,200 residents. Main Street has a genuine, unpretentious character with local restaurants, an independent music store, and strong community pride. Boulder is just 18 miles south, and the town benefits from being in the Boulder Valley School District without paying Boulder housing prices.",
+  "metro": {
+    "name": "Boulder, CO",
+    "lat": 40.015,
+    "lon": -105.2705,
+    "population": 105112,
+    "distance_miles": 18
+  },
+  "major_airport": {
+    "code": "DEN",
+    "name": "Denver International Airport",
+    "lat": 39.8561,
+    "lon": -104.6737,
+    "distance_miles": 50
+  },
+  "static_data": {
+    "crime_score": 9.0,
+    "school_score": 8.8,
+    "real_estate_score": 5.0,
+    "median_home_price": 540000
+  },
+  "culture_tags": [
+    "Outdoor recreation",
+    "Music festivals",
+    "Rock climbing",
+    "Boulder adjacent",
+    "Small town"
+  ],
+  "collected": {
+    "crime": {
+      "score": 9.0,
+      "raw": {
+        "score": 9.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.8,
+      "raw": {
+        "score": 8.8,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 6.2,
+      "raw": {
+        "airport_code": "DEN",
+        "airport_name": "Denver International Airport",
+        "airport_distance_miles": 50,
+        "airport_score": 6.5,
+        "metro_name": "Boulder, CO",
+        "metro_population": 105112,
+        "metro_distance_miles": 18,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 8.5,
+      "raw": {
+        "population": 2222,
+        "elevation_ft": 5374,
+        "region": "Colorado Front Range",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.8,
+      "raw": {
+        "avg_summer_high_f": 83.1,
+        "avg_winter_low_f": 18.9,
+        "annual_snowfall_inches": 21.2,
+        "annual_sunshine_hours": 3755,
+        "annual_precip_days": 82,
+        "fall_temp_swing_f": 24.3
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 6.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 1.88,
+      "raw": {
+        "median_home_value": 735717,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 2.0,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 11,
+        "downtown_amenities": 10,
+        "natural_features": 0,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 3,
+          "downtown": 5,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

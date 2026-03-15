@@ -1,0 +1,151 @@
+{
+  "id": "shepherdstown_wv",
+  "name": "Shepherdstown",
+  "state": "WV",
+  "county": "Jefferson County",
+  "lat": 39.4318,
+  "lon": -77.8627,
+  "population": 1734,
+  "elevation_ft": 507,
+  "region": "Shenandoah / Blue Ridge",
+  "description": "Shepherdstown is West Virginia's oldest town, founded in 1762, and one of the most appealing small communities anywhere in the Appalachian region — a walkable historic district with Shepherd University at its center, independent restaurants and bookshops, and a lively intellectual and artistic culture. Its location on the Potomac River near Harpers Ferry National Historical Park puts it at the center of Civil War history and Appalachian Trail hiking; the trail crosses the Potomac just miles away. The town has attracted an educated, civic-minded community that supports an independent theater, art galleries, and one of the finest small-town dining scenes in West Virginia. Washington DC is less than an hour away by car, making Shepherdstown viable for remote workers or occasional commuters. Despite its cultural richness, home prices remain relatively affordable compared to nearby Northern Virginia communities.",
+  "metro": {
+    "name": "Hagerstown, MD",
+    "lat": 39.6418,
+    "lon": -77.7199,
+    "population": 44215,
+    "distance_miles": 16
+  },
+  "major_airport": {
+    "code": "IAD",
+    "name": "Washington Dulles International",
+    "lat": 38.9531,
+    "lon": -77.4565,
+    "distance_miles": 56
+  },
+  "static_data": {
+    "crime_score": 8.8,
+    "school_score": 8.0,
+    "real_estate_score": 7.8,
+    "median_home_price": 340000
+  },
+  "culture_tags": [
+    "Historic",
+    "College town",
+    "Arts",
+    "Appalachian Trail",
+    "DC accessible"
+  ],
+  "collected": {
+    "crime": {
+      "score": 8.8,
+      "raw": {
+        "score": 8.8,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.0,
+      "raw": {
+        "score": 8.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 5.3,
+      "raw": {
+        "airport_code": "IAD",
+        "airport_name": "Washington Dulles International",
+        "airport_distance_miles": 56,
+        "airport_score": 6.5,
+        "metro_name": "Hagerstown, MD",
+        "metro_population": 44215,
+        "metro_distance_miles": 16,
+        "metro_score": 4.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 8.0,
+      "raw": {
+        "population": 1734,
+        "elevation_ft": 507,
+        "region": "Shenandoah / Blue Ridge",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.55,
+      "raw": {
+        "avg_summer_high_f": 86.5,
+        "avg_winter_low_f": 28.9,
+        "annual_snowfall_inches": 6.8,
+        "annual_sunshine_hours": 3122,
+        "annual_precip_days": 124,
+        "fall_temp_swing_f": 17.9
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 4.41,
+      "raw": {
+        "median_home_value": 469136,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 5.85,
+      "raw": {
+        "historic_sites": 320,
+        "tourism_attractions": 265,
+        "parks_nature": 0,
+        "restaurants": 19,
+        "downtown_amenities": 0,
+        "natural_features": 0,
+        "sports_recreation": 1818,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 10,
+          "parks": 2,
+          "restaurants": 5,
+          "downtown": 0,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

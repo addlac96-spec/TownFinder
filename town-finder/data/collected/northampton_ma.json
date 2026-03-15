@@ -1,0 +1,179 @@
+{
+  "id": "northampton_ma",
+  "name": "Northampton",
+  "state": "MA",
+  "county": "Hampshire County",
+  "lat": 42.3251,
+  "lon": -72.6412,
+  "population": 28549,
+  "elevation_ft": 130,
+  "region": "New England Foothills",
+  "description": "Northampton is one of the finest small cities in New England — a Pioneer Valley college town with Smith College at its heart, a nationally known arts and music scene, an extraordinary restaurant culture, and a progressive, welcoming community. Its walkable downtown on Main Street is consistently ranked among the best in America, with independent bookshops, theaters, cafes, galleries, and specialty food markets. The Connecticut River valley surrounding Northampton is fertile and beautiful, with Mt. Tom and the Holyoke Range providing hiking and skiing within minutes of downtown. The five-college consortium (Smith, Amherst, Hampshire, Mount Holyoke, and UMass) creates a cultural density remarkable for a metro area of its size. Springfield's airport and rail access to Boston and New York make it well-connected while remaining thoroughly small-town in character.",
+  "metro": {
+    "name": "Springfield, MA",
+    "lat": 42.1015,
+    "lon": -72.5898,
+    "population": 155929,
+    "distance_miles": 18
+  },
+  "major_airport": {
+    "code": "BDL",
+    "name": "Bradley International Airport",
+    "lat": 41.9389,
+    "lon": -72.6832,
+    "distance_miles": 37
+  },
+  "static_data": {
+    "crime_score": 7.0,
+    "school_score": 8.2,
+    "real_estate_score": 5.8,
+    "median_home_price": 420000
+  },
+  "culture_tags": [
+    "College town",
+    "Arts",
+    "Walkable",
+    "Pioneer Valley",
+    "Progressive community"
+  ],
+  "collected": {
+    "crime": {
+      "score": 7.0,
+      "raw": {
+        "score": 7.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.2,
+      "raw": {
+        "score": 8.2,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 6.8,
+      "raw": {
+        "airport_code": "BDL",
+        "airport_name": "Bradley International Airport",
+        "airport_distance_miles": 37,
+        "airport_score": 8.0,
+        "metro_name": "Springfield, MA",
+        "metro_population": 155929,
+        "metro_distance_miles": 18,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 7.5,
+      "raw": {
+        "population": 28549,
+        "elevation_ft": 130,
+        "region": "New England Foothills",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.83,
+      "raw": {
+        "avg_summer_high_f": 82.0,
+        "avg_winter_low_f": 22.0,
+        "annual_snowfall_inches": 14.0,
+        "annual_sunshine_hours": 3051,
+        "annual_precip_days": 128,
+        "fall_temp_swing_f": 17.2
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 6.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 4.41,
+      "raw": {
+        "median_home_value": 469120,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.39,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 0,
+          "dining": 0,
+          "services": 0,
+          "recreation": 2,
+          "transit": 0
+        },
+        "within_10min_walk": {
+          "daily_needs": 6,
+          "dining": 0,
+          "services": 1,
+          "recreation": 13,
+          "transit": 11
+        },
+        "within_20min_walk": {
+          "daily_needs": 23,
+          "dining": 46,
+          "services": 15,
+          "recreation": 34,
+          "transit": 48
+        },
+        "category_scores": {
+          "daily_needs": 7.4,
+          "dining": 0.0,
+          "services": 4.0,
+          "recreation": 10.0,
+          "transit": 10.0
+        },
+        "total_nodes_found": 174
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 8.2,
+      "raw": {
+        "historic_sites": 218,
+        "tourism_attractions": 388,
+        "parks_nature": 2081,
+        "restaurants": 119,
+        "downtown_amenities": 0,
+        "natural_features": 0,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 10,
+          "parks": 10,
+          "restaurants": 10,
+          "downtown": 0,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "steamboat_springs_co",
+  "name": "Steamboat Springs",
+  "state": "CO",
+  "county": "Routt County",
+  "lat": 40.485,
+  "lon": -106.8317,
+  "population": 13137,
+  "elevation_ft": 6728,
+  "region": "Colorado Mountain West",
+  "description": "Steamboat Springs is one of the most authentic ski towns in Colorado — a genuine Western ranch community that happened to develop world-class skiing, rather than a purpose-built resort. The main street and downtown retain a cowboy character that complements the ski culture, and year-round hot springs soaking at Strawberry Park Hot Springs is a beloved local ritual. The Yampa River runs through town and is one of the most important free-flowing rivers in Colorado, excellent for fishing and paddling. Champagne Powder® — Steamboat's trademarked light, dry snowfall — is legendary among skiers, and the mountain hosts some of the best tree skiing in the Rockies. The Yampa Valley Regional Airport gives Steamboat direct flights to major cities seasonally, and the community has a strong sense of place and outdoor identity.",
+  "metro": {
+    "name": "Denver, CO",
+    "lat": 39.7392,
+    "lon": -104.9903,
+    "population": 749144,
+    "distance_miles": 157
+  },
+  "major_airport": {
+    "code": "HDN",
+    "name": "Yampa Valley Regional Airport",
+    "lat": 40.4812,
+    "lon": -107.2177,
+    "distance_miles": 22
+  },
+  "static_data": {
+    "crime_score": 8.5,
+    "school_score": 8.5,
+    "real_estate_score": 3.0,
+    "median_home_price": 890000
+  },
+  "culture_tags": [
+    "Skiing",
+    "Cowboy culture",
+    "Hot springs",
+    "Outdoor recreation",
+    "Western character"
+  ],
+  "collected": {
+    "crime": {
+      "score": 8.5,
+      "raw": {
+        "score": 8.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.5,
+      "raw": {
+        "score": 8.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 4.37,
+      "raw": {
+        "airport_code": "HDN",
+        "airport_name": "Yampa Valley Regional Airport",
+        "airport_distance_miles": 22,
+        "airport_score": 9.0,
+        "metro_name": "Denver, CO",
+        "metro_population": 749144,
+        "metro_distance_miles": 157,
+        "metro_score": 1.29,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 9.5,
+      "raw": {
+        "population": 13137,
+        "elevation_ft": 6728,
+        "region": "Colorado Mountain West",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.52,
+      "raw": {
+        "avg_summer_high_f": 80.0,
+        "avg_winter_low_f": 13.0,
+        "annual_snowfall_inches": 47.0,
+        "annual_sunshine_hours": 3650,
+        "annual_precip_days": 110,
+        "fall_temp_swing_f": 24.3
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 7.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 0.72,
+      "raw": {
+        "median_home_value": 1281595,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 3.05,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 22,
+        "parks_nature": 0,
+        "restaurants": 0,
+        "downtown_amenities": 0,
+        "natural_features": 136,
+        "sports_recreation": 115,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 7,
+          "parks": 2,
+          "restaurants": 0,
+          "downtown": 0,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

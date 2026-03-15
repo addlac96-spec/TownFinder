@@ -1,0 +1,151 @@
+{
+  "id": "buena_vista_co",
+  "name": "Buena Vista",
+  "state": "CO",
+  "county": "Chaffee County",
+  "lat": 38.8433,
+  "lon": -106.1319,
+  "population": 3022,
+  "elevation_ft": 7965,
+  "region": "Colorado Mountain West",
+  "description": "Buena Vista is a small but mighty Colorado mountain town in the Collegiate Peaks region, where eight 14,000-foot mountains line the horizon to the west and the Arkansas River runs through town. It has been quietly becoming one of Colorado's most appealing small towns — a genuine community of outdoor enthusiasts, artists, and families who prioritize access to wilderness over urban amenities. Downtown BV (as locals call it) has an improving collection of restaurants, breweries, an independent cinema, and the Mt. Princeton Hot Springs an easy drive away for soaking after a long hike. The ArkAnglers fly shop and Ark Riders whitewater outfitters serve a world-class outdoor recreation economy. Salida is just 25 miles south, and Colorado Springs is 90 miles east — both reachable for urban needs.",
+  "metro": {
+    "name": "Colorado Springs, CO",
+    "lat": 38.8339,
+    "lon": -104.8214,
+    "population": 478961,
+    "distance_miles": 90
+  },
+  "major_airport": {
+    "code": "COS",
+    "name": "Colorado Springs Airport",
+    "lat": 38.8059,
+    "lon": -104.7007,
+    "distance_miles": 90
+  },
+  "static_data": {
+    "crime_score": 8.5,
+    "school_score": 7.5,
+    "real_estate_score": 6.5,
+    "median_home_price": 370000
+  },
+  "culture_tags": [
+    "14er access",
+    "Outdoor recreation",
+    "Small town",
+    "Whitewater",
+    "Mountain community"
+  ],
+  "collected": {
+    "crime": {
+      "score": 8.5,
+      "raw": {
+        "score": 8.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 4.0,
+      "raw": {
+        "airport_code": "COS",
+        "airport_name": "Colorado Springs Airport",
+        "airport_distance_miles": 90,
+        "airport_score": 2.5,
+        "metro_name": "Colorado Springs, CO",
+        "metro_population": 478961,
+        "metro_distance_miles": 90,
+        "metro_score": 5.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 3022,
+        "elevation_ft": 7965,
+        "region": "Colorado Mountain West",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.42,
+      "raw": {
+        "avg_summer_high_f": 78.3,
+        "avg_winter_low_f": 3.9,
+        "annual_snowfall_inches": 25.0,
+        "annual_sunshine_hours": 3997,
+        "annual_precip_days": 91,
+        "fall_temp_swing_f": 32.8
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 7.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 2.54,
+      "raw": {
+        "median_home_value": 646336,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 3.68,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 30,
+        "downtown_amenities": 29,
+        "natural_features": 201,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 6.5,
+          "downtown": 8.5,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

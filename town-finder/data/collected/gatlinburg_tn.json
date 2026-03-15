@@ -1,0 +1,151 @@
+{
+  "id": "gatlinburg_tn",
+  "name": "Gatlinburg",
+  "state": "TN",
+  "county": "Sevier County",
+  "lat": 35.7143,
+  "lon": -83.5129,
+  "population": 4085,
+  "elevation_ft": 1462,
+  "region": "Blue Ridge / Southern Appalachian",
+  "description": "Gatlinburg is the primary gateway town to Great Smoky Mountains National Park — the most visited national park in the United States — and sits in a dramatic narrow valley where the Little Pigeon River cuts through the mountains. Despite its heavy tourist traffic, Gatlinburg has a genuine community of longtime residents who take pride in its identity as a mountain town, and daily life in the residential neighborhoods away from Parkway is quiet and neighborly. The surrounding mountains offer world-class hiking, including the Alum Cave Bluffs trail, Clingmans Dome summit access, and hundreds of backcountry miles. Dollywood, one of the finest theme parks in America, is 8 miles away in Pigeon Forge. The real estate market has risen with tourism demand, but the town's natural setting is absolutely unmatched in the eastern United States.",
+  "metro": {
+    "name": "Knoxville, TN",
+    "lat": 35.9606,
+    "lon": -83.9207,
+    "population": 190740,
+    "distance_miles": 40
+  },
+  "major_airport": {
+    "code": "TYS",
+    "name": "McGhee Tyson Airport",
+    "lat": 35.8118,
+    "lon": -83.994,
+    "distance_miles": 40
+  },
+  "static_data": {
+    "crime_score": 7.2,
+    "school_score": 6.8,
+    "real_estate_score": 6.0,
+    "median_home_price": 395000
+  },
+  "culture_tags": [
+    "National Park gateway",
+    "Mountain access",
+    "Tourism economy",
+    "Outdoor recreation",
+    "Waterfall country"
+  ],
+  "collected": {
+    "crime": {
+      "score": 7.2,
+      "raw": {
+        "score": 7.2,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 6.8,
+      "raw": {
+        "score": 6.8,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 8.0,
+      "raw": {
+        "airport_code": "TYS",
+        "airport_name": "McGhee Tyson Airport",
+        "airport_distance_miles": 40,
+        "airport_score": 8.0,
+        "metro_name": "Knoxville, TN",
+        "metro_population": 190740,
+        "metro_distance_miles": 40,
+        "metro_score": 8.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 4085,
+        "elevation_ft": 1462,
+        "region": "Blue Ridge / Southern Appalachian",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.0,
+      "raw": {
+        "avg_summer_high_f": 84.5,
+        "avg_winter_low_f": 36.5,
+        "annual_snowfall_inches": 6.5,
+        "annual_sunshine_hours": 3306,
+        "annual_precip_days": 158,
+        "fall_temp_swing_f": 17.5
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 6.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 5.38,
+      "raw": {
+        "median_home_value": 396473,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 5.65,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 217,
+        "restaurants": 94,
+        "downtown_amenities": 56,
+        "natural_features": 550,
+        "sports_recreation": 563,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 10,
+          "restaurants": 8,
+          "downtown": 10,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

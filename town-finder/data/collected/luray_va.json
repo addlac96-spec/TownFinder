@@ -1,0 +1,179 @@
+{
+  "id": "luray_va",
+  "name": "Luray",
+  "state": "VA",
+  "county": "Page County",
+  "lat": 38.6654,
+  "lon": -78.458,
+  "population": 4975,
+  "elevation_ft": 869,
+  "region": "Shenandoah / Blue Ridge",
+  "description": "Luray is one of the Shenandoah Valley's most charming small towns, best known for Luray Caverns — the largest caverns in the eastern United States — but offering far more than a tourist attraction. Its Main Street has an authentic small-town commercial character with local shops, restaurants, and galleries, and the Hawksbill Creek runs through town. Skyline Drive and Shenandoah National Park begin just minutes away, making this an outstanding base for hiking, fishing, and leaf-peeping. The Page Valley surrounding Luray is exceptionally beautiful, with a patchwork of farms, orchards, and forests backed by the Blue Ridge ridgeline. Housing is genuinely affordable, the community is stable and friendly, and the pace of life is unhurried.",
+  "metro": {
+    "name": "Harrisonburg, VA",
+    "lat": 38.4496,
+    "lon": -78.8688,
+    "population": 53450,
+    "distance_miles": 35
+  },
+  "major_airport": {
+    "code": "SHD",
+    "name": "Shenandoah Valley Regional Airport",
+    "lat": 38.2638,
+    "lon": -78.8964,
+    "distance_miles": 28
+  },
+  "static_data": {
+    "crime_score": 7.5,
+    "school_score": 6.5,
+    "real_estate_score": 9.0,
+    "median_home_price": 210000
+  },
+  "culture_tags": [
+    "Mountain access",
+    "Affordable",
+    "Small town",
+    "Outdoor recreation",
+    "Historic"
+  ],
+  "collected": {
+    "crime": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 6.5,
+      "raw": {
+        "score": 6.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 8.4,
+      "raw": {
+        "airport_code": "SHD",
+        "airport_name": "Shenandoah Valley Regional Airport",
+        "airport_distance_miles": 28,
+        "airport_score": 9.0,
+        "metro_name": "Harrisonburg, VA",
+        "metro_population": 53450,
+        "metro_distance_miles": 35,
+        "metro_score": 8.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10.0,
+      "raw": {
+        "population": 4975,
+        "elevation_ft": 869,
+        "region": "Shenandoah / Blue Ridge",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.59,
+      "raw": {
+        "avg_summer_high_f": 86.2,
+        "avg_winter_low_f": 29.4,
+        "annual_snowfall_inches": 7.0,
+        "annual_sunshine_hours": 3288,
+        "annual_precip_days": 116,
+        "fall_temp_swing_f": 18.9
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 5.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 6.94,
+      "raw": {
+        "median_home_value": 303218,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 3.55,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 1,
+          "dining": 1,
+          "services": 0,
+          "recreation": 5,
+          "transit": 0
+        },
+        "within_10min_walk": {
+          "daily_needs": 2,
+          "dining": 1,
+          "services": 0,
+          "recreation": 7,
+          "transit": 0
+        },
+        "within_20min_walk": {
+          "daily_needs": 6,
+          "dining": 3,
+          "services": 1,
+          "recreation": 9,
+          "transit": 0
+        },
+        "category_scores": {
+          "daily_needs": 5.0,
+          "dining": 1.0,
+          "services": 1.0,
+          "recreation": 8.7,
+          "transit": 1.0
+        },
+        "total_nodes_found": 21
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 3.15,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 207,
+        "restaurants": 0,
+        "downtown_amenities": 14,
+        "natural_features": 0,
+        "sports_recreation": 531,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 10,
+          "restaurants": 0,
+          "downtown": 5,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

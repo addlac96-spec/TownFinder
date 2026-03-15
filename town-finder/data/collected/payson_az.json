@@ -1,0 +1,144 @@
+{
+  "id": "payson_az",
+  "name": "Payson",
+  "state": "AZ",
+  "county": "Gila County",
+  "lat": 34.2304,
+  "lon": -111.3248,
+  "population": 16220,
+  "elevation_ft": 4961,
+  "region": "Southwest Mountains",
+  "description": "Mountain town in the Tonto Natural Bridge country, 90 minutes from Phoenix but feeling a world away in the Mogollon Rim pines.",
+  "metro": {
+    "name": "Phoenix, AZ",
+    "lat": 33.4484,
+    "lon": -112.074,
+    "population": 1608139,
+    "distance_miles": 90
+  },
+  "major_airport": {
+    "code": "PHX",
+    "name": "Phoenix Sky Harbor International",
+    "lat": 33.4373,
+    "lon": -112.0078,
+    "distance_miles": 92
+  },
+  "static_data": {
+    "crime_score": 7.0,
+    "school_score": 6.8,
+    "real_estate_score": 7.5,
+    "median_home_price": 290000
+  },
+  "collected": {
+    "crime": {
+      "score": 7.0,
+      "raw": {
+        "score": 7.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 6.8,
+      "raw": {
+        "score": 6.8,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 4.0,
+      "raw": {
+        "airport_code": "PHX",
+        "airport_name": "Phoenix Sky Harbor International",
+        "airport_distance_miles": 92,
+        "airport_score": 2.5,
+        "metro_name": "Phoenix, AZ",
+        "metro_population": 1608139,
+        "metro_distance_miles": 90,
+        "metro_score": 5.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 9.5,
+      "raw": {
+        "population": 16220,
+        "elevation_ft": 4961,
+        "region": "Southwest Mountains",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.71,
+      "raw": {
+        "avg_summer_high_f": 89.7,
+        "avg_winter_low_f": 30.7,
+        "annual_snowfall_inches": 9.7,
+        "annual_sunshine_hours": 3945,
+        "annual_precip_days": 61,
+        "fall_temp_swing_f": 24.9
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 7.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 4.82,
+      "raw": {
+        "median_home_value": 438194,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 2.83,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 14,
+        "parks_nature": 0,
+        "restaurants": 33,
+        "downtown_amenities": 0,
+        "natural_features": 0,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 5,
+          "parks": 2,
+          "restaurants": 6.5,
+          "downtown": 0,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

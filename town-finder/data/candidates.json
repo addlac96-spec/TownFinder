@@ -1,0 +1,3668 @@
+[
+  {
+    "id": "staunton_va",
+    "name": "Staunton",
+    "state": "VA",
+    "county": "Independent City",
+    "lat": 38.1496,
+    "lon": -79.0717,
+    "population": 25108,
+    "elevation_ft": 1380,
+    "region": "Shenandoah / Blue Ridge",
+    "description": "Staunton is one of the finest Victorian cities in America, with a remarkably intact 19th-century downtown listed on the National Register of Historic Places. As the birthplace of President Woodrow Wilson and home to the American Shakespeare Center's Blackfriars Playhouse, it punches well above its weight culturally. The city sits in the broad Shenandoah Valley flanked by the Blue Ridge Mountains, with Shenandoah National Park and the Skyline Drive just minutes away. Its walkable Wharf Historic District is packed with independent restaurants, galleries, boutiques, and a thriving Saturday farmers market. Residents enjoy a tight-knit community, a low cost of living, and easy access to both Richmond and Washington DC via I-81.",
+    "metro": {
+      "name": "Charlottesville, VA",
+      "lat": 38.0293,
+      "lon": -78.4767,
+      "population": 49213,
+      "distance_miles": 35
+    },
+    "major_airport": {
+      "code": "CHO",
+      "name": "Charlottesville-Albemarle Airport",
+      "lat": 38.1386,
+      "lon": -78.4528,
+      "distance_miles": 37
+    },
+    "static_data": {
+      "crime_score": 7.2,
+      "school_score": 7.5,
+      "real_estate_score": 7.8,
+      "median_home_price": 280000
+    },
+    "culture_tags": [
+      "Historic",
+      "Arts",
+      "Walkable",
+      "Mountain access",
+      "College town"
+    ]
+  },
+  {
+    "id": "lexington_va",
+    "name": "Lexington",
+    "state": "VA",
+    "county": "Independent City",
+    "lat": 37.784,
+    "lon": -79.4428,
+    "population": 7000,
+    "elevation_ft": 1076,
+    "region": "Shenandoah / Blue Ridge",
+    "description": "Lexington is one of Virginia's most atmospheric small cities — a compact, walkable college town where VMI cadets in dress uniforms share the sidewalks with Washington & Lee University students and tourists exploring Civil War history. Stonewall Jackson lived here, Robert E. Lee is buried here, and the town's antebellum architecture has changed remarkably little. Set at the foot of the Blue Ridge Mountains in the upper Shenandoah Valley, Lexington is surrounded by George Washington and Jefferson National Forests, the Maury River gorge, and the Natural Bridge State Park just a short drive south. The small but lively downtown has excellent restaurants, independent bookshops, and a strong arts community punching far above the town's modest size. Daily life feels genuinely unhurried — it's a place where history is lived, not performed.",
+    "metro": {
+      "name": "Roanoke, VA",
+      "lat": 37.271,
+      "lon": -79.9414,
+      "population": 100011,
+      "distance_miles": 40
+    },
+    "major_airport": {
+      "code": "ROA",
+      "name": "Roanoke-Blacksburg Regional Airport",
+      "lat": 37.3255,
+      "lon": -79.9754,
+      "distance_miles": 42
+    },
+    "static_data": {
+      "crime_score": 8.8,
+      "school_score": 8.2,
+      "real_estate_score": 7.5,
+      "median_home_price": 295000
+    },
+    "culture_tags": [
+      "Historic",
+      "College town",
+      "Civil War",
+      "Mountain access",
+      "Walkable"
+    ]
+  },
+  {
+    "id": "waynesboro_va",
+    "name": "Waynesboro",
+    "state": "VA",
+    "county": "Independent City",
+    "lat": 38.0685,
+    "lon": -78.8895,
+    "population": 22630,
+    "elevation_ft": 1360,
+    "region": "Shenandoah / Blue Ridge",
+    "description": "Waynesboro is an affordable, up-and-coming small city sitting right at the eastern gateway to Shenandoah National Park and the Blue Ridge Parkway — two of the most spectacular natural areas in the East. The South River runs through town, and both the Appalachian Trail and Skyline Drive are minutes away, making it a true trail-town for hikers. Downtown Waynesboro has been undergoing a quiet renaissance, with new breweries, galleries, and a growing arts scene anchored by the Wayne Theatre. It offers some of the lowest home prices of any town in this region, making it attractive for buyers who want mountain access without the Charlottesville price premium. Charlottesville's restaurants, university culture, and airport are only 25 minutes east on I-64.",
+    "metro": {
+      "name": "Charlottesville, VA",
+      "lat": 38.0293,
+      "lon": -78.4767,
+      "population": 49213,
+      "distance_miles": 22
+    },
+    "major_airport": {
+      "code": "CHO",
+      "name": "Charlottesville-Albemarle Airport",
+      "lat": 38.1386,
+      "lon": -78.4528,
+      "distance_miles": 25
+    },
+    "static_data": {
+      "crime_score": 6.8,
+      "school_score": 6.9,
+      "real_estate_score": 8.5,
+      "median_home_price": 230000
+    },
+    "culture_tags": [
+      "Affordable",
+      "Mountain access",
+      "Arts",
+      "Trail town",
+      "Up-and-coming"
+    ]
+  },
+  {
+    "id": "front_royal_va",
+    "name": "Front Royal",
+    "state": "VA",
+    "county": "Warren County",
+    "lat": 38.9179,
+    "lon": -78.1942,
+    "population": 15236,
+    "elevation_ft": 561,
+    "region": "Shenandoah / Blue Ridge",
+    "description": "Front Royal sits at the northern tip of Skyline Drive, where the Shenandoah River splits into its two forks — making it one of the most scenically positioned towns in the Blue Ridge region. It's a popular base for kayaking and tubing on the Shenandoah, caving at Skyline Caverns, and hiking in Shenandoah National Park just minutes away. The town has a working-class, unpretentious character with affordable housing and a genuine Main Street, and it's within commuting distance of Northern Virginia suburbs and Washington DC. The Appalachian Trail crosses nearby, and the Massanutten Resort ski area is a short drive south. It attracts outdoor enthusiasts, remote workers, and families seeking mountain access with an easy connection to the DC metro area.",
+    "metro": {
+      "name": "Winchester, VA",
+      "lat": 39.1857,
+      "lon": -78.1633,
+      "population": 28700,
+      "distance_miles": 25
+    },
+    "major_airport": {
+      "code": "IAD",
+      "name": "Washington Dulles International",
+      "lat": 38.9531,
+      "lon": -77.4565,
+      "distance_miles": 52
+    },
+    "static_data": {
+      "crime_score": 6.5,
+      "school_score": 6.5,
+      "real_estate_score": 8.2,
+      "median_home_price": 255000
+    },
+    "culture_tags": [
+      "Outdoor recreation",
+      "Affordable",
+      "Mountain access",
+      "River town",
+      "DC commutable"
+    ]
+  },
+  {
+    "id": "abingdon_va",
+    "name": "Abingdon",
+    "state": "VA",
+    "county": "Washington County",
+    "lat": 36.7098,
+    "lon": -81.9774,
+    "population": 8191,
+    "elevation_ft": 2076,
+    "region": "Southwest Virginia / Appalachian",
+    "description": "Abingdon is one of Virginia's oldest towns, founded in 1776, and its history radiates from every brick of its beautifully preserved Main Street. It is home to the Barter Theatre, America's longest-running professional theater (founded during the Depression when actors accepted vegetables as payment), and to the Virginia Highlands Festival, a major regional arts event each August. The 34-mile Virginia Creeper Trail, a converted rail trail beloved by cyclists and hikers, begins here and winds through some of the most gorgeous mountain scenery in southwest Virginia. Surrounded by the Mount Rogers National Recreation Area — home to Virginia's highest peak — and the Clinch and Holston rivers, outdoor recreation is world-class. Life in Abingdon is genuinely quiet and neighborly, with low housing costs, a real sense of history, and a tight community.",
+    "metro": {
+      "name": "Bristol, VA/TN",
+      "lat": 36.5951,
+      "lon": -82.1887,
+      "population": 17228,
+      "distance_miles": 15
+    },
+    "major_airport": {
+      "code": "TRI",
+      "name": "Tri-Cities Regional Airport",
+      "lat": 36.4752,
+      "lon": -82.4074,
+      "distance_miles": 28
+    },
+    "static_data": {
+      "crime_score": 7.8,
+      "school_score": 7.0,
+      "real_estate_score": 9.2,
+      "median_home_price": 195000
+    },
+    "culture_tags": [
+      "Historic",
+      "Arts",
+      "Trail town",
+      "Mountain access",
+      "Affordable"
+    ]
+  },
+  {
+    "id": "wytheville_va",
+    "name": "Wytheville",
+    "state": "VA",
+    "county": "Wythe County",
+    "lat": 36.9487,
+    "lon": -81.0848,
+    "population": 8254,
+    "elevation_ft": 2313,
+    "region": "Southwest Virginia / Appalachian",
+    "description": "Wytheville is a mountain crossroads town positioned where two major interstates meet in the heart of southwest Virginia, which has historically made it an important stopping point but hasn't diminished its authentic small-town character. Its courthouse square and historic downtown retain 19th-century buildings, and the town has a genuine Appalachian identity. The New River Trail State Park — 57 miles of converted rail trail through spectacular river gorges — starts nearby, and the Appalachian Trail, Mount Rogers National Recreation Area, and several Virginia state parks are all within easy reach. Outdoor recreation here ranges from whitewater kayaking to mountain biking to rock climbing, all at a fraction of the cost of better-known mountain towns. Home prices are among the lowest in the region, and the community has the tight, unhurried character of a place that has never been fully discovered.",
+    "metro": {
+      "name": "Radford, VA",
+      "lat": 37.1318,
+      "lon": -80.5764,
+      "population": 17630,
+      "distance_miles": 35
+    },
+    "major_airport": {
+      "code": "ROA",
+      "name": "Roanoke-Blacksburg Regional Airport",
+      "lat": 37.3255,
+      "lon": -79.9754,
+      "distance_miles": 50
+    },
+    "static_data": {
+      "crime_score": 7.5,
+      "school_score": 6.8,
+      "real_estate_score": 9.5,
+      "median_home_price": 175000
+    },
+    "culture_tags": [
+      "Affordable",
+      "Trail town",
+      "Mountain access",
+      "Appalachian",
+      "Outdoor recreation"
+    ]
+  },
+  {
+    "id": "christiansburg_va",
+    "name": "Christiansburg",
+    "state": "VA",
+    "county": "Montgomery County",
+    "lat": 37.1298,
+    "lon": -80.4087,
+    "population": 22051,
+    "elevation_ft": 2090,
+    "region": "Southwest Virginia / Appalachian",
+    "description": "Christiansburg is a small city in the New River Valley, adjacent to Blacksburg and Virginia Tech, which gives it access to the intellectual and cultural energy of a major university without being fully absorbed by it. It sits on a plateau at over 2,000 feet, with the Blue Ridge to the east, Appalachian ridges to the west, and the beautiful New River winding through the valley below. The Huckleberry Trail connects Christiansburg to Blacksburg for cyclists, and Claytor Lake State Park, Jefferson National Forest, and the Appalachian Trail are all within an easy drive. Montgomery County schools are some of the strongest in rural Virginia, benefiting from the educational culture of the university community. Roanoke's full amenities — including a regional hospital system and airport — are just 25 miles west.",
+    "metro": {
+      "name": "Roanoke, VA",
+      "lat": 37.271,
+      "lon": -79.9414,
+      "population": 100011,
+      "distance_miles": 25
+    },
+    "major_airport": {
+      "code": "ROA",
+      "name": "Roanoke-Blacksburg Regional Airport",
+      "lat": 37.3255,
+      "lon": -79.9754,
+      "distance_miles": 25
+    },
+    "static_data": {
+      "crime_score": 7.0,
+      "school_score": 7.8,
+      "real_estate_score": 8.0,
+      "median_home_price": 260000
+    },
+    "culture_tags": [
+      "University adjacent",
+      "Mountain access",
+      "Outdoor recreation",
+      "Good schools",
+      "Affordable"
+    ]
+  },
+  {
+    "id": "luray_va",
+    "name": "Luray",
+    "state": "VA",
+    "county": "Page County",
+    "lat": 38.6654,
+    "lon": -78.458,
+    "population": 4975,
+    "elevation_ft": 869,
+    "region": "Shenandoah / Blue Ridge",
+    "description": "Luray is one of the Shenandoah Valley's most charming small towns, best known for Luray Caverns — the largest caverns in the eastern United States — but offering far more than a tourist attraction. Its Main Street has an authentic small-town commercial character with local shops, restaurants, and galleries, and the Hawksbill Creek runs through town. Skyline Drive and Shenandoah National Park begin just minutes away, making this an outstanding base for hiking, fishing, and leaf-peeping. The Page Valley surrounding Luray is exceptionally beautiful, with a patchwork of farms, orchards, and forests backed by the Blue Ridge ridgeline. Housing is genuinely affordable, the community is stable and friendly, and the pace of life is unhurried.",
+    "metro": {
+      "name": "Harrisonburg, VA",
+      "lat": 38.4496,
+      "lon": -78.8688,
+      "population": 53450,
+      "distance_miles": 35
+    },
+    "major_airport": {
+      "code": "SHD",
+      "name": "Shenandoah Valley Regional Airport",
+      "lat": 38.2638,
+      "lon": -78.8964,
+      "distance_miles": 28
+    },
+    "static_data": {
+      "crime_score": 7.5,
+      "school_score": 6.5,
+      "real_estate_score": 9.0,
+      "median_home_price": 210000
+    },
+    "culture_tags": [
+      "Mountain access",
+      "Affordable",
+      "Small town",
+      "Outdoor recreation",
+      "Historic"
+    ]
+  },
+  {
+    "id": "woodstock_va",
+    "name": "Woodstock",
+    "state": "VA",
+    "county": "Shenandoah County",
+    "lat": 38.8818,
+    "lon": -78.5077,
+    "population": 5097,
+    "elevation_ft": 873,
+    "region": "Shenandoah / Blue Ridge",
+    "description": "Woodstock is a quietly beautiful Shenandoah Valley town with an exceptional courthouse and a relaxed, unpretentious Main Street that serves the farming community around it. It sits at a bend of the North Fork of the Shenandoah River, and the surrounding Massanutten Mountain and George Washington National Forest offer excellent hiking, fishing, and outdoor recreation year-round. The town is small enough that everyone knows everyone, with a strong sense of local pride and community events throughout the year. It lacks some of the amenities of larger Valley towns but compensates with lower home prices and a genuinely unspoiled small-town atmosphere. Winchester's full services and the Shenandoah Valley Regional Airport are about 25 miles north.",
+    "metro": {
+      "name": "Winchester, VA",
+      "lat": 39.1857,
+      "lon": -78.1633,
+      "population": 28700,
+      "distance_miles": 24
+    },
+    "major_airport": {
+      "code": "SHD",
+      "name": "Shenandoah Valley Regional Airport",
+      "lat": 38.2638,
+      "lon": -78.8964,
+      "distance_miles": 18
+    },
+    "static_data": {
+      "crime_score": 8.2,
+      "school_score": 7.0,
+      "real_estate_score": 9.0,
+      "median_home_price": 205000
+    },
+    "culture_tags": [
+      "Small town",
+      "Mountain access",
+      "Affordable",
+      "Farming community",
+      "Quiet"
+    ]
+  },
+  {
+    "id": "orange_va",
+    "name": "Orange",
+    "state": "VA",
+    "county": "Orange County",
+    "lat": 38.2454,
+    "lon": -78.1118,
+    "population": 4851,
+    "elevation_ft": 519,
+    "region": "Shenandoah / Blue Ridge",
+    "description": "Orange is a classic Virginia Piedmont town, steeped in history as the county seat of a landscape that includes James Madison's Montpelier and a crucial Civil War corridor along the Rapidan River. The town has a handsome courthouse square, a growing number of independent restaurants and shops, and easy access to Virginia's wine country, which has dozens of wineries within a short drive. Its position midway between Charlottesville and Washington DC makes it attractive to remote workers and retirees who want country living with urban access. The rolling hills surrounding Orange are among the most beautiful in Virginia — hunt country, horse farms, and forested ridges in every direction. Home prices remain modest relative to Charlottesville and DC, giving buyers good value in a historically rich setting.",
+    "metro": {
+      "name": "Charlottesville, VA",
+      "lat": 38.0293,
+      "lon": -78.4767,
+      "population": 49213,
+      "distance_miles": 25
+    },
+    "major_airport": {
+      "code": "CHO",
+      "name": "Charlottesville-Albemarle Airport",
+      "lat": 38.1386,
+      "lon": -78.4528,
+      "distance_miles": 28
+    },
+    "static_data": {
+      "crime_score": 7.8,
+      "school_score": 7.0,
+      "real_estate_score": 8.8,
+      "median_home_price": 220000
+    },
+    "culture_tags": [
+      "Historic",
+      "Wine country",
+      "Piedmont",
+      "Affordable",
+      "DC commutable"
+    ]
+  },
+  {
+    "id": "hendersonville_nc",
+    "name": "Hendersonville",
+    "state": "NC",
+    "county": "Henderson County",
+    "lat": 35.3168,
+    "lon": -82.4607,
+    "population": 14034,
+    "elevation_ft": 2146,
+    "region": "Blue Ridge / Southern Appalachian",
+    "description": "Hendersonville is a charming mountain city in the Blue Ridge foothills with one of the finest walkable Main Streets in western North Carolina — six blocks lined with independent shops, restaurants, galleries, and a beloved Saturday farmers market. It sits at 2,146 feet in the Henderson County apple belt, with dozens of pick-your-own orchards surrounding the city, and fall brings an explosion of both color and cider festivals. Asheville is just 25 miles north, giving residents easy access to its world-class restaurant scene, airport, and urban amenities without the Asheville price tag. The Pisgah National Forest, DuPont State Recreational Forest, and Jump Off Rock overlook are within minutes of downtown. Community life is active and welcoming, with a mix of long-time residents, retirees from around the country, and young families drawn by the quality of life.",
+    "metro": {
+      "name": "Asheville, NC",
+      "lat": 35.5951,
+      "lon": -82.5515,
+      "population": 94589,
+      "distance_miles": 25
+    },
+    "major_airport": {
+      "code": "AVL",
+      "name": "Asheville Regional Airport",
+      "lat": 35.4362,
+      "lon": -82.5418,
+      "distance_miles": 18
+    },
+    "static_data": {
+      "crime_score": 7.5,
+      "school_score": 7.8,
+      "real_estate_score": 7.0,
+      "median_home_price": 325000
+    },
+    "culture_tags": [
+      "Walkable",
+      "Mountain access",
+      "Arts",
+      "Apple country",
+      "Asheville adjacent"
+    ]
+  },
+  {
+    "id": "brevard_nc",
+    "name": "Brevard",
+    "state": "NC",
+    "county": "Transylvania County",
+    "lat": 35.2337,
+    "lon": -82.7343,
+    "population": 8248,
+    "elevation_ft": 2230,
+    "region": "Blue Ridge / Southern Appalachian",
+    "description": "Brevard calls itself the 'Land of Waterfalls,' and it earns the title — Transylvania County has more than 250 named waterfalls, many accessible by foot within minutes of downtown. The city is surrounded on nearly all sides by Pisgah National Forest, making it one of the most forest-immersed towns in the eastern United States, with mountain biking, hiking, and fly-fishing at a world-class level. Downtown Brevard has a lively arts and music scene, including the renowned Brevard Music Center which brings classical musicians from around the world each summer. The resident colony of white squirrels — a local legend — and a laid-back, outdoor-oriented culture give the town a distinctive, lovable character. It's close enough to Asheville (32 miles) to access urban amenities while retaining a fully independent, small-town feel.",
+    "metro": {
+      "name": "Asheville, NC",
+      "lat": 35.5951,
+      "lon": -82.5515,
+      "population": 94589,
+      "distance_miles": 32
+    },
+    "major_airport": {
+      "code": "AVL",
+      "name": "Asheville Regional Airport",
+      "lat": 35.4362,
+      "lon": -82.5418,
+      "distance_miles": 24
+    },
+    "static_data": {
+      "crime_score": 8.0,
+      "school_score": 7.5,
+      "real_estate_score": 7.2,
+      "median_home_price": 310000
+    },
+    "culture_tags": [
+      "Outdoor recreation",
+      "Arts",
+      "Music",
+      "National Forest",
+      "Waterfalls"
+    ]
+  },
+  {
+    "id": "waynesville_nc",
+    "name": "Waynesville",
+    "state": "NC",
+    "county": "Haywood County",
+    "lat": 35.4887,
+    "lon": -82.9868,
+    "population": 10116,
+    "elevation_ft": 2624,
+    "region": "Blue Ridge / Southern Appalachian",
+    "description": "Waynesville is the county seat of Haywood County and one of the most underrated mountain towns in western North Carolina, with a walkable downtown full of independent shops, galleries, and restaurants at the edge of Great Smoky Mountains National Park. Its charming Main Street hosts a year-round schedule of festivals, including the acclaimed Folkmoot USA international folk dance festival each July. At 2,624 feet, Waynesville enjoys cooler summers than lower-elevation towns and spectacular fall foliage from surrounding hardwood ridges. Blue Ridge Parkway access is minutes away, and the town is positioned perfectly for weekend excursions to both the Smokies and Asheville. The community has a strong local identity, with generational families, active arts organizations, and a genuine mountain culture.",
+    "metro": {
+      "name": "Asheville, NC",
+      "lat": 35.5951,
+      "lon": -82.5515,
+      "population": 94589,
+      "distance_miles": 28
+    },
+    "major_airport": {
+      "code": "AVL",
+      "name": "Asheville Regional Airport",
+      "lat": 35.4362,
+      "lon": -82.5418,
+      "distance_miles": 27
+    },
+    "static_data": {
+      "crime_score": 7.2,
+      "school_score": 7.0,
+      "real_estate_score": 7.5,
+      "median_home_price": 290000
+    },
+    "culture_tags": [
+      "Mountain access",
+      "Arts",
+      "Walkable",
+      "Great Smoky Mountains",
+      "Affordable"
+    ]
+  },
+  {
+    "id": "black_mountain_nc",
+    "name": "Black Mountain",
+    "state": "NC",
+    "county": "Buncombe County",
+    "lat": 35.6179,
+    "lon": -82.3249,
+    "population": 8416,
+    "elevation_ft": 2369,
+    "region": "Blue Ridge / Southern Appalachian",
+    "description": "Black Mountain is a small, artsy community 17 miles east of Asheville in Buncombe County, nestled in a valley with the Black Mountain range rising immediately to the east — home to six of the ten highest peaks in eastern North America, including Mount Mitchell. The town has a walkable, eclectic downtown with independent galleries, music venues, pottery studios, and restaurants, and it has been a recognized arts community since the 1930s when Black Mountain College hosted artists like Buckminster Fuller, John Cage, and Willem de Kooning. Despite its proximity to Asheville, Black Mountain maintains its own distinct identity and community feel, with active neighborhood associations and a slower pace. Hiking access to the Montreat nature trails, YMCA Blue Ridge Assembly, and the Mount Mitchell State Park summit is exceptional. It offers more affordable housing than Asheville proper while enjoying the same mountains.",
+    "metro": {
+      "name": "Asheville, NC",
+      "lat": 35.5951,
+      "lon": -82.5515,
+      "population": 94589,
+      "distance_miles": 17
+    },
+    "major_airport": {
+      "code": "AVL",
+      "name": "Asheville Regional Airport",
+      "lat": 35.4362,
+      "lon": -82.5418,
+      "distance_miles": 17
+    },
+    "static_data": {
+      "crime_score": 8.2,
+      "school_score": 7.8,
+      "real_estate_score": 6.8,
+      "median_home_price": 360000
+    },
+    "culture_tags": [
+      "Arts",
+      "Mountain access",
+      "Walkable",
+      "Asheville adjacent",
+      "Historic"
+    ]
+  },
+  {
+    "id": "boone_nc",
+    "name": "Boone",
+    "state": "NC",
+    "county": "Watauga County",
+    "lat": 36.2168,
+    "lon": -81.6746,
+    "population": 19205,
+    "elevation_ft": 3266,
+    "region": "Blue Ridge / Southern Appalachian",
+    "description": "Boone is a vibrant university mountain town at 3,266 feet — the highest-elevation town of any significant size in the eastern United States — with spectacular scenery, four distinct seasons including real snow, and a youthful energy from Appalachian State University. The Blue Ridge Parkway bisects the area, and Beech and Sugar Mountain ski resorts, the New River (one of the oldest rivers in the world), and hundreds of miles of hiking trails are minutes away. Downtown Boone has evolved into a genuinely interesting small city with excellent restaurants, music venues, a farmers market, and an independent arts scene. Fall foliage here arrives earlier and with more intensity than anywhere in the South, making October one of the most spectacular months to be in the High Country. The university brings cultural diversity and amenities uncommon for a town of this size.",
+    "metro": {
+      "name": "Winston-Salem, NC",
+      "lat": 36.0999,
+      "lon": -80.2442,
+      "population": 249545,
+      "distance_miles": 98
+    },
+    "major_airport": {
+      "code": "CLT",
+      "name": "Charlotte Douglas International",
+      "lat": 35.2144,
+      "lon": -80.9473,
+      "distance_miles": 105
+    },
+    "static_data": {
+      "crime_score": 7.8,
+      "school_score": 8.0,
+      "real_estate_score": 6.5,
+      "median_home_price": 350000
+    },
+    "culture_tags": [
+      "College town",
+      "Mountain access",
+      "Skiing",
+      "Blue Ridge Parkway",
+      "Four seasons"
+    ]
+  },
+  {
+    "id": "morganton_nc",
+    "name": "Morganton",
+    "state": "NC",
+    "county": "Burke County",
+    "lat": 35.7454,
+    "lon": -81.6849,
+    "population": 16485,
+    "elevation_ft": 1182,
+    "region": "Blue Ridge / Southern Appalachian",
+    "description": "Morganton is a historic courthouse town at the foothills of the Blue Ridge, with a handsome downtown and a surprisingly strong arts and food scene for a city its size. The surrounding landscape includes Lake James — a clean mountain lake with excellent water recreation — Linville Gorge (sometimes called the 'Grand Canyon of the East'), and Table Rock mountain, all within 20 minutes. The Old Jail Arts Center, the Western Piedmont Symphony, and a growing brewery scene have energized the downtown in recent years. Morganton's location makes it one of the most accessible mountain towns from Charlotte (60 miles), and the Catawba Valley Medical Center gives it healthcare services above its size. Home prices are among the most affordable in any mountain-adjacent town in North Carolina.",
+    "metro": {
+      "name": "Hickory, NC",
+      "lat": 35.7396,
+      "lon": -81.3413,
+      "population": 41171,
+      "distance_miles": 28
+    },
+    "major_airport": {
+      "code": "CLT",
+      "name": "Charlotte Douglas International",
+      "lat": 35.2144,
+      "lon": -80.9473,
+      "distance_miles": 60
+    },
+    "static_data": {
+      "crime_score": 6.5,
+      "school_score": 6.8,
+      "real_estate_score": 9.0,
+      "median_home_price": 195000
+    },
+    "culture_tags": [
+      "Affordable",
+      "Mountain access",
+      "Arts",
+      "Lake access",
+      "Historic courthouse"
+    ]
+  },
+  {
+    "id": "jonesborough_tn",
+    "name": "Jonesborough",
+    "state": "TN",
+    "county": "Washington County",
+    "lat": 36.2943,
+    "lon": -82.4749,
+    "population": 5754,
+    "elevation_ft": 1617,
+    "region": "Blue Ridge / Southern Appalachian",
+    "description": "Jonesborough is Tennessee's oldest town, founded in 1779, and it has one of the most beautifully preserved historic Main Streets in the entire Appalachian region — a compact, pedestrian-friendly corridor of Federal and Victorian buildings that feel genuinely lived-in rather than museumified. It is nationally famous as the home of the International Storytelling Center, which hosts the National Storytelling Festival each October — one of the most beloved folk events in America. The town sits in the upper Nolichucky River valley surrounded by forested ridges, with Roan Mountain State Park and Cherokee National Forest within 30 minutes. Johnson City's full urban services — including a major medical center — are just 10 miles away, giving Jonesborough the best of both worlds. It has a strong community identity, very low crime, and housing that remains remarkably affordable for its cultural quality.",
+    "metro": {
+      "name": "Johnson City, TN",
+      "lat": 36.3134,
+      "lon": -82.3535,
+      "population": 71046,
+      "distance_miles": 10
+    },
+    "major_airport": {
+      "code": "TRI",
+      "name": "Tri-Cities Regional Airport",
+      "lat": 36.4752,
+      "lon": -82.4074,
+      "distance_miles": 15
+    },
+    "static_data": {
+      "crime_score": 8.5,
+      "school_score": 7.5,
+      "real_estate_score": 9.5,
+      "median_home_price": 185000
+    },
+    "culture_tags": [
+      "Historic",
+      "Storytelling",
+      "Arts",
+      "Mountain access",
+      "Affordable"
+    ]
+  },
+  {
+    "id": "greeneville_tn",
+    "name": "Greeneville",
+    "state": "TN",
+    "county": "Greene County",
+    "lat": 36.1634,
+    "lon": -82.8318,
+    "population": 15063,
+    "elevation_ft": 1553,
+    "region": "Blue Ridge / Southern Appalachian",
+    "description": "Greeneville is a mid-sized Appalachian town with a strong historical identity as the home of President Andrew Johnson, whose National Historic Site preserves his tailor shop, homestead, and presidential library in the heart of downtown. The surrounding Greene County landscape is a picturesque mix of ridge-and-valley Appalachian terrain, small farms, and access to Cherokee National Forest. Nolichucky River outfitters operate from the area, and the Appalachian Trail crosses Unaka Mountain to the south. The town has a genuine, unhurried character with local diners, a county fair tradition, and a strong farming and manufacturing heritage. Housing costs are exceptionally low, and the Tri-Cities metro's healthcare system and airport are within 45 minutes.",
+    "metro": {
+      "name": "Johnson City, TN",
+      "lat": 36.3134,
+      "lon": -82.3535,
+      "population": 71046,
+      "distance_miles": 38
+    },
+    "major_airport": {
+      "code": "TRI",
+      "name": "Tri-Cities Regional Airport",
+      "lat": 36.4752,
+      "lon": -82.4074,
+      "distance_miles": 45
+    },
+    "static_data": {
+      "crime_score": 6.8,
+      "school_score": 6.5,
+      "real_estate_score": 9.5,
+      "median_home_price": 175000
+    },
+    "culture_tags": [
+      "Historic",
+      "Presidential history",
+      "Affordable",
+      "Appalachian",
+      "Rural character"
+    ]
+  },
+  {
+    "id": "elizabethton_tn",
+    "name": "Elizabethton",
+    "state": "TN",
+    "county": "Carter County",
+    "lat": 36.3487,
+    "lon": -82.2107,
+    "population": 14176,
+    "elevation_ft": 1576,
+    "region": "Blue Ridge / Southern Appalachian",
+    "description": "Elizabethton is a small river town on the Watauga and Doe rivers in the mountains of northeast Tennessee, with a history stretching back to the Watauga Association — one of the first self-governing American communities formed before the Revolution. Roan Mountain State Park, famous for its 600-acre Catawba rhododendron gardens that bloom brilliantly each June, is the town's most celebrated attraction and just 20 miles away. The Doe River Covered Bridge, built in 1882, is one of the oldest covered bridges in Tennessee and sits just steps from downtown. Johnson City's hospitals, airport, and university are only 9 miles away, giving Elizabethton access to full city services while feeling genuinely rural. Home prices here are among the lowest of any Appalachian town with mountain access.",
+    "metro": {
+      "name": "Johnson City, TN",
+      "lat": 36.3134,
+      "lon": -82.3535,
+      "population": 71046,
+      "distance_miles": 9
+    },
+    "major_airport": {
+      "code": "TRI",
+      "name": "Tri-Cities Regional Airport",
+      "lat": 36.4752,
+      "lon": -82.4074,
+      "distance_miles": 21
+    },
+    "static_data": {
+      "crime_score": 6.5,
+      "school_score": 6.5,
+      "real_estate_score": 9.5,
+      "median_home_price": 165000
+    },
+    "culture_tags": [
+      "Affordable",
+      "Historic",
+      "Mountain access",
+      "River town",
+      "Appalachian"
+    ]
+  },
+  {
+    "id": "gatlinburg_tn",
+    "name": "Gatlinburg",
+    "state": "TN",
+    "county": "Sevier County",
+    "lat": 35.7143,
+    "lon": -83.5129,
+    "population": 4085,
+    "elevation_ft": 1462,
+    "region": "Blue Ridge / Southern Appalachian",
+    "description": "Gatlinburg is the primary gateway town to Great Smoky Mountains National Park — the most visited national park in the United States — and sits in a dramatic narrow valley where the Little Pigeon River cuts through the mountains. Despite its heavy tourist traffic, Gatlinburg has a genuine community of longtime residents who take pride in its identity as a mountain town, and daily life in the residential neighborhoods away from Parkway is quiet and neighborly. The surrounding mountains offer world-class hiking, including the Alum Cave Bluffs trail, Clingmans Dome summit access, and hundreds of backcountry miles. Dollywood, one of the finest theme parks in America, is 8 miles away in Pigeon Forge. The real estate market has risen with tourism demand, but the town's natural setting is absolutely unmatched in the eastern United States.",
+    "metro": {
+      "name": "Knoxville, TN",
+      "lat": 35.9606,
+      "lon": -83.9207,
+      "population": 190740,
+      "distance_miles": 40
+    },
+    "major_airport": {
+      "code": "TYS",
+      "name": "McGhee Tyson Airport",
+      "lat": 35.8118,
+      "lon": -83.994,
+      "distance_miles": 40
+    },
+    "static_data": {
+      "crime_score": 7.2,
+      "school_score": 6.8,
+      "real_estate_score": 6.0,
+      "median_home_price": 395000
+    },
+    "culture_tags": [
+      "National Park gateway",
+      "Mountain access",
+      "Tourism economy",
+      "Outdoor recreation",
+      "Waterfall country"
+    ]
+  },
+  {
+    "id": "lewisburg_wv",
+    "name": "Lewisburg",
+    "state": "WV",
+    "county": "Greenbrier County",
+    "lat": 37.8018,
+    "lon": -80.4451,
+    "population": 3831,
+    "elevation_ft": 2300,
+    "region": "Shenandoah / Blue Ridge",
+    "description": "Lewisburg is consistently voted one of the best small towns in America, and it earns every accolade — a beautifully preserved antebellum streetscape, a vibrant arts community, world-class restaurants, and a warm, welcoming civic culture make it extraordinary for a town of fewer than 4,000 people. The Carnegie Hall arts center and the Greenbrier Valley Theatre anchor a cultural scene that draws visitors from across the region, while the nearby Greenbrier Resort (with its famous bunker) adds a note of Gilded Age grandeur. The surrounding Greenbrier River Valley is one of the most beautiful in the Appalachians, with excellent trout fishing, hiking, and the 77-mile Greenbrier River Trail rail-trail for cyclists. West Virginia's low cost of living, combined with Lewisburg's exceptional quality of life, makes it one of the best value-for-lifestyle propositions in the country. The Greenbrier Valley Airport provides the only direct commercial air access in the area.",
+    "metro": {
+      "name": "Beckley, WV",
+      "lat": 37.7782,
+      "lon": -81.1882,
+      "population": 16288,
+      "distance_miles": 47
+    },
+    "major_airport": {
+      "code": "LWB",
+      "name": "Greenbrier Valley Airport",
+      "lat": 37.8583,
+      "lon": -80.3994,
+      "distance_miles": 5
+    },
+    "static_data": {
+      "crime_score": 8.5,
+      "school_score": 7.0,
+      "real_estate_score": 9.2,
+      "median_home_price": 195000
+    },
+    "culture_tags": [
+      "Historic",
+      "Arts",
+      "Small town excellence",
+      "Affordable",
+      "Greenbrier Valley"
+    ]
+  },
+  {
+    "id": "elkins_wv",
+    "name": "Elkins",
+    "state": "WV",
+    "county": "Randolph County",
+    "lat": 38.9254,
+    "lon": -79.8464,
+    "population": 7078,
+    "elevation_ft": 1993,
+    "region": "Shenandoah / Blue Ridge",
+    "description": "Elkins is a mountain railroad town in the heart of the Monongahela National Forest, one of the most spectacular wilderness areas in the eastern United States, with Seneca Rocks, Spruce Knob, and the Blackwater Falls all within an hour. Davis & Elkins College brings an academic and cultural dimension to the community, and the Augusta Heritage Center — one of America's premier traditional arts and music education programs — draws folk musicians, dancers, and craftspeople from across the country each summer. The Elkins Depot Welcome Center celebrates the town's railroad heritage, and the mountain character of the community is genuine and deeply rooted. Cost of living and home prices are extremely low, and the surrounding national forest land provides essentially unlimited outdoor recreation. It is the most remote town in this guide but rewards that remoteness with unmatched natural beauty.",
+    "metro": {
+      "name": "Morgantown, WV",
+      "lat": 39.6295,
+      "lon": -79.9559,
+      "population": 30855,
+      "distance_miles": 60
+    },
+    "major_airport": {
+      "code": "EKN",
+      "name": "Elkins-Randolph County Airport",
+      "lat": 38.8894,
+      "lon": -79.8571,
+      "distance_miles": 4
+    },
+    "static_data": {
+      "crime_score": 6.5,
+      "school_score": 6.5,
+      "real_estate_score": 9.5,
+      "median_home_price": 155000
+    },
+    "culture_tags": [
+      "National Forest",
+      "Folk arts",
+      "Mountain access",
+      "Affordable",
+      "Railroad heritage"
+    ]
+  },
+  {
+    "id": "shepherdstown_wv",
+    "name": "Shepherdstown",
+    "state": "WV",
+    "county": "Jefferson County",
+    "lat": 39.4318,
+    "lon": -77.8627,
+    "population": 1734,
+    "elevation_ft": 507,
+    "region": "Shenandoah / Blue Ridge",
+    "description": "Shepherdstown is West Virginia's oldest town, founded in 1762, and one of the most appealing small communities anywhere in the Appalachian region — a walkable historic district with Shepherd University at its center, independent restaurants and bookshops, and a lively intellectual and artistic culture. Its location on the Potomac River near Harpers Ferry National Historical Park puts it at the center of Civil War history and Appalachian Trail hiking; the trail crosses the Potomac just miles away. The town has attracted an educated, civic-minded community that supports an independent theater, art galleries, and one of the finest small-town dining scenes in West Virginia. Washington DC is less than an hour away by car, making Shepherdstown viable for remote workers or occasional commuters. Despite its cultural richness, home prices remain relatively affordable compared to nearby Northern Virginia communities.",
+    "metro": {
+      "name": "Hagerstown, MD",
+      "lat": 39.6418,
+      "lon": -77.7199,
+      "population": 44215,
+      "distance_miles": 16
+    },
+    "major_airport": {
+      "code": "IAD",
+      "name": "Washington Dulles International",
+      "lat": 38.9531,
+      "lon": -77.4565,
+      "distance_miles": 56
+    },
+    "static_data": {
+      "crime_score": 8.8,
+      "school_score": 8.0,
+      "real_estate_score": 7.8,
+      "median_home_price": 340000
+    },
+    "culture_tags": [
+      "Historic",
+      "College town",
+      "Arts",
+      "Appalachian Trail",
+      "DC accessible"
+    ]
+  },
+  {
+    "id": "woodstock_vt",
+    "name": "Woodstock",
+    "state": "VT",
+    "county": "Windsor County",
+    "lat": 43.6237,
+    "lon": -72.5196,
+    "population": 3232,
+    "elevation_ft": 702,
+    "region": "New England Foothills",
+    "description": "Woodstock is widely considered the most picturesque village in Vermont and possibly in all of New England — its village green flanked by Federal and Greek Revival homes, four covered bridges within the township, and a picture-perfect Main Street have inspired artists and travelers for two centuries. The Rockefeller family's conservation work here preserved the surrounding landscape and established the Billings Farm & Museum, where visitors can see working 19th-century farmstead operations. The Green Mountain National Forest, Appalachian Trail, and Suicide Six ski area provide four-season outdoor recreation at world-class level. A small but exceptional dining, shopping, and gallery scene serves a community of well-educated, civically engaged residents and second-home owners from Boston and New York. It is expensive — among the priciest small towns in this guide — but for those who can afford it, few places match its combination of natural beauty, history, and quality of life.",
+    "metro": {
+      "name": "White River Junction, VT",
+      "lat": 43.6501,
+      "lon": -72.3195,
+      "population": 2576,
+      "distance_miles": 14
+    },
+    "major_airport": {
+      "code": "BTV",
+      "name": "Burlington International Airport",
+      "lat": 44.472,
+      "lon": -73.1533,
+      "distance_miles": 75
+    },
+    "static_data": {
+      "crime_score": 9.5,
+      "school_score": 9.0,
+      "real_estate_score": 4.5,
+      "median_home_price": 560000
+    },
+    "culture_tags": [
+      "Historic",
+      "Vermont character",
+      "Scenic beauty",
+      "Arts",
+      "Skiing"
+    ]
+  },
+  {
+    "id": "middlebury_vt",
+    "name": "Middlebury",
+    "state": "VT",
+    "county": "Addison County",
+    "lat": 44.0154,
+    "lon": -73.1673,
+    "population": 8496,
+    "elevation_ft": 397,
+    "region": "New England Foothills",
+    "description": "Middlebury is a quintessential Vermont college town built around Middlebury College, one of the finest liberal arts institutions in the United States, and the resulting cultural richness — museums, theaters, arts events, lectures, international students — is remarkable for a town of under 10,000 people. It sits in the Champlain Valley between the Adirondacks (visible to the west across Lake Champlain) and the Green Mountains (a short drive east), with outstanding hiking, skiing, and lake recreation easily accessible. The downtown is walkable, charming, and full of independent restaurants, a co-op grocery, bookstores, and community events anchored by the farmers market. Schools in Middlebury benefit from the college's presence and are among the strongest in Vermont. Vermont's combination of natural beauty, civic culture, and intellectual community makes Middlebury one of the most complete small-town packages in the country.",
+    "metro": {
+      "name": "Burlington, VT",
+      "lat": 44.4759,
+      "lon": -73.2121,
+      "population": 45012,
+      "distance_miles": 33
+    },
+    "major_airport": {
+      "code": "BTV",
+      "name": "Burlington International Airport",
+      "lat": 44.472,
+      "lon": -73.1533,
+      "distance_miles": 30
+    },
+    "static_data": {
+      "crime_score": 9.0,
+      "school_score": 9.5,
+      "real_estate_score": 5.5,
+      "median_home_price": 450000
+    },
+    "culture_tags": [
+      "College town",
+      "Vermont character",
+      "Walkable",
+      "Mountain access",
+      "Arts"
+    ]
+  },
+  {
+    "id": "stowe_vt",
+    "name": "Stowe",
+    "state": "VT",
+    "county": "Lamoille County",
+    "lat": 44.4651,
+    "lon": -72.6873,
+    "population": 4314,
+    "elevation_ft": 1523,
+    "region": "New England Foothills",
+    "description": "Stowe is Vermont's premier four-season resort community, centered on the iconic steeple of the Community Church and the Stowe Recreation Path — a paved trail that winds five miles through meadows and covered bridges along the West Branch River. Mount Mansfield, Vermont's highest peak, rises directly behind town and hosts Stowe Mountain Resort, consistently ranked among the best ski areas in the East. The village has a sophisticated, international character — the Von Trapp family (of Sound of Music fame) settled here, and their Austrian-style lodge still operates — with excellent dining, galleries, and a year-round calendar of events including the Stoweflake Hot Air Balloon Festival. Summer brings hiking, mountain biking, and cycling on the Stowe Rec Path, while fall transforms the surrounding landscape into one of New England's most spectacular foliage destinations. Home prices are high, but Stowe offers an extraordinary quality of outdoor and cultural life.",
+    "metro": {
+      "name": "Burlington, VT",
+      "lat": 44.4759,
+      "lon": -73.2121,
+      "population": 45012,
+      "distance_miles": 36
+    },
+    "major_airport": {
+      "code": "BTV",
+      "name": "Burlington International Airport",
+      "lat": 44.472,
+      "lon": -73.1533,
+      "distance_miles": 34
+    },
+    "static_data": {
+      "crime_score": 9.2,
+      "school_score": 8.8,
+      "real_estate_score": 3.5,
+      "median_home_price": 650000
+    },
+    "culture_tags": [
+      "Skiing",
+      "Vermont character",
+      "Four seasons",
+      "Scenic beauty",
+      "Arts"
+    ]
+  },
+  {
+    "id": "manchester_vt",
+    "name": "Manchester",
+    "state": "VT",
+    "county": "Bennington County",
+    "lat": 43.1626,
+    "lon": -73.0579,
+    "population": 4180,
+    "elevation_ft": 714,
+    "region": "New England Foothills",
+    "description": "Manchester is a sophisticated Vermont village where marble sidewalks (quarried from nearby Dorset marble beds) line a downtown that mixes outlet shopping, fine dining, galleries, and the ancestral Lincoln family summer home Hildene with authentic Green Mountain scenery. The surrounding Equinox and Taconic mountains offer outstanding hiking, fly-fishing on the Battenkill River (one of America's legendary trout streams), and Bromley and Stratton Mountain ski resorts just minutes away. The Orvis Company was founded here, reflecting the town's identity as a center of New England outdoor sporting culture. Manchester Center has a lively commercial district serving both locals and the significant second-home population from New York and New England cities. It's an expensive market but offers exceptional quality of life in a classically beautiful Vermont setting.",
+    "metro": {
+      "name": "Rutland, VT",
+      "lat": 43.6106,
+      "lon": -72.9726,
+      "population": 15807,
+      "distance_miles": 34
+    },
+    "major_airport": {
+      "code": "ALB",
+      "name": "Albany International Airport",
+      "lat": 42.7483,
+      "lon": -73.8017,
+      "distance_miles": 65
+    },
+    "static_data": {
+      "crime_score": 9.0,
+      "school_score": 8.8,
+      "real_estate_score": 5.0,
+      "median_home_price": 490000
+    },
+    "culture_tags": [
+      "Vermont character",
+      "Skiing",
+      "Fly-fishing",
+      "Arts",
+      "Scenic beauty"
+    ]
+  },
+  {
+    "id": "brattleboro_vt",
+    "name": "Brattleboro",
+    "state": "VT",
+    "county": "Windham County",
+    "lat": 42.8509,
+    "lon": -72.5579,
+    "population": 12046,
+    "elevation_ft": 238,
+    "region": "New England Foothills",
+    "description": "Brattleboro is Vermont's most progressive and artsy town, a small city on the Connecticut River where independent bookshops, a cooperative grocery, alternative health practitioners, folk music venues, and a bohemian spirit have thrived since the 1970s counterculture movements. The Brattleboro Museum & Art Center, a year-round farmers market, and a schedule of folk, chamber music, and arts events make it culturally one of the richest small towns in New England. Kipling wrote 'The Jungle Book' and 'Captain Courageous' at a home just north of town, and the region's literary heritage runs deep. Both the Vermont and New Hampshire mountains are easily accessible — the Connecticut River Valley opens into ski country in multiple directions. Burlington and Boston are each within two hours, but Brattleboro feels like a complete world unto itself.",
+    "metro": {
+      "name": "Keene, NH",
+      "lat": 42.9334,
+      "lon": -72.2776,
+      "population": 23409,
+      "distance_miles": 20
+    },
+    "major_airport": {
+      "code": "BOS",
+      "name": "Boston Logan International",
+      "lat": 42.3656,
+      "lon": -71.0096,
+      "distance_miles": 110
+    },
+    "static_data": {
+      "crime_score": 7.5,
+      "school_score": 7.8,
+      "real_estate_score": 7.0,
+      "median_home_price": 295000
+    },
+    "culture_tags": [
+      "Arts",
+      "Progressive community",
+      "Vermont character",
+      "River town",
+      "Literary heritage"
+    ]
+  },
+  {
+    "id": "northampton_ma",
+    "name": "Northampton",
+    "state": "MA",
+    "county": "Hampshire County",
+    "lat": 42.3251,
+    "lon": -72.6412,
+    "population": 28549,
+    "elevation_ft": 130,
+    "region": "New England Foothills",
+    "description": "Northampton is one of the finest small cities in New England — a Pioneer Valley college town with Smith College at its heart, a nationally known arts and music scene, an extraordinary restaurant culture, and a progressive, welcoming community. Its walkable downtown on Main Street is consistently ranked among the best in America, with independent bookshops, theaters, cafes, galleries, and specialty food markets. The Connecticut River valley surrounding Northampton is fertile and beautiful, with Mt. Tom and the Holyoke Range providing hiking and skiing within minutes of downtown. The five-college consortium (Smith, Amherst, Hampshire, Mount Holyoke, and UMass) creates a cultural density remarkable for a metro area of its size. Springfield's airport and rail access to Boston and New York make it well-connected while remaining thoroughly small-town in character.",
+    "metro": {
+      "name": "Springfield, MA",
+      "lat": 42.1015,
+      "lon": -72.5898,
+      "population": 155929,
+      "distance_miles": 18
+    },
+    "major_airport": {
+      "code": "BDL",
+      "name": "Bradley International Airport",
+      "lat": 41.9389,
+      "lon": -72.6832,
+      "distance_miles": 37
+    },
+    "static_data": {
+      "crime_score": 7.0,
+      "school_score": 8.2,
+      "real_estate_score": 5.8,
+      "median_home_price": 420000
+    },
+    "culture_tags": [
+      "College town",
+      "Arts",
+      "Walkable",
+      "Pioneer Valley",
+      "Progressive community"
+    ]
+  },
+  {
+    "id": "keene_nh",
+    "name": "Keene",
+    "state": "NH",
+    "county": "Cheshire County",
+    "lat": 42.9334,
+    "lon": -72.2776,
+    "population": 23409,
+    "elevation_ft": 495,
+    "region": "New England Foothills",
+    "description": "Keene has one of the widest and most handsome Main Streets in New England, a broad avenue lined with 19th-century commercial buildings that leads to a classic central common. Keene State College anchors a young, educated population, and the city has a genuine civic pride that shows in its public art, active downtown association, and the annual Pumpkin Festival (which Keene held the world record for the most carved jack-o-lanterns displayed simultaneously). The surrounding Monadnock Region is New Hampshire's most visited hiking area — Mount Monadnock is the second most climbed mountain in the world — and the rivers and forests surrounding Keene offer excellent outdoor recreation year-round. Manchester and its airport are just 45 minutes east, and the Boston area is reachable in under two hours. It offers New Hampshire's advantage of no income tax and no sales tax.",
+    "metro": {
+      "name": "Manchester, NH",
+      "lat": 42.9956,
+      "lon": -71.4548,
+      "population": 115644,
+      "distance_miles": 45
+    },
+    "major_airport": {
+      "code": "MHT",
+      "name": "Manchester-Boston Regional Airport",
+      "lat": 42.9326,
+      "lon": -71.4357,
+      "distance_miles": 44
+    },
+    "static_data": {
+      "crime_score": 7.8,
+      "school_score": 8.0,
+      "real_estate_score": 7.0,
+      "median_home_price": 310000
+    },
+    "culture_tags": [
+      "Walkable",
+      "College town",
+      "Outdoor recreation",
+      "Historic",
+      "No income tax"
+    ]
+  },
+  {
+    "id": "peterborough_nh",
+    "name": "Peterborough",
+    "state": "NH",
+    "county": "Hillsborough County",
+    "lat": 42.8734,
+    "lon": -71.9537,
+    "population": 6418,
+    "elevation_ft": 744,
+    "region": "New England Foothills",
+    "description": "Peterborough is the small New Hampshire town that inspired Thornton Wilder's 'Our Town,' and it retains the character that made it famous — a genuine, unselfconscious New England community with deep roots and a strong sense of itself. The MacDowell Colony (now MacDowell), America's oldest artists' retreat, has been operating in the surrounding forest since 1907, and alumni include Aaron Copland, Willa Cather, Leonard Bernstein, and dozens of Pulitzer Prize winners, giving the town an extraordinary artistic legacy. The Contoocook River runs through town, and Mount Monadnock is just 8 miles away, making outdoor recreation excellent. Peterborough's Main Street has a high-quality collection of independent shops, restaurants, and the beloved Toadstool Bookshop. It has one of the lowest crime rates of any town in this guide and an exceptionally engaged, educated community.",
+    "metro": {
+      "name": "Manchester, NH",
+      "lat": 42.9956,
+      "lon": -71.4548,
+      "population": 115644,
+      "distance_miles": 30
+    },
+    "major_airport": {
+      "code": "MHT",
+      "name": "Manchester-Boston Regional Airport",
+      "lat": 42.9326,
+      "lon": -71.4357,
+      "distance_miles": 30
+    },
+    "static_data": {
+      "crime_score": 9.2,
+      "school_score": 9.0,
+      "real_estate_score": 6.5,
+      "median_home_price": 385000
+    },
+    "culture_tags": [
+      "Arts",
+      "Literary heritage",
+      "Small town character",
+      "Outdoor recreation",
+      "Historic"
+    ]
+  },
+  {
+    "id": "saratoga_springs_ny",
+    "name": "Saratoga Springs",
+    "state": "NY",
+    "county": "Saratoga County",
+    "lat": 43.0834,
+    "lon": -73.7854,
+    "population": 28491,
+    "elevation_ft": 335,
+    "region": "Upstate New York",
+    "description": "Saratoga Springs is one of the great small cities of the American Northeast — a historic spa city whose Victorian architecture, mineral springs, and thoroughbred horse racing tradition give it a distinctive elegance that few towns of its size can match. Broadway (the main street) is lined with boutiques, restaurants, and the legendary Caffè Lena folk music venue, and the Saratoga Race Course transforms the city each summer into the social and sporting capital of upstate New York. The Saratoga Performing Arts Center hosts the Philadelphia Orchestra's summer residency, the New York City Ballet, and major rock and pop concerts in a beautiful outdoor amphitheater in Saratoga Spa State Park. The Adirondacks begin just 30 miles north, and Albany provides full urban services. It's an expensive but extraordinarily rich environment combining culture, history, outdoor recreation, and a vibrant year-round community.",
+    "metro": {
+      "name": "Albany, NY",
+      "lat": 42.6526,
+      "lon": -73.7562,
+      "population": 99224,
+      "distance_miles": 30
+    },
+    "major_airport": {
+      "code": "ALB",
+      "name": "Albany International Airport",
+      "lat": 42.7483,
+      "lon": -73.8017,
+      "distance_miles": 29
+    },
+    "static_data": {
+      "crime_score": 7.5,
+      "school_score": 8.2,
+      "real_estate_score": 5.5,
+      "median_home_price": 440000
+    },
+    "culture_tags": [
+      "Historic",
+      "Horse racing",
+      "Arts",
+      "Spa city",
+      "Adirondack access"
+    ]
+  },
+  {
+    "id": "rhinebeck_ny",
+    "name": "Rhinebeck",
+    "state": "NY",
+    "county": "Dutchess County",
+    "lat": 41.9262,
+    "lon": -73.9124,
+    "population": 2789,
+    "elevation_ft": 225,
+    "region": "Upstate New York",
+    "description": "Rhinebeck is an exceptionally beautiful Hudson Valley village at the heart of Dutchess County's 'American Riviera' — rolling hills, historic estates, horse farms, and apple orchards within easy reach of the Hudson River. The Beekman Arms, established in 1766, is America's oldest continuously operating inn and anchors a charming downtown of boutiques, galleries, and farm-to-table restaurants that draw visitors from New York City on weekends. The surrounding countryside includes the FDR Presidential Library and Hyde Park, Rhinecliff with its Amtrak station, and dozens of working farms open for CSA shares and pick-your-own harvests. Life here moves at a genuinely slower pace, oriented around the land, the seasons, and a community of artists, writers, and food producers. New York City is easily reachable by train in under two hours.",
+    "metro": {
+      "name": "Poughkeepsie, NY",
+      "lat": 41.7004,
+      "lon": -73.9209,
+      "population": 30515,
+      "distance_miles": 18
+    },
+    "major_airport": {
+      "code": "ALB",
+      "name": "Albany International Airport",
+      "lat": 42.7483,
+      "lon": -73.8017,
+      "distance_miles": 55
+    },
+    "static_data": {
+      "crime_score": 9.0,
+      "school_score": 8.5,
+      "real_estate_score": 4.2,
+      "median_home_price": 590000
+    },
+    "culture_tags": [
+      "Hudson Valley",
+      "Historic",
+      "Farm-to-table",
+      "Arts",
+      "NYC accessible"
+    ]
+  },
+  {
+    "id": "woodstock_ny",
+    "name": "Woodstock",
+    "state": "NY",
+    "county": "Ulster County",
+    "lat": 42.0401,
+    "lon": -74.1188,
+    "population": 6037,
+    "elevation_ft": 618,
+    "region": "Upstate New York",
+    "description": "Woodstock, New York, is one of the most storied arts colonies in America — founded as an artists' community in 1902, it was already a nationally famous center of painting, music, and theater long before the 1969 festival that immortalized its name (which was actually held in Bethel, 60 miles away). The town today retains an intensely creative, bohemian character with galleries, recording studios, yoga centers, independent bookshops, excellent restaurants, and a community of musicians and artists who chose to stay permanently. The Catskill Mountains begin immediately at the edge of town, providing excellent hiking, swimming holes, and fall foliage within walking distance of Main Street. Hudson, Woodstock, and the Catskills region have become one of the most sought-after weekend and relocation destinations for New Yorkers, which has driven prices up significantly but also enriched the local cultural scene enormously. The community has a strong environmental ethic and a welcoming, inclusive character.",
+    "metro": {
+      "name": "Kingston, NY",
+      "lat": 41.9279,
+      "lon": -74.0059,
+      "population": 24082,
+      "distance_miles": 16
+    },
+    "major_airport": {
+      "code": "ALB",
+      "name": "Albany International Airport",
+      "lat": 42.7483,
+      "lon": -73.8017,
+      "distance_miles": 55
+    },
+    "static_data": {
+      "crime_score": 8.5,
+      "school_score": 8.0,
+      "real_estate_score": 4.5,
+      "median_home_price": 550000
+    },
+    "culture_tags": [
+      "Arts",
+      "Music heritage",
+      "Catskills",
+      "Bohemian",
+      "NYC accessible"
+    ]
+  },
+  {
+    "id": "kingston_ny",
+    "name": "Kingston",
+    "state": "NY",
+    "county": "Ulster County",
+    "lat": 41.9279,
+    "lon": -74.0059,
+    "population": 24082,
+    "elevation_ft": 305,
+    "region": "Upstate New York",
+    "description": "Kingston was New York's first capital city, and its Stockade district — a remarkable grid of stone and brick buildings dating to the 17th and 18th centuries — is one of the best-preserved historic urban landscapes in the mid-Atlantic. The city experienced a long post-industrial decline but is now in the midst of a genuine creative renaissance, attracting artists, chefs, entrepreneurs, and remote workers from New York City drawn by affordable housing (by regional standards), a vibrant arts scene, and access to the Catskill Mountains just 20 minutes west. The Broadway-Rondout Historic District along the Hudson River has been revitalized with breweries, galleries, boutiques, and restaurants. Kingston sits at the southern gateway to the Catskills and at the edge of the Hudson Valley wine trail, giving residents extraordinary outdoor and cultural access. Catskill Center's hiking trails, paddling on the Hudson, and weekend farm markets complete the picture.",
+    "metro": {
+      "name": "Poughkeepsie, NY",
+      "lat": 41.7004,
+      "lon": -73.9209,
+      "population": 30515,
+      "distance_miles": 24
+    },
+    "major_airport": {
+      "code": "SWF",
+      "name": "Stewart International Airport",
+      "lat": 41.5041,
+      "lon": -74.1048,
+      "distance_miles": 30
+    },
+    "static_data": {
+      "crime_score": 6.8,
+      "school_score": 6.5,
+      "real_estate_score": 6.5,
+      "median_home_price": 320000
+    },
+    "culture_tags": [
+      "Historic",
+      "Arts",
+      "Creative renaissance",
+      "Catskills",
+      "Hudson River"
+    ]
+  },
+  {
+    "id": "new_paltz_ny",
+    "name": "New Paltz",
+    "state": "NY",
+    "county": "Ulster County",
+    "lat": 41.7462,
+    "lon": -74.0887,
+    "population": 7107,
+    "elevation_ft": 197,
+    "region": "Upstate New York",
+    "description": "New Paltz is a small Hudson Valley college town (SUNY New Paltz) with an extraordinary historical legacy — Huguenot Street, established in 1678, is the oldest continuously inhabited street in the United States, with six original stone houses open for tours. The Shawangunk Ridge (the 'Gunks') immediately to the west is one of the world's premier rock climbing destinations and a spectacular hiking corridor, making New Paltz a genuine outdoor recreation hub. The town has an energetic, youthful character fed by the college, with a vibrant independent restaurant scene, farmers market, and community arts organizations. The Hudson River is five miles east, the Catskills are visible to the west, and both Woodstock and Kingston are within easy reach. New York City is reachable in about 90 minutes, making New Paltz an appealing base for remote workers who want genuine small-town living with great outdoor access.",
+    "metro": {
+      "name": "Poughkeepsie, NY",
+      "lat": 41.7004,
+      "lon": -73.9209,
+      "population": 30515,
+      "distance_miles": 12
+    },
+    "major_airport": {
+      "code": "SWF",
+      "name": "Stewart International Airport",
+      "lat": 41.5041,
+      "lon": -74.1048,
+      "distance_miles": 23
+    },
+    "static_data": {
+      "crime_score": 8.0,
+      "school_score": 8.2,
+      "real_estate_score": 5.2,
+      "median_home_price": 420000
+    },
+    "culture_tags": [
+      "College town",
+      "Rock climbing",
+      "Historic",
+      "Outdoor recreation",
+      "NYC accessible"
+    ]
+  },
+  {
+    "id": "cooperstown_ny",
+    "name": "Cooperstown",
+    "state": "NY",
+    "county": "Otsego County",
+    "lat": 42.7001,
+    "lon": -74.9243,
+    "population": 1983,
+    "elevation_ft": 1267,
+    "region": "Upstate New York",
+    "description": "Cooperstown is one of the most beautifully situated and best-preserved small towns in the American Northeast — a 19th-century village on the southern tip of Otsego Lake (the 'Glimmerglass' of James Fenimore Cooper's Leatherstocking Tales) with a remarkably intact streetscape of Victorian and Federal architecture. The National Baseball Hall of Fame brings visitors from across the country, but the town's charms extend far beyond baseball: the Fenimore Art Museum holds a world-class collection of American folk and landscape art, and the Glimmerglass Festival is one of the finest regional opera companies in America. The Otsego Lake shoreline, covered bridge at Fly Creek, and surrounding Catskill foothills provide excellent outdoor recreation. It's a remarkably safe, quiet community with an educated, civic-minded population and strong public schools. Housing prices are moderate relative to most New York destinations, particularly considering the quality of life.",
+    "metro": {
+      "name": "Oneonta, NY",
+      "lat": 42.4534,
+      "lon": -75.0637,
+      "population": 13578,
+      "distance_miles": 22
+    },
+    "major_airport": {
+      "code": "ALB",
+      "name": "Albany International Airport",
+      "lat": 42.7483,
+      "lon": -73.8017,
+      "distance_miles": 63
+    },
+    "static_data": {
+      "crime_score": 9.0,
+      "school_score": 8.5,
+      "real_estate_score": 6.5,
+      "median_home_price": 350000
+    },
+    "culture_tags": [
+      "Historic",
+      "Baseball Hall of Fame",
+      "Arts",
+      "Lakeside",
+      "Small town character"
+    ]
+  },
+  {
+    "id": "lake_placid_ny",
+    "name": "Lake Placid",
+    "state": "NY",
+    "county": "Essex County",
+    "lat": 44.2795,
+    "lon": -73.9821,
+    "population": 2633,
+    "elevation_ft": 1857,
+    "region": "Upstate New York",
+    "description": "Lake Placid is the only town in the world to have hosted two Winter Olympics (1932 and 1980), and the Olympic heritage is woven into its identity — the bobsled run, ski jumps, and speed skating oval are all open to visitors and athletes training year-round. The village sits on Mirror Lake with the High Peaks of the Adirondacks rising behind it, providing some of the finest mountain scenery in the eastern United States and world-class hiking, including access to 46 High Peaks, the Adirondack's highest summits. The main street has a sophisticated collection of restaurants, galleries, and shops, and the community has a year-round vibrancy unusual for a resort town. Lake Placid hosts major events year-round, from the Lake Placid Horse Shows (the oldest in America) to international ski competitions to the Ironman Triathlon. It's expensive, but the outdoor recreation and scenery are unrivaled.",
+    "metro": {
+      "name": "Plattsburgh, NY",
+      "lat": 44.6995,
+      "lon": -73.4529,
+      "population": 19686,
+      "distance_miles": 50
+    },
+    "major_airport": {
+      "code": "PBG",
+      "name": "Plattsburgh International Airport",
+      "lat": 44.6509,
+      "lon": -73.4682,
+      "distance_miles": 50
+    },
+    "static_data": {
+      "crime_score": 8.8,
+      "school_score": 8.0,
+      "real_estate_score": 5.0,
+      "median_home_price": 480000
+    },
+    "culture_tags": [
+      "Olympic heritage",
+      "Skiing",
+      "Adirondacks",
+      "Mountain access",
+      "Outdoor recreation"
+    ]
+  },
+  {
+    "id": "hudson_ny",
+    "name": "Hudson",
+    "state": "NY",
+    "county": "Columbia County",
+    "lat": 42.2529,
+    "lon": -73.7929,
+    "population": 6134,
+    "elevation_ft": 20,
+    "region": "Upstate New York",
+    "description": "Hudson is one of the most improbable transformations of any American small city — a post-industrial whale and fur trading center that has become one of the most vibrant arts destinations in the Northeast, with Warren Street lined with world-class antique shops, galleries, restaurants, and design studios attracting sophisticated visitors from New York City just two hours south by train. The city's 19th-century commercial architecture is remarkably well-preserved, and the views across the Hudson River to the Catskills are stunning. MASS MoCA and Dia:Beacon are within easy day-trip distance, and the Hudson Valley's farm-to-table food culture is among the finest in the country. The community has attracted a remarkable concentration of artists, writers, architects, and creative professionals who have made Hudson their primary home. Housing, while no longer cheap, remains relatively affordable compared to further south in the Hudson Valley.",
+    "metro": {
+      "name": "Albany, NY",
+      "lat": 42.6526,
+      "lon": -73.7562,
+      "population": 99224,
+      "distance_miles": 30
+    },
+    "major_airport": {
+      "code": "ALB",
+      "name": "Albany International Airport",
+      "lat": 42.7483,
+      "lon": -73.8017,
+      "distance_miles": 30
+    },
+    "static_data": {
+      "crime_score": 6.5,
+      "school_score": 7.0,
+      "real_estate_score": 5.8,
+      "median_home_price": 400000
+    },
+    "culture_tags": [
+      "Arts",
+      "Antiques",
+      "Hudson River",
+      "Creative community",
+      "Historic"
+    ]
+  },
+  {
+    "id": "golden_co",
+    "name": "Golden",
+    "state": "CO",
+    "county": "Jefferson County",
+    "lat": 39.7555,
+    "lon": -105.2211,
+    "population": 20467,
+    "elevation_ft": 5675,
+    "region": "Colorado Front Range",
+    "description": "Golden is an exceptionally livable Colorado foothill city that manages to combine authentic Rocky Mountain character with genuine urban amenities — Clear Creek runs through downtown, red rock formations frame the city's western edge, and more than 200 miles of trails are accessible directly from town. Colorado School of Mines gives the city an intellectual dimension, and the craft beer scene (anchored by Coors Brewery but now encompassing a dozen local breweries) and excellent restaurant culture make downtown Golden one of the most pleasant in the Front Range. The Table Mesa neighborhood and South Table Mountain offer direct trail access, and the Mount Falcon and White Ranch Open Space parks are minutes away. Denver is just 16 miles east via US-6 or I-70, giving residents access to the city's full airport, entertainment, and cultural offerings. The foothills climate is somewhat drier and sunnier than Denver proper.",
+    "metro": {
+      "name": "Denver, CO",
+      "lat": 39.7392,
+      "lon": -104.9903,
+      "population": 749144,
+      "distance_miles": 16
+    },
+    "major_airport": {
+      "code": "DEN",
+      "name": "Denver International Airport",
+      "lat": 39.8561,
+      "lon": -104.6737,
+      "distance_miles": 35
+    },
+    "static_data": {
+      "crime_score": 7.8,
+      "school_score": 8.5,
+      "real_estate_score": 4.5,
+      "median_home_price": 580000
+    },
+    "culture_tags": [
+      "Mountain access",
+      "Outdoor recreation",
+      "Craft beer",
+      "College town",
+      "Denver adjacent"
+    ]
+  },
+  {
+    "id": "lyons_co",
+    "name": "Lyons",
+    "state": "CO",
+    "county": "Boulder County",
+    "lat": 40.2246,
+    "lon": -105.2716,
+    "population": 2222,
+    "elevation_ft": 5374,
+    "region": "Colorado Front Range",
+    "description": "Lyons is a tiny, spirited mountain town at the confluence of the North and South St. Vrain rivers, where the flatirons and red rock canyons of the Front Range give way to genuine Rockies terrain. It's beloved among Boulder County's outdoor community for its extraordinary outdoor access — world-class rock climbing at Eldorado Canyon, trout fishing, mountain biking, and hiking are all within minutes of Main Street. The town hosts RockyGrass bluegrass festival each July and Planet Bluegrass events throughout the year, giving it a music culture far outsized for its 2,200 residents. Main Street has a genuine, unpretentious character with local restaurants, an independent music store, and strong community pride. Boulder is just 18 miles south, and the town benefits from being in the Boulder Valley School District without paying Boulder housing prices.",
+    "metro": {
+      "name": "Boulder, CO",
+      "lat": 40.015,
+      "lon": -105.2705,
+      "population": 105112,
+      "distance_miles": 18
+    },
+    "major_airport": {
+      "code": "DEN",
+      "name": "Denver International Airport",
+      "lat": 39.8561,
+      "lon": -104.6737,
+      "distance_miles": 50
+    },
+    "static_data": {
+      "crime_score": 9.0,
+      "school_score": 8.8,
+      "real_estate_score": 5.0,
+      "median_home_price": 540000
+    },
+    "culture_tags": [
+      "Outdoor recreation",
+      "Music festivals",
+      "Rock climbing",
+      "Boulder adjacent",
+      "Small town"
+    ]
+  },
+  {
+    "id": "estes_park_co",
+    "name": "Estes Park",
+    "state": "CO",
+    "county": "Larimer County",
+    "lat": 40.3772,
+    "lon": -105.5217,
+    "population": 6390,
+    "elevation_ft": 7522,
+    "region": "Colorado Front Range",
+    "description": "Estes Park sits at the eastern gateway to Rocky Mountain National Park — the third most visited national park in the United States — and the park's boundaries begin essentially at the edge of town, giving residents immediate access to 415 square miles of alpine wilderness, 60 peaks over 12,000 feet, and resident elk herds that routinely walk through town in the fall rut. The village has a tourism-driven economy with gift shops, restaurants, and hotels, but the permanent community of 6,400 is fiercely proud of its mountain identity and maintains strong community institutions. The Stanley Hotel, which inspired Stephen King's 'The Shining,' sits dramatically above town and hosts year-round events. Estes Park has its own performance arts center, library, and golf course, and the Trail Ridge Road — one of America's highest continuous paved roads — opens a remarkable alpine world each summer. Fort Collins is 35 miles east.",
+    "metro": {
+      "name": "Fort Collins, CO",
+      "lat": 40.5853,
+      "lon": -105.0844,
+      "population": 169810,
+      "distance_miles": 35
+    },
+    "major_airport": {
+      "code": "DEN",
+      "name": "Denver International Airport",
+      "lat": 39.8561,
+      "lon": -104.6737,
+      "distance_miles": 65
+    },
+    "static_data": {
+      "crime_score": 8.5,
+      "school_score": 8.0,
+      "real_estate_score": 4.8,
+      "median_home_price": 520000
+    },
+    "culture_tags": [
+      "National Park gateway",
+      "Mountain access",
+      "Outdoor recreation",
+      "Four seasons",
+      "Elk habitat"
+    ]
+  },
+  {
+    "id": "evergreen_co",
+    "name": "Evergreen",
+    "state": "CO",
+    "county": "Jefferson County",
+    "lat": 39.6333,
+    "lon": -105.3325,
+    "population": 9038,
+    "elevation_ft": 7005,
+    "region": "Colorado Front Range",
+    "description": "Evergreen is an upscale mountain community 30 minutes west of Denver along I-70, set at 7,000 feet in a ponderosa pine forest along Bear Creek, and consistently ranks among the most desirable places to live in Colorado. The schools in Jefferson County (the same district as Golden) are excellent, and the community has a strong civic culture supported by an educated population of professionals, many of whom work in Denver or remotely. Evergreen Lake provides a beautiful focal point for the village center, with ice skating in winter and kayaking in summer, and the surrounding Arapaho National Forest and Jefferson County Open Space offer hundreds of miles of trails. The arts scene is strong — the Center for the Arts Evergreen and Evergreen Players theater company are among the finest community arts organizations in the Denver suburbs. It's one of the more expensive mountain communities in Colorado, but the combination of schools, trails, and Denver access makes it popular.",
+    "metro": {
+      "name": "Denver, CO",
+      "lat": 39.7392,
+      "lon": -104.9903,
+      "population": 749144,
+      "distance_miles": 30
+    },
+    "major_airport": {
+      "code": "DEN",
+      "name": "Denver International Airport",
+      "lat": 39.8561,
+      "lon": -104.6737,
+      "distance_miles": 45
+    },
+    "static_data": {
+      "crime_score": 9.0,
+      "school_score": 9.0,
+      "real_estate_score": 3.8,
+      "median_home_price": 680000
+    },
+    "culture_tags": [
+      "Mountain access",
+      "Good schools",
+      "Outdoor recreation",
+      "Denver adjacent",
+      "Arts"
+    ]
+  },
+  {
+    "id": "manitou_springs_co",
+    "name": "Manitou Springs",
+    "state": "CO",
+    "county": "El Paso County",
+    "lat": 38.86,
+    "lon": -104.9158,
+    "population": 5288,
+    "elevation_ft": 6412,
+    "region": "Colorado Front Range",
+    "description": "Manitou Springs is one of Colorado's most distinctive and lovably eccentric towns — a Victorian spa community at the base of Pikes Peak, built around nine natural mineral springs that attracted health seekers and wealthy tourists in the 19th century. Today it has evolved into a genuine arts community, with galleries, studios, the Emma Crawford coffin races (yes, really), and a Mardi Gras celebration that reflects its funky, irreverent character. The town's position between Colorado Springs (just 5 miles east) and the Garden of the Gods means residents have direct access to world-class red rock hiking immediately out the back door and full urban services a short drive away. The Pikes Peak Cog Railway departs from Manitou Springs, and the Barr Trail — 13 miles of hiking to the summit — begins in town. The community has a strong local identity and welcomes artists, outdoor enthusiasts, and independent thinkers.",
+    "metro": {
+      "name": "Colorado Springs, CO",
+      "lat": 38.8339,
+      "lon": -104.8214,
+      "population": 478961,
+      "distance_miles": 5
+    },
+    "major_airport": {
+      "code": "COS",
+      "name": "Colorado Springs Airport",
+      "lat": 38.8059,
+      "lon": -104.7007,
+      "distance_miles": 10
+    },
+    "static_data": {
+      "crime_score": 7.5,
+      "school_score": 7.5,
+      "real_estate_score": 6.5,
+      "median_home_price": 350000
+    },
+    "culture_tags": [
+      "Arts",
+      "Historic spa town",
+      "Outdoor recreation",
+      "Pikes Peak access",
+      "Bohemian"
+    ]
+  },
+  {
+    "id": "woodland_park_co",
+    "name": "Woodland Park",
+    "state": "CO",
+    "county": "Teller County",
+    "lat": 38.9938,
+    "lon": -105.0569,
+    "population": 7659,
+    "elevation_ft": 8465,
+    "region": "Colorado Front Range",
+    "description": "Woodland Park sits at 8,465 feet on the Ute Pass corridor between Colorado Springs and the Rockies, earning it the nickname 'City Above the Clouds.' From its ridge-top position, views extend north to Pikes Peak and south across the Colorado Springs valley — on clear days, one of the most dramatic panoramas in the Front Range. The community has grown significantly in recent decades as a suburban extension of Colorado Springs, but it maintains a genuine mountain character with excellent trail access to Mueller State Park and the Collegiate Peaks Scenic Byway. The Pikes National Forest surrounds the town on three sides, and Florissant Fossil Beds National Monument is a short drive west. Schools in Teller County receive strong reviews, and the community has a family-oriented, outdoors-focused character.",
+    "metro": {
+      "name": "Colorado Springs, CO",
+      "lat": 38.8339,
+      "lon": -104.8214,
+      "population": 478961,
+      "distance_miles": 18
+    },
+    "major_airport": {
+      "code": "COS",
+      "name": "Colorado Springs Airport",
+      "lat": 38.8059,
+      "lon": -104.7007,
+      "distance_miles": 22
+    },
+    "static_data": {
+      "crime_score": 8.0,
+      "school_score": 7.8,
+      "real_estate_score": 6.0,
+      "median_home_price": 390000
+    },
+    "culture_tags": [
+      "Mountain views",
+      "Colorado Springs adjacent",
+      "Outdoor recreation",
+      "Family-friendly",
+      "High elevation"
+    ]
+  },
+  {
+    "id": "salida_co",
+    "name": "Salida",
+    "state": "CO",
+    "county": "Chaffee County",
+    "lat": 38.5347,
+    "lon": -106.0008,
+    "population": 6009,
+    "elevation_ft": 7083,
+    "region": "Colorado Mountain West",
+    "description": "Salida has emerged as one of Colorado's most beloved small mountain towns — a former railroad hub in the Arkansas River valley that has transformed into a thriving outdoor recreation and arts destination while retaining an authentic, unpretentious character. Downtown's Sackett Street arts district has galleries, studios, breweries, and restaurants that draw visitors from across the state, and the First Friday art walks are genuine community events. The Arkansas River through Salida is one of the best whitewater rivers in the country (Browns Canyon National Monument begins just south), and the town is surrounded by 14ers — Colorado's 14,000-foot peaks — including eight accessible within the Collegiate Peaks wilderness. The annual Fibark whitewater festival is one of the oldest river festivals in the country. Salida is genuinely affordable by Colorado mountain town standards and has a welcoming, egalitarian community.",
+    "metro": {
+      "name": "Colorado Springs, CO",
+      "lat": 38.8339,
+      "lon": -104.8214,
+      "population": 478961,
+      "distance_miles": 100
+    },
+    "major_airport": {
+      "code": "COS",
+      "name": "Colorado Springs Airport",
+      "lat": 38.8059,
+      "lon": -104.7007,
+      "distance_miles": 95
+    },
+    "static_data": {
+      "crime_score": 8.0,
+      "school_score": 7.5,
+      "real_estate_score": 6.0,
+      "median_home_price": 390000
+    },
+    "culture_tags": [
+      "Outdoor recreation",
+      "Arts",
+      "Whitewater",
+      "14er access",
+      "Affordable"
+    ]
+  },
+  {
+    "id": "buena_vista_co",
+    "name": "Buena Vista",
+    "state": "CO",
+    "county": "Chaffee County",
+    "lat": 38.8433,
+    "lon": -106.1319,
+    "population": 3022,
+    "elevation_ft": 7965,
+    "region": "Colorado Mountain West",
+    "description": "Buena Vista is a small but mighty Colorado mountain town in the Collegiate Peaks region, where eight 14,000-foot mountains line the horizon to the west and the Arkansas River runs through town. It has been quietly becoming one of Colorado's most appealing small towns — a genuine community of outdoor enthusiasts, artists, and families who prioritize access to wilderness over urban amenities. Downtown BV (as locals call it) has an improving collection of restaurants, breweries, an independent cinema, and the Mt. Princeton Hot Springs an easy drive away for soaking after a long hike. The ArkAnglers fly shop and Ark Riders whitewater outfitters serve a world-class outdoor recreation economy. Salida is just 25 miles south, and Colorado Springs is 90 miles east — both reachable for urban needs.",
+    "metro": {
+      "name": "Colorado Springs, CO",
+      "lat": 38.8339,
+      "lon": -104.8214,
+      "population": 478961,
+      "distance_miles": 90
+    },
+    "major_airport": {
+      "code": "COS",
+      "name": "Colorado Springs Airport",
+      "lat": 38.8059,
+      "lon": -104.7007,
+      "distance_miles": 90
+    },
+    "static_data": {
+      "crime_score": 8.5,
+      "school_score": 7.5,
+      "real_estate_score": 6.5,
+      "median_home_price": 370000
+    },
+    "culture_tags": [
+      "14er access",
+      "Outdoor recreation",
+      "Small town",
+      "Whitewater",
+      "Mountain community"
+    ]
+  },
+  {
+    "id": "steamboat_springs_co",
+    "name": "Steamboat Springs",
+    "state": "CO",
+    "county": "Routt County",
+    "lat": 40.485,
+    "lon": -106.8317,
+    "population": 13137,
+    "elevation_ft": 6728,
+    "region": "Colorado Mountain West",
+    "description": "Steamboat Springs is one of the most authentic ski towns in Colorado — a genuine Western ranch community that happened to develop world-class skiing, rather than a purpose-built resort. The main street and downtown retain a cowboy character that complements the ski culture, and year-round hot springs soaking at Strawberry Park Hot Springs is a beloved local ritual. The Yampa River runs through town and is one of the most important free-flowing rivers in Colorado, excellent for fishing and paddling. Champagne Powder® — Steamboat's trademarked light, dry snowfall — is legendary among skiers, and the mountain hosts some of the best tree skiing in the Rockies. The Yampa Valley Regional Airport gives Steamboat direct flights to major cities seasonally, and the community has a strong sense of place and outdoor identity.",
+    "metro": {
+      "name": "Denver, CO",
+      "lat": 39.7392,
+      "lon": -104.9903,
+      "population": 749144,
+      "distance_miles": 157
+    },
+    "major_airport": {
+      "code": "HDN",
+      "name": "Yampa Valley Regional Airport",
+      "lat": 40.4812,
+      "lon": -107.2177,
+      "distance_miles": 22
+    },
+    "static_data": {
+      "crime_score": 8.5,
+      "school_score": 8.5,
+      "real_estate_score": 3.0,
+      "median_home_price": 890000
+    },
+    "culture_tags": [
+      "Skiing",
+      "Cowboy culture",
+      "Hot springs",
+      "Outdoor recreation",
+      "Western character"
+    ]
+  },
+  {
+    "id": "glenwood_springs_co",
+    "name": "Glenwood Springs",
+    "state": "CO",
+    "county": "Garfield County",
+    "lat": 39.5505,
+    "lon": -107.3248,
+    "population": 10001,
+    "elevation_ft": 5763,
+    "region": "Colorado Mountain West",
+    "description": "Glenwood Springs is one of Colorado's great historic resort towns, built around Glenwood Hot Springs — the world's largest natural hot springs pool — in a spectacular canyon where the Colorado and Roaring Fork rivers meet. The town's Victorian-era Hotel Colorado hosted Presidents Theodore Roosevelt and William Howard Taft, and the historic downtown retains a grandeur that few Colorado mountain towns can match. Glenwood Canyon, just east of town, is widely considered the most dramatically beautiful stretch of Interstate 70 in the country. Aspen is 42 miles south, and Vail is an hour east, making Glenwood Springs a more affordable base from which to access two of America's premier ski resorts. The combination of hot springs, canyon scenery, river sports, and mountain biking on Sunlight Mountain makes it a compelling four-season destination.",
+    "metro": {
+      "name": "Aspen, CO",
+      "lat": 39.1911,
+      "lon": -106.8175,
+      "population": 7004,
+      "distance_miles": 42
+    },
+    "major_airport": {
+      "code": "EGE",
+      "name": "Eagle County Regional Airport",
+      "lat": 39.6426,
+      "lon": -106.9175,
+      "distance_miles": 33
+    },
+    "static_data": {
+      "crime_score": 7.5,
+      "school_score": 7.5,
+      "real_estate_score": 5.5,
+      "median_home_price": 420000
+    },
+    "culture_tags": [
+      "Hot springs",
+      "Historic",
+      "Mountain access",
+      "Colorado River",
+      "Aspen adjacent"
+    ]
+  },
+  {
+    "id": "durango_co",
+    "name": "Durango",
+    "state": "CO",
+    "county": "La Plata County",
+    "lat": 37.2753,
+    "lon": -107.8801,
+    "population": 19071,
+    "elevation_ft": 6512,
+    "region": "Southwest Mountains",
+    "description": "Durango is one of Colorado's finest and most complete small mountain cities — a town with a genuine Main Avenue, excellent schools, a historic narrow-gauge railroad, world-class outdoor recreation, and a vibrant arts and dining scene, all surrounded by the spectacular San Juan Mountains. The Durango & Silverton Narrow Gauge Railroad, a National Historic Landmark, makes daily runs through breathtaking mountain scenery each summer and has operated continuously since 1882. Fort Lewis College brings a young, diverse population and cultural programming to the community, and the outdoor recreation is legendary: skiing at Purgatory, mountain biking on the famous Colorado Trail, fly-fishing on the Animas River, and hiking in the Weminuche Wilderness. Durango has its own commercial airport with daily flights to Denver, Phoenix, and Denver. It offers a quality of life comparable to Aspen or Telluride at a fraction of the price.",
+    "metro": {
+      "name": "Farmington, NM",
+      "lat": 36.7281,
+      "lon": -108.2087,
+      "population": 45877,
+      "distance_miles": 52
+    },
+    "major_airport": {
+      "code": "DRO",
+      "name": "Durango-La Plata County Airport",
+      "lat": 37.1515,
+      "lon": -107.7537,
+      "distance_miles": 14
+    },
+    "static_data": {
+      "crime_score": 7.8,
+      "school_score": 8.2,
+      "real_estate_score": 5.0,
+      "median_home_price": 520000
+    },
+    "culture_tags": [
+      "Mountain access",
+      "Skiing",
+      "Railroad heritage",
+      "College town",
+      "Four seasons"
+    ]
+  },
+  {
+    "id": "ouray_co",
+    "name": "Ouray",
+    "state": "CO",
+    "county": "Ouray County",
+    "lat": 38.023,
+    "lon": -107.6714,
+    "population": 1067,
+    "elevation_ft": 7812,
+    "region": "Southwest Mountains",
+    "description": "Ouray is called the 'Switzerland of America' for good reason — it sits in a dramatic box canyon carved by the Uncompahgre River, surrounded on three sides by sheer 13,000-foot walls of the San Juan Mountains, with a concentration of Victorian brick architecture that survives nearly intact from its silver mining heyday in the 1880s and 1890s. The Ouray Ice Park, carved into a natural amphitheater on the canyon walls, is the world's first public ice climbing park and draws climbers from every continent. The town's hot springs pool and several private hot tubs fed by natural mineral springs provide legendary après-hiking and après-climbing soaking. The Million Dollar Highway (US-550) south to Silverton is one of America's most spectacular mountain drives. Despite the extraordinary scenery and cultural richness, Ouray is genuinely small — under 1,100 people — and offers a community of remarkable intimacy and warmth.",
+    "metro": {
+      "name": "Montrose, CO",
+      "lat": 38.4783,
+      "lon": -107.8762,
+      "population": 20042,
+      "distance_miles": 26
+    },
+    "major_airport": {
+      "code": "MTJ",
+      "name": "Montrose Regional Airport",
+      "lat": 38.5098,
+      "lon": -107.8938,
+      "distance_miles": 27
+    },
+    "static_data": {
+      "crime_score": 9.5,
+      "school_score": 8.0,
+      "real_estate_score": 4.5,
+      "median_home_price": 560000
+    },
+    "culture_tags": [
+      "Historic",
+      "Mountain scenery",
+      "Ice climbing",
+      "Hot springs",
+      "Victorian architecture"
+    ]
+  },
+  {
+    "id": "taos_nm",
+    "name": "Taos",
+    "state": "NM",
+    "county": "Taos County",
+    "lat": 36.4072,
+    "lon": -105.5731,
+    "population": 6175,
+    "elevation_ft": 6969,
+    "region": "Southwest Mountains",
+    "description": "Taos is one of the most culturally layered places in the United States — a thousand-year-old Pueblo community, a 300-year-old Spanish colonial town, and a 20th-century bohemian arts colony all occupying the same spectacular high desert valley below the Sangre de Cristo Mountains. The Taos Pueblo, a UNESCO World Heritage Site, has been continuously inhabited for over a millennium and remains a living community. The art community here has attracted Georgia O'Keeffe, D.H. Lawrence, Ansel Adams, and hundreds of artists who found inspiration in the extraordinary quality of light and landscape. Taos Ski Valley offers some of the finest expert skiing in the country (recently expanded with new lifts and a gondola), and the Rio Grande Gorge — a 800-foot-deep chasm 10 miles west — is one of New Mexico's most dramatic natural wonders. The combination of Indigenous, Hispanic, and Anglo cultures creates a rich and sometimes tense social fabric that is genuinely unlike anywhere else.",
+    "metro": {
+      "name": "Santa Fe, NM",
+      "lat": 35.687,
+      "lon": -105.9378,
+      "population": 84683,
+      "distance_miles": 71
+    },
+    "major_airport": {
+      "code": "ABQ",
+      "name": "Albuquerque International Sunport",
+      "lat": 35.0402,
+      "lon": -106.609,
+      "distance_miles": 135
+    },
+    "static_data": {
+      "crime_score": 5.5,
+      "school_score": 6.0,
+      "real_estate_score": 6.5,
+      "median_home_price": 360000
+    },
+    "culture_tags": [
+      "Indigenous culture",
+      "Arts",
+      "Skiing",
+      "Historic",
+      "Southwest culture"
+    ]
+  },
+  {
+    "id": "ruidoso_nm",
+    "name": "Ruidoso",
+    "state": "NM",
+    "county": "Lincoln County",
+    "lat": 33.3329,
+    "lon": -105.6574,
+    "population": 8029,
+    "elevation_ft": 6911,
+    "region": "Southwest Mountains",
+    "description": "Ruidoso is a high-altitude mountain resort community in the Sierra Blanca range of southern New Mexico, perched at nearly 7,000 feet in a ponderosa pine forest that feels entirely different from the surrounding Chihuahuan Desert. The Ruidoso Downs racetrack hosts the All American Futurity, the richest quarter-horse race in the world, and horse racing is central to the regional identity. Ski Apache on 11,500-foot Sierra Blanca is the southernmost major ski resort in the United States and is tribally owned by the Mescalero Apache Nation. The town has a genuine resort character with galleries, restaurants, and boutiques serving both the outdoor recreation community and visitors from the Texas and southern New Mexico lowlands. Roswell and its full commercial services are 75 miles east; El Paso is 130 miles south.",
+    "metro": {
+      "name": "Roswell, NM",
+      "lat": 33.3943,
+      "lon": -104.523,
+      "population": 47572,
+      "distance_miles": 73
+    },
+    "major_airport": {
+      "code": "ROW",
+      "name": "Roswell International Air Center",
+      "lat": 33.3016,
+      "lon": -104.5303,
+      "distance_miles": 73
+    },
+    "static_data": {
+      "crime_score": 6.5,
+      "school_score": 6.5,
+      "real_estate_score": 7.5,
+      "median_home_price": 290000
+    },
+    "culture_tags": [
+      "Skiing",
+      "Horse racing",
+      "Mountain resort",
+      "Southwest culture",
+      "Apache heritage"
+    ]
+  },
+  {
+    "id": "prescott_az",
+    "name": "Prescott",
+    "state": "AZ",
+    "county": "Yavapai County",
+    "lat": 34.54,
+    "lon": -112.4685,
+    "population": 45827,
+    "elevation_ft": 5368,
+    "region": "Southwest Mountains",
+    "description": "Prescott is Arizona's former territorial capital and one of the Southwest's finest Victorian cities, with a remarkably intact Courthouse Plaza surrounded by elegant late-19th century commercial buildings and surrounded by nearly 1.7 million acres of Prescott National Forest. At 5,368 feet, it enjoys a genuine four-season climate rare in Arizona — warm summers, crisp falls with golden aspen color, and occasional winter snow — that attracts retirees and families from the Phoenix valley heat below. Whiskey Row, a legendary stretch of saloons on Montezuma Street, is a symbol of the town's frontier heritage, and the Prescott Frontier Days rodeo is one of America's oldest. The Granite Dells — dramatic granite boulder formations north of town — provide exceptional hiking and rock climbing, and Watson and Willow lakes are popular recreation areas. The arts community is strong, with the Prescott Center for the Arts, the Smoki Museum, and a lively gallery scene.",
+    "metro": {
+      "name": "Phoenix, AZ",
+      "lat": 33.4484,
+      "lon": -112.074,
+      "population": 1608139,
+      "distance_miles": 94
+    },
+    "major_airport": {
+      "code": "PHX",
+      "name": "Phoenix Sky Harbor International",
+      "lat": 33.4373,
+      "lon": -112.0078,
+      "distance_miles": 94
+    },
+    "static_data": {
+      "crime_score": 7.0,
+      "school_score": 7.5,
+      "real_estate_score": 6.5,
+      "median_home_price": 380000
+    },
+    "culture_tags": [
+      "Historic",
+      "Four seasons",
+      "Outdoor recreation",
+      "Victorian architecture",
+      "Phoenix accessible"
+    ]
+  },
+  {
+    "id": "sedona_az",
+    "name": "Sedona",
+    "state": "AZ",
+    "county": "Yavapai County",
+    "lat": 34.8697,
+    "lon": -111.761,
+    "population": 10031,
+    "elevation_ft": 4350,
+    "region": "Southwest Mountains",
+    "description": "Sedona sits in one of the most visually spectacular natural settings on Earth — a canyon carved from crimson Supai sandstone, with towering buttes and mesas that glow in unearthly shades of red and orange at sunrise and sunset. The town has become a world-renowned spiritual tourism destination, with energy vortexes, crystal shops, and wellness retreats existing alongside the extraordinary hiking, mountain biking, and Jeep touring that make it an outdoor recreation paradise. The Tlaquepaque Arts & Shopping Village brings a genuine arts community, and the Sedona International Film Festival and Plein Air Festival attract national attention. The Verde Valley School and a community of retirees and remote workers make for a more substantive year-round population than a pure resort town. Flagstaff's university and full services are just 28 miles north via Oak Creek Canyon, one of the most scenic drives in Arizona.",
+    "metro": {
+      "name": "Flagstaff, AZ",
+      "lat": 35.1983,
+      "lon": -111.6513,
+      "population": 76831,
+      "distance_miles": 28
+    },
+    "major_airport": {
+      "code": "FLG",
+      "name": "Flagstaff Pulliam Airport",
+      "lat": 35.1385,
+      "lon": -111.6691,
+      "distance_miles": 29
+    },
+    "static_data": {
+      "crime_score": 7.8,
+      "school_score": 7.8,
+      "real_estate_score": 3.5,
+      "median_home_price": 720000
+    },
+    "culture_tags": [
+      "Red rock scenery",
+      "Outdoor recreation",
+      "Arts",
+      "Spiritual community",
+      "Flagstaff adjacent"
+    ]
+  },
+  {
+    "id": "payson_az",
+    "name": "Payson",
+    "state": "AZ",
+    "county": "Gila County",
+    "lat": 34.2304,
+    "lon": -111.3248,
+    "population": 16220,
+    "elevation_ft": 4961,
+    "region": "Southwest Mountains",
+    "description": "Payson is a mountain escape from Phoenix built into the lower Mogollon Rim — the dramatic 200-mile escarpment that separates the low desert from the high Colorado Plateau — in a ponderosa pine forest at nearly 5,000 feet. The town was Zane Grey's favorite retreat, and he wrote much of his Western fiction in a cabin just north of town (now a museum). Tonto Natural Bridge State Park, 10 miles north, preserves the largest natural travertine bridge in the world over a stunning turquoise pool. Christopher Creek, the East Verde River, and countless forest roads provide excellent fishing, hiking, and OHV recreation in Tonto National Forest. Payson has a working Western character with an annual rodeo, and it feels genuinely different from the retirement communities of lower-elevation Arizona. Phoenix is 90 miles south via the scenic Beeline Highway.",
+    "metro": {
+      "name": "Phoenix, AZ",
+      "lat": 33.4484,
+      "lon": -112.074,
+      "population": 1608139,
+      "distance_miles": 90
+    },
+    "major_airport": {
+      "code": "PHX",
+      "name": "Phoenix Sky Harbor International",
+      "lat": 33.4373,
+      "lon": -112.0078,
+      "distance_miles": 92
+    },
+    "static_data": {
+      "crime_score": 7.0,
+      "school_score": 6.8,
+      "real_estate_score": 7.5,
+      "median_home_price": 290000
+    },
+    "culture_tags": [
+      "Mountain escape",
+      "Phoenix accessible",
+      "Outdoor recreation",
+      "Western character",
+      "Mogollon Rim"
+    ]
+  },
+  {
+    "id": "leavenworth_wa",
+    "name": "Leavenworth",
+    "state": "WA",
+    "county": "Chelan County",
+    "lat": 47.5962,
+    "lon": -120.6615,
+    "population": 2342,
+    "elevation_ft": 1165,
+    "region": "Pacific Northwest",
+    "description": "Leavenworth is a Bavarian-themed mountain village in the Cascade foothills on the Wenatchee River — a transformation that saved the town from economic collapse in the 1960s and now draws millions of visitors to its Germanic architecture, beer halls, nutcracker museum, and legendary Christmas lighting festivals. But beyond the theme, the outdoor recreation is genuinely spectacular: world-class hiking and mountain biking in the Okanogan-Wenatchee National Forest, kayaking and rafting on the Wenatchee River, rock climbing at Icicle Canyon, and Stevens Pass ski area 30 miles west. The orchard country of the Wenatchee Valley surrounds the town, and summer brings a riot of wildflowers in the alpine meadows above. Wenatchee's full services are 24 miles west, and Seattle is reachable in about two hours via US-2 or Stevens Pass. The town has a warm, welcoming community beneath the tourist layer.",
+    "metro": {
+      "name": "Wenatchee, WA",
+      "lat": 47.4235,
+      "lon": -120.3103,
+      "population": 34060,
+      "distance_miles": 24
+    },
+    "major_airport": {
+      "code": "SEA",
+      "name": "Seattle-Tacoma International Airport",
+      "lat": 47.4502,
+      "lon": -122.3088,
+      "distance_miles": 115
+    },
+    "static_data": {
+      "crime_score": 8.5,
+      "school_score": 7.8,
+      "real_estate_score": 5.5,
+      "median_home_price": 460000
+    },
+    "culture_tags": [
+      "Bavarian character",
+      "Outdoor recreation",
+      "Skiing",
+      "Mountain access",
+      "Festival town"
+    ]
+  },
+  {
+    "id": "sisters_or",
+    "name": "Sisters",
+    "state": "OR",
+    "county": "Deschutes County",
+    "lat": 44.2907,
+    "lon": -121.549,
+    "population": 2978,
+    "elevation_ft": 3180,
+    "region": "Pacific Northwest",
+    "description": "Sisters is a small Western-themed Cascade mountain town named for the Three Sisters volcanic peaks that dominate the western skyline, and it has one of the most genuinely pleasant small-town commercial districts in the Pacific Northwest — a compact, walkable Main Avenue of Western storefronts with excellent restaurants, galleries, and outdoor outfitters. The Stitchin' Post quilt shop has made Sisters the quilt capital of Oregon, with the Sisters Outdoor Quilt Show each July displaying over 1,500 quilts hung from every available surface. The Three Sisters Wilderness, Smith Rock State Park, and Bend's full amenities are all within 20-30 minutes, making Sisters an excellent base camp for Central Oregon's legendary outdoor recreation. The high desert climate is sunny (over 300 days of sunshine per year) and dramatically different from the wet Willamette Valley just over the mountains. Bend's explosive growth has increased interest in Sisters as a quieter alternative.",
+    "metro": {
+      "name": "Bend, OR",
+      "lat": 44.0582,
+      "lon": -121.3153,
+      "population": 99178,
+      "distance_miles": 20
+    },
+    "major_airport": {
+      "code": "RDM",
+      "name": "Redmond/Bend Roberts Field Airport",
+      "lat": 44.2541,
+      "lon": -121.1497,
+      "distance_miles": 20
+    },
+    "static_data": {
+      "crime_score": 9.0,
+      "school_score": 8.5,
+      "real_estate_score": 4.5,
+      "median_home_price": 580000
+    },
+    "culture_tags": [
+      "Outdoor recreation",
+      "Quilt festival",
+      "Western character",
+      "Bend adjacent",
+      "Three Sisters views"
+    ]
+  },
+  {
+    "id": "ashland_or",
+    "name": "Ashland",
+    "state": "OR",
+    "county": "Jackson County",
+    "lat": 42.1946,
+    "lon": -122.7095,
+    "population": 20817,
+    "elevation_ft": 1951,
+    "region": "Pacific Northwest",
+    "description": "Ashland is one of the West Coast's most culturally complete small cities — home to the Oregon Shakespeare Festival, which produces 11 plays annually in three theaters and runs from February through October, drawing hundreds of thousands of visitors and supporting an extraordinary restaurant, hotel, and arts infrastructure. Southern Oregon University adds an academic dimension, Lithia Park (designed by the creator of Golden Gate Park's plan) provides a beautiful civic green space along Ashland Creek, and the town has a Mediterranean-like climate of warm, dry summers and mild winters. Mt. Ashland ski area rises directly behind town, and the Cascade and Siskiyou mountains provide outstanding hiking, biking, and whitewater access. The community is progressive, artistically sophisticated, and deeply committed to sustainable living — one of the most thoughtfully livable small towns in the Pacific Northwest.",
+    "metro": {
+      "name": "Medford, OR",
+      "lat": 42.3265,
+      "lon": -122.8756,
+      "population": 83450,
+      "distance_miles": 14
+    },
+    "major_airport": {
+      "code": "MFR",
+      "name": "Rogue Valley International-Medford Airport",
+      "lat": 42.3742,
+      "lon": -122.8735,
+      "distance_miles": 14
+    },
+    "static_data": {
+      "crime_score": 7.5,
+      "school_score": 8.5,
+      "real_estate_score": 5.0,
+      "median_home_price": 530000
+    },
+    "culture_tags": [
+      "Oregon Shakespeare Festival",
+      "Arts",
+      "College town",
+      "Outdoor recreation",
+      "Mediterranean climate"
+    ]
+  },
+  {
+    "id": "jacksonville_or",
+    "name": "Jacksonville",
+    "state": "OR",
+    "county": "Jackson County",
+    "lat": 42.3129,
+    "lon": -122.9682,
+    "population": 3091,
+    "elevation_ft": 1571,
+    "region": "Pacific Northwest",
+    "description": "Jacksonville is Oregon's only National Historic Landmark city — an extraordinarily intact gold rush boomtown of the 1850s where 80 buildings from the frontier era survive in a compact, walkable historic district, including the 1883 Jacksonville Inn and the Beekman House. The Britt Festivals outdoor amphitheater, set in a natural hillside bowl among ancient California black oaks, hosts world-class jazz, classical, bluegrass, and pop concerts each summer in one of the most atmospheric concert settings anywhere. The surrounding Applegate and Illinois valleys are prime wine country, with dozens of boutique wineries, and the Siskiyou Mountains provide hiking, rivers, and swimming holes. Jacksonville is essentially suburban to Medford (just 5 miles east) with full city services and the Rogue Valley airport nearby, but the historic character makes it feel completely independent. Community character is warm, slow-paced, and proud of its frontier heritage.",
+    "metro": {
+      "name": "Medford, OR",
+      "lat": 42.3265,
+      "lon": -122.8756,
+      "population": 83450,
+      "distance_miles": 5
+    },
+    "major_airport": {
+      "code": "MFR",
+      "name": "Rogue Valley International-Medford Airport",
+      "lat": 42.3742,
+      "lon": -122.8735,
+      "distance_miles": 9
+    },
+    "static_data": {
+      "crime_score": 9.5,
+      "school_score": 8.5,
+      "real_estate_score": 5.5,
+      "median_home_price": 500000
+    },
+    "culture_tags": [
+      "Historic",
+      "National Historic Landmark",
+      "Arts festival",
+      "Wine country",
+      "Frontier character"
+    ]
+  },
+  {
+    "id": "hood_river_or",
+    "name": "Hood River",
+    "state": "OR",
+    "county": "Hood River County",
+    "lat": 45.7074,
+    "lon": -121.5217,
+    "population": 8504,
+    "elevation_ft": 200,
+    "region": "Pacific Northwest",
+    "description": "Hood River is one of the Pacific Northwest's most perfectly situated towns — perched on a bench above the Columbia River Gorge, with Mount Hood rising to 11,249 feet immediately to the south and Mount Adams visible across the river in Washington, producing a panorama of volcanic peaks and gorge scenery that stuns every first-time visitor. The town is the world capital of windsurfing and kiteboarding (the Gorge's reliable 25-35mph summer winds are legendary), and mountain biking on the Syncline and Post Canyon trails, skiing on Mt. Hood, and kayaking in the Gorge complete the outdoor recreation portfolio. The Hood River Valley is Oregon's most productive apple and pear country, and the combination of orchards, farm stands, and a thriving craft brewing scene make Hood River's food culture exceptional. The downtown is genuinely walkable, with excellent restaurants, a food cooperative, and a strong community identity. Portland is just over an hour west.",
+    "metro": {
+      "name": "Portland, OR",
+      "lat": 45.5231,
+      "lon": -122.6765,
+      "population": 652503,
+      "distance_miles": 62
+    },
+    "major_airport": {
+      "code": "PDX",
+      "name": "Portland International Airport",
+      "lat": 45.5887,
+      "lon": -122.5975,
+      "distance_miles": 64
+    },
+    "static_data": {
+      "crime_score": 8.2,
+      "school_score": 8.5,
+      "real_estate_score": 4.5,
+      "median_home_price": 560000
+    },
+    "culture_tags": [
+      "Windsurfing",
+      "Mt. Hood access",
+      "Columbia River Gorge",
+      "Farm-to-table",
+      "Portland accessible"
+    ]
+  },
+  {
+    "id": "sandy_or",
+    "name": "Sandy",
+    "state": "OR",
+    "county": "Clackamas County",
+    "lat": 45.3979,
+    "lon": -122.2618,
+    "population": 11584,
+    "elevation_ft": 1000,
+    "region": "Pacific Northwest",
+    "description": "Sandy is a small Pacific Northwest community that serves as the eastern gateway to Mount Hood — Oregon's highest peak and year-round recreation hub — while maintaining its identity as a genuine small town rather than a tourist destination. The historic downtown has a working character with local businesses serving the farming and logging communities of the Sandy River valley, and the Saturday market is a true community gathering. Bull Run Lake, the source of Portland's water supply, is just north, and the Sandy River provides excellent trout fishing, swimming holes, and kayaking within walking distance of downtown. The Ramona Falls trailhead, Mirror Lake, and Timberline Lodge (an iconic Depression-era ski lodge built by the WPA) are all within 20-30 minutes. Portland's full urban amenities are just 25 miles west on US-26, making Sandy an excellent choice for remote workers who want mountain living at city-adjacent prices.",
+    "metro": {
+      "name": "Portland, OR",
+      "lat": 45.5231,
+      "lon": -122.6765,
+      "population": 652503,
+      "distance_miles": 25
+    },
+    "major_airport": {
+      "code": "PDX",
+      "name": "Portland International Airport",
+      "lat": 45.5887,
+      "lon": -122.5975,
+      "distance_miles": 27
+    },
+    "static_data": {
+      "crime_score": 7.8,
+      "school_score": 7.5,
+      "real_estate_score": 6.5,
+      "median_home_price": 380000
+    },
+    "culture_tags": [
+      "Mt. Hood gateway",
+      "Outdoor recreation",
+      "Portland adjacent",
+      "Small town",
+      "River access"
+    ]
+  },
+  {
+    "id": "cottage_grove_or",
+    "name": "Cottage Grove",
+    "state": "OR",
+    "county": "Lane County",
+    "lat": 43.7993,
+    "lon": -123.0579,
+    "population": 9686,
+    "elevation_ft": 648,
+    "region": "Pacific Northwest",
+    "description": "Cottage Grove calls itself the 'Covered Bridge Capital of Oregon,' and the surrounding Lane County countryside has more covered bridges than any other county in the Pacific Northwest — six historic spans within a 10-mile loop drive. The town was the filming location for 'Animal House' (1978) and parts of 'Stand by Me,' and its downtown has a classic small-town Oregon character with a vintage movie theater and local businesses. Dorena Lake, created by a Corps of Engineers dam on the Row River, provides fishing, boating, and camping just south of town, and the Row River Trail follows the old rail line 14 miles from Cottage Grove to Dorena. Eugene — a major university city with a commercial airport — is just 24 miles north, giving Cottage Grove access to full urban services. The Umpqua and Siuslaw National Forests to the east and west provide extensive outdoor recreation.",
+    "metro": {
+      "name": "Eugene, OR",
+      "lat": 44.0521,
+      "lon": -123.0868,
+      "population": 176654,
+      "distance_miles": 24
+    },
+    "major_airport": {
+      "code": "EUG",
+      "name": "Eugene Airport",
+      "lat": 44.1245,
+      "lon": -123.2119,
+      "distance_miles": 27
+    },
+    "static_data": {
+      "crime_score": 6.5,
+      "school_score": 7.0,
+      "real_estate_score": 7.5,
+      "median_home_price": 300000
+    },
+    "culture_tags": [
+      "Covered bridges",
+      "Eugene adjacent",
+      "River access",
+      "Outdoor recreation",
+      "Small town Oregon"
+    ]
+  },
+  {
+    "id": "whitefish_mt",
+    "name": "Whitefish",
+    "state": "MT",
+    "county": "Flathead County",
+    "lat": 48.4115,
+    "lon": -114.3365,
+    "population": 8317,
+    "elevation_ft": 3028,
+    "region": "Montana / Northern Rockies",
+    "description": "Whitefish is the crown jewel of Montana's tourism scene — the gateway to Glacier National Park, home to Whitefish Mountain Resort (one of the finest ski areas in the Northern Rockies), and host to a genuine year-round community that has developed one of the best small-town dining, arts, and outdoor recreation scenes in the Mountain West. Downtown Whitefish has a walkable core of boutiques, galleries, excellent restaurants, breweries, and a movie theater on Central Avenue, and Whitefish Lake provides a stunning setting just blocks from Main Street. The Big Mountain (resort name before commercial rebranding) sits above town and offers dramatic views of Glacier's peaks. The community has grown rapidly as remote workers and retirees from across the country discover it, which has driven prices up considerably but has also enriched the local cultural scene. Kalispell's full services and Glacier Park International Airport are just 14 miles south.",
+    "metro": {
+      "name": "Kalispell, MT",
+      "lat": 48.196,
+      "lon": -114.312,
+      "population": 26064,
+      "distance_miles": 14
+    },
+    "major_airport": {
+      "code": "FCA",
+      "name": "Glacier Park International Airport",
+      "lat": 48.3105,
+      "lon": -114.2559,
+      "distance_miles": 12
+    },
+    "static_data": {
+      "crime_score": 8.5,
+      "school_score": 8.2,
+      "real_estate_score": 3.5,
+      "median_home_price": 690000
+    },
+    "culture_tags": [
+      "Glacier National Park",
+      "Skiing",
+      "Mountain access",
+      "Arts",
+      "Walkable"
+    ]
+  },
+  {
+    "id": "livingston_mt",
+    "name": "Livingston",
+    "state": "MT",
+    "county": "Park County",
+    "lat": 45.6627,
+    "lon": -110.5608,
+    "population": 7344,
+    "elevation_ft": 4503,
+    "region": "Montana / Northern Rockies",
+    "description": "Livingston is one of the most characterful small towns in the West — a classic Northern Pacific Railroad town on the Yellowstone River where the literature and mythology of the American frontier is still palpably alive. The Paradise Valley south of town (along the Yellowstone) is legendary for its scenery — framed by the Absaroka Range and the Beartooth Plateau — and has attracted writers and artists including Thomas McGuane, Jim Harrison, and Peter Fonda, giving Livingston a vibrant intellectual and artistic underpinning unusual for a town of 7,000. Yellowstone National Park is 52 miles south via US-89, and the Yellowstone River provides world-class fly fishing through town and in the Paradise Valley. The historic downtown has excellent restaurants, art galleries, and the Livingston Roundhouse — a stunning Northern Pacific Railroad depot now used as a performing arts center. Bozeman's university, tech economy, and airport are 26 miles west.",
+    "metro": {
+      "name": "Bozeman, MT",
+      "lat": 45.677,
+      "lon": -111.0429,
+      "population": 53293,
+      "distance_miles": 26
+    },
+    "major_airport": {
+      "code": "BZN",
+      "name": "Bozeman Yellowstone International Airport",
+      "lat": 45.7777,
+      "lon": -111.1527,
+      "distance_miles": 30
+    },
+    "static_data": {
+      "crime_score": 7.5,
+      "school_score": 7.5,
+      "real_estate_score": 6.0,
+      "median_home_price": 420000
+    },
+    "culture_tags": [
+      "Literary heritage",
+      "Arts",
+      "Fly fishing",
+      "Yellowstone access",
+      "Western character"
+    ]
+  },
+  {
+    "id": "hamilton_mt",
+    "name": "Hamilton",
+    "state": "MT",
+    "county": "Ravalli County",
+    "lat": 46.2475,
+    "lon": -114.1601,
+    "population": 4867,
+    "elevation_ft": 3572,
+    "region": "Montana / Northern Rockies",
+    "description": "Hamilton is the largest town in the Bitterroot Valley, one of Montana's most beautiful and most rapidly growing areas — a broad agricultural valley flanked to the west by the dramatic wall of the Bitterroot Range (including Trapper Peak at 10,157 feet) and to the east by the gentler Sapphire Mountains. The valley is famous for its orchards, its excellent hunting and fishing, and the remarkable clarity of its blue-sky winter days. The Bitterroot National Forest provides essentially unlimited hiking, horseback riding, and recreation access, and the Selway-Bitterroot Wilderness — one of the largest designated wilderness areas in the Lower 48 — begins at the western boundary. Hamilton itself has a quiet, working-town character with a growing number of restaurants and shops serving an influx of remote workers. Missoula's university, airport, and full services are 47 miles north on US-93.",
+    "metro": {
+      "name": "Missoula, MT",
+      "lat": 46.8721,
+      "lon": -113.994,
+      "population": 75516,
+      "distance_miles": 47
+    },
+    "major_airport": {
+      "code": "MSO",
+      "name": "Missoula Montana Airport",
+      "lat": 46.9163,
+      "lon": -114.0906,
+      "distance_miles": 48
+    },
+    "static_data": {
+      "crime_score": 7.8,
+      "school_score": 7.5,
+      "real_estate_score": 6.5,
+      "median_home_price": 370000
+    },
+    "culture_tags": [
+      "Mountain access",
+      "Outdoor recreation",
+      "Bitterroot Valley",
+      "Missoula adjacent",
+      "Agricultural character"
+    ]
+  },
+  {
+    "id": "red_lodge_mt",
+    "name": "Red Lodge",
+    "state": "MT",
+    "county": "Carbon County",
+    "lat": 45.1868,
+    "lon": -109.2468,
+    "population": 2168,
+    "elevation_ft": 5555,
+    "region": "Montana / Northern Rockies",
+    "description": "Red Lodge is a former coal mining town at the base of the Beartooth Mountains in Carbon County, Montana, and it retains its brick-street, frontier-era downtown while evolving into an outdoor recreation and arts destination. The Beartooth Highway (US-212) — called 'the most beautiful drive in America' by Charles Kuralt — begins in Red Lodge and climbs to 10,947 feet on the way to the northeast entrance of Yellowstone National Park. Red Lodge Mountain ski area rises directly west of town and has a devoted local following. The town has a genuine, unpretentious Western character with rodeos, a small-town hardware store, and neighbors who know each other, but also a growing collection of excellent restaurants and galleries. Billings, Montana's largest city, is 58 miles north via US-212 with full commercial services and the state's busiest airport.",
+    "metro": {
+      "name": "Billings, MT",
+      "lat": 45.7833,
+      "lon": -108.5007,
+      "population": 117116,
+      "distance_miles": 58
+    },
+    "major_airport": {
+      "code": "BIL",
+      "name": "Billings Logan International Airport",
+      "lat": 45.8077,
+      "lon": -108.5428,
+      "distance_miles": 60
+    },
+    "static_data": {
+      "crime_score": 8.8,
+      "school_score": 7.8,
+      "real_estate_score": 6.0,
+      "median_home_price": 420000
+    },
+    "culture_tags": [
+      "Beartooth access",
+      "Skiing",
+      "Western character",
+      "Yellowstone access",
+      "Historic"
+    ]
+  },
+  {
+    "id": "sandpoint_id",
+    "name": "Sandpoint",
+    "state": "ID",
+    "county": "Bonner County",
+    "lat": 48.2766,
+    "lon": -116.5535,
+    "population": 8971,
+    "elevation_ft": 2100,
+    "region": "Idaho / Inland Northwest",
+    "description": "Sandpoint is one of the Pacific Northwest's finest small towns — a lakeside community on the south shore of Lake Pend Oreille, the deepest lake in Idaho (1,158 feet), with the Selkirk and Cabinet mountain ranges rising dramatically on both shores and Schweitzer Mountain Resort just 11 miles north. The downtown is genuinely walkable, with an excellent collection of restaurants, bookshops, galleries, a food cooperative, and a performing arts center anchored by the Panida Theater (1927). Schweitzer offers 2,900 acres of skiing comparable to major Western resorts, and the lake provides summer sailing, kayaking, paddleboarding, and swimming. The community has an educated, outdoor-oriented, politically diverse character that includes long-time residents, recent arrivals from urban California and Washington, and rural families with deep roots. Spokane and its airport are 70 miles west.",
+    "metro": {
+      "name": "Coeur d'Alene, ID",
+      "lat": 47.6788,
+      "lon": -116.7804,
+      "population": 53121,
+      "distance_miles": 48
+    },
+    "major_airport": {
+      "code": "GEG",
+      "name": "Spokane International Airport",
+      "lat": 47.6199,
+      "lon": -117.5338,
+      "distance_miles": 70
+    },
+    "static_data": {
+      "crime_score": 8.0,
+      "school_score": 8.0,
+      "real_estate_score": 5.0,
+      "median_home_price": 520000
+    },
+    "culture_tags": [
+      "Lakeside",
+      "Skiing",
+      "Outdoor recreation",
+      "Arts",
+      "Walkable"
+    ]
+  },
+  {
+    "id": "mccall_id",
+    "name": "McCall",
+    "state": "ID",
+    "county": "Valley County",
+    "lat": 44.9096,
+    "lon": -116.1005,
+    "population": 3085,
+    "elevation_ft": 5021,
+    "region": "Idaho / Inland Northwest",
+    "description": "McCall is a spectacular mountain resort town on the southern shore of Payette Lake in central Idaho's Long Valley, where the lake's crystal-clear water reflects the surrounding ponderosa and lodgepole pine forests and the peaks of the Salmon River Mountains. The Payette National Forest surrounds the town on three sides, providing world-class hiking, mountain biking, snowmobiling, and backcountry skiing. Brundage Mountain Resort rises just north of town and has a loyal following for its consistent powder and family-friendly atmosphere. The Winter Carnival each February features massive snow sculptures and has been drawing visitors since 1924. McCall has an authentic small-town community feel — grocery stores, hardware stores, and local restaurants serving residents year-round — alongside the resort amenities. Boise is 100 miles south, providing full services and a major airport.",
+    "metro": {
+      "name": "Boise, ID",
+      "lat": 43.615,
+      "lon": -116.2023,
+      "population": 235684,
+      "distance_miles": 100
+    },
+    "major_airport": {
+      "code": "BOI",
+      "name": "Boise Airport",
+      "lat": 43.5644,
+      "lon": -116.2228,
+      "distance_miles": 100
+    },
+    "static_data": {
+      "crime_score": 9.0,
+      "school_score": 8.0,
+      "real_estate_score": 5.5,
+      "median_home_price": 480000
+    },
+    "culture_tags": [
+      "Lakeside",
+      "Mountain resort",
+      "Outdoor recreation",
+      "Small town",
+      "Skiing"
+    ]
+  },
+  {
+    "id": "ketchum_id",
+    "name": "Ketchum",
+    "state": "ID",
+    "county": "Blaine County",
+    "lat": 43.6808,
+    "lon": -114.3635,
+    "population": 2689,
+    "elevation_ft": 5820,
+    "region": "Idaho / Inland Northwest",
+    "description": "Ketchum is Ernest Hemingway's final home — he lived, wrote, and is buried here — and the literary connection adds a layer of cultural gravitas to what is already one of the Mountain West's most appealing small towns, adjacent to Sun Valley Resort and its world-class skiing. The town has an exceptionally sophisticated dining, arts, and shopping scene for a community of 2,700, supported by a well-heeled second-home population that has discovered the combination of outdoor recreation and cultural amenity. The Sun Valley Music Festival and the Sun Valley Film Festival bring international artists and audiences each year. The trail system around Ketchum includes the Wood River Trail for cycling and running, and the Sawtooth National Recreation Area begins just north — one of the most spectacular mountain landscapes in Idaho. The Friedman Memorial Airport has regular service to major Western cities, reducing the isolation.",
+    "metro": {
+      "name": "Twin Falls, ID",
+      "lat": 42.5629,
+      "lon": -114.4609,
+      "population": 51807,
+      "distance_miles": 75
+    },
+    "major_airport": {
+      "code": "SUN",
+      "name": "Friedman Memorial Airport",
+      "lat": 43.5048,
+      "lon": -114.2963,
+      "distance_miles": 13
+    },
+    "static_data": {
+      "crime_score": 8.5,
+      "school_score": 8.5,
+      "real_estate_score": 2.5,
+      "median_home_price": 980000
+    },
+    "culture_tags": [
+      "Skiing",
+      "Arts",
+      "Literary heritage",
+      "Mountain access",
+      "Sophisticated"
+    ]
+  },
+  {
+    "id": "traverse_city_mi",
+    "name": "Traverse City",
+    "state": "MI",
+    "county": "Grand Traverse County",
+    "lat": 44.7631,
+    "lon": -85.6206,
+    "population": 15678,
+    "elevation_ft": 597,
+    "region": "Great Lakes",
+    "description": "Traverse City is Michigan's 'Cherry Capital,' the economic and cultural center of a peninsula that produces 75% of the nation's tart cherries, and it combines a remarkable quality of life — excellent schools, a thriving arts scene, walkable downtown, stunning Great Lakes beaches — with a moderate cost of living rare among comparable resort communities. The downtown Front Street has an outstanding collection of independent restaurants, art galleries, a thriving farmers market, and the State Theatre — an art-house cinema run by Michael Moore. Old Mission and Leelanau peninsulas, which bracket Grand Traverse Bay on both sides, have over 40 wineries and some of the most beautiful agricultural landscapes in the Midwest. The Sleeping Bear Dunes National Lakeshore (named the 'Most Beautiful Place in America' by Good Morning America viewers) is 30 miles west. Cherry Capital Airport provides direct flights to several major cities.",
+    "metro": {
+      "name": "Grand Rapids, MI",
+      "lat": 42.9634,
+      "lon": -85.6681,
+      "population": 198917,
+      "distance_miles": 135
+    },
+    "major_airport": {
+      "code": "TVC",
+      "name": "Cherry Capital Airport",
+      "lat": 44.7414,
+      "lon": -85.5822,
+      "distance_miles": 2
+    },
+    "static_data": {
+      "crime_score": 7.5,
+      "school_score": 8.2,
+      "real_estate_score": 6.0,
+      "median_home_price": 420000
+    },
+    "culture_tags": [
+      "Great Lakes",
+      "Wine country",
+      "Outdoor recreation",
+      "Arts",
+      "Walkable"
+    ]
+  },
+  {
+    "id": "petoskey_mi",
+    "name": "Petoskey",
+    "state": "MI",
+    "county": "Emmet County",
+    "lat": 45.3737,
+    "lon": -84.9552,
+    "population": 5670,
+    "elevation_ft": 681,
+    "region": "Great Lakes",
+    "description": "Petoskey is a beautifully positioned northern Michigan town on Little Traverse Bay where Ernest Hemingway spent his summers as a boy and young man, and where he set several of his Nick Adams stories — the bay, the hills, and the northern hardwood forests that shaped his earliest writing are still recognizable. The Gaslight District downtown is one of Michigan's finest, with independent shops, galleries, restaurants, and the Carnegie Art Center within a compact, walkable core. Petoskey stones — fossilized coral found on the bay shore — are the official state stone of Michigan and a local treasure for beachcombers. Harbor Springs and Charlevoix are neighboring resort communities within 20 miles, and Nubs Nob and Boyne Highlands ski areas are minutes away. The community has a strong year-round character supported by excellent schools and a loyal population of residents who love the North.",
+    "metro": {
+      "name": "Traverse City, MI",
+      "lat": 44.7631,
+      "lon": -85.6206,
+      "population": 15678,
+      "distance_miles": 55
+    },
+    "major_airport": {
+      "code": "PLN",
+      "name": "Pellston Regional Airport",
+      "lat": 45.5709,
+      "lon": -84.7962,
+      "distance_miles": 17
+    },
+    "static_data": {
+      "crime_score": 8.5,
+      "school_score": 8.2,
+      "real_estate_score": 6.0,
+      "median_home_price": 395000
+    },
+    "culture_tags": [
+      "Great Lakes",
+      "Literary heritage",
+      "Walkable",
+      "Skiing",
+      "Arts"
+    ]
+  },
+  {
+    "id": "charlevoix_mi",
+    "name": "Charlevoix",
+    "state": "MI",
+    "county": "Charlevoix County",
+    "lat": 45.3179,
+    "lon": -85.2582,
+    "population": 2770,
+    "elevation_ft": 607,
+    "region": "Great Lakes",
+    "description": "Charlevoix is a resort community where Lake Michigan and Lake Charlevoix meet via a channel through the heart of town, and its setting — surrounded by two bodies of exceptional blue water with Beaver Island visible offshore on clear days — is one of the most picturesque in the Midwest. The 'mushroom houses' designed by Earl Young in the 1940s and 50s are unique hobbit-like stone cottages that have made Charlevoix architecturally famous. The downtown has an appealing collection of shops and restaurants serving both year-round residents and the substantial summer visitor population. The Venetian Festival each July and Apple Fest in the fall anchor a year-round calendar of community events. Skiing at Boyne Mountain and Boyne Highlands is accessible in winter, and the sailing on the inland lakes and Beaver Island ferry trips are summer highlights.",
+    "metro": {
+      "name": "Petoskey, MI",
+      "lat": 45.3737,
+      "lon": -84.9552,
+      "population": 5670,
+      "distance_miles": 28
+    },
+    "major_airport": {
+      "code": "PLN",
+      "name": "Pellston Regional Airport",
+      "lat": 45.5709,
+      "lon": -84.7962,
+      "distance_miles": 30
+    },
+    "static_data": {
+      "crime_score": 8.8,
+      "school_score": 8.0,
+      "real_estate_score": 5.0,
+      "median_home_price": 500000
+    },
+    "culture_tags": [
+      "Great Lakes",
+      "Scenic beauty",
+      "Mushroom houses",
+      "Resort character",
+      "Water access"
+    ]
+  },
+  {
+    "id": "marquette_mi",
+    "name": "Marquette",
+    "state": "MI",
+    "county": "Marquette County",
+    "lat": 46.5436,
+    "lon": -87.3954,
+    "population": 20714,
+    "elevation_ft": 928,
+    "region": "Great Lakes",
+    "description": "Marquette is the Upper Peninsula's largest city — a Lake Superior port with a Victorian downtown of brick and brownstone buildings, a vibrant arts scene, Northern Michigan University, and an outdoor recreation culture that takes advantage of the UP's exceptional wilderness. Lake Superior's harbor, framed by the dramatic Presque Isle Park peninsula, gives Marquette a coastal character unlike any other Midwest city, and the waterfront Lakeshore Trail is one of the finest urban trail systems in the region. The surrounding forests, rivers, and waterfalls of the Upper Peninsula — including Pictured Rocks National Lakeshore 45 miles east — provide world-class hiking, mountain biking, and paddling. The community has a devoted local culture with exceptional food cooperatives, independent bookshops, live music venues, and genuine civic pride. Housing is extremely affordable relative to comparable quality-of-life cities elsewhere in the Midwest.",
+    "metro": {
+      "name": "Marquette",
+      "lat": 46.5436,
+      "lon": -87.3954,
+      "population": 20714,
+      "distance_miles": 0
+    },
+    "major_airport": {
+      "code": "MQT",
+      "name": "Sawyer International Airport",
+      "lat": 46.3536,
+      "lon": -87.3954,
+      "distance_miles": 13
+    },
+    "static_data": {
+      "crime_score": 7.5,
+      "school_score": 7.8,
+      "real_estate_score": 7.8,
+      "median_home_price": 270000
+    },
+    "culture_tags": [
+      "Lake Superior",
+      "Arts",
+      "College town",
+      "Outdoor recreation",
+      "Affordable"
+    ]
+  },
+  {
+    "id": "mineral_point_wi",
+    "name": "Mineral Point",
+    "state": "WI",
+    "county": "Iowa County",
+    "lat": 42.8601,
+    "lon": -90.1743,
+    "population": 2513,
+    "elevation_ft": 1135,
+    "region": "Great Lakes",
+    "description": "Mineral Point is Wisconsin's most historically significant small town — the site of the state's first mining settlement, established by Cornish miners in the 1830s, whose stone cottages on Shake Rag Street survive in remarkable condition as Pendarvis State Historic Site. The town has evolved from industrial heritage into one of Wisconsin's premier arts destinations, with dozens of studios, galleries, and craft shops occupying the historic limestone buildings of the compact downtown. The surrounding Driftless Area — a region of dramatic ridges, river valleys, and coulees that was never covered by glaciers — provides exceptional cycling, hiking, and scenic driving that feels entirely unlike the flat Midwest. The Saturday farmers market, the Mineral Point Opera House, and a strong calendar of arts events anchor community life year-round. Madison is 45 miles east, providing full urban services and a major airport.",
+    "metro": {
+      "name": "Madison, WI",
+      "lat": 43.0731,
+      "lon": -89.4012,
+      "population": 269840,
+      "distance_miles": 45
+    },
+    "major_airport": {
+      "code": "MSN",
+      "name": "Dane County Regional Airport",
+      "lat": 43.1399,
+      "lon": -89.3375,
+      "distance_miles": 45
+    },
+    "static_data": {
+      "crime_score": 9.0,
+      "school_score": 8.0,
+      "real_estate_score": 9.0,
+      "median_home_price": 195000
+    },
+    "culture_tags": [
+      "Historic",
+      "Arts",
+      "Cornish heritage",
+      "Driftless Area",
+      "Studio community"
+    ]
+  },
+  {
+    "id": "spring_green_wi",
+    "name": "Spring Green",
+    "state": "WI",
+    "county": "Sauk County",
+    "lat": 43.1726,
+    "lon": -90.0665,
+    "population": 1628,
+    "elevation_ft": 800,
+    "region": "Great Lakes",
+    "description": "Spring Green is a small Wisconsin Driftless town made famous by Frank Lloyd Wright, who established his Taliesin estate and school of architecture on the bluffs above the Wisconsin River here, creating an ongoing artistic pilgrimage site that continues to attract architects and culture enthusiasts from around the world. The American Players Theatre performs classical theater in an outdoor hillside setting from June through October — one of the finest Shakespeare and classical theater companies in the Midwest. The enigmatic House on the Rock, a sprawling complex of extraordinary architectural peculiarity and collection obsession, is just south of town. The Wisconsin River valley here is one of the most beautiful in the Midwest, with sandstone bluffs, canoe camping, and excellent cycling. Madison's full services are 37 miles east.",
+    "metro": {
+      "name": "Madison, WI",
+      "lat": 43.0731,
+      "lon": -89.4012,
+      "population": 269840,
+      "distance_miles": 37
+    },
+    "major_airport": {
+      "code": "MSN",
+      "name": "Dane County Regional Airport",
+      "lat": 43.1399,
+      "lon": -89.3375,
+      "distance_miles": 37
+    },
+    "static_data": {
+      "crime_score": 9.5,
+      "school_score": 8.0,
+      "real_estate_score": 9.0,
+      "median_home_price": 185000
+    },
+    "culture_tags": [
+      "Frank Lloyd Wright",
+      "Arts",
+      "Theater",
+      "Historic",
+      "Driftless Area"
+    ]
+  },
+  {
+    "id": "galena_il",
+    "name": "Galena",
+    "state": "IL",
+    "county": "Jo Daviess County",
+    "lat": 42.4145,
+    "lon": -90.4287,
+    "population": 3300,
+    "elevation_ft": 600,
+    "region": "Great Lakes",
+    "description": "Galena is one of the most perfectly preserved 19th-century towns in America — a lead mining boomtown from the 1840s and 50s where the wealth arrived fast enough to build magnificent Italianate mansions and handsome brick commercial streets, and left fast enough that the town escaped 20th-century redevelopment and survives nearly intact. Ulysses S. Grant's home is preserved as a state historic site, and eight other generals who served in the Civil War came from Galena — a remarkable claim for a small river town. The surrounding Jo Daviess County has rolling, glacier-carved hills (technically Driftless Area) that are among the most scenic in Illinois, and the Mississippi River is minutes west. Downtown Galena's Main Street has become a premier destination for antiques, galleries, wine bars, and boutiques serving Chicago weekenders. The permanent community has a strong local identity beneath the tourism layer.",
+    "metro": {
+      "name": "Dubuque, IA",
+      "lat": 42.5006,
+      "lon": -90.6646,
+      "population": 59302,
+      "distance_miles": 26
+    },
+    "major_airport": {
+      "code": "DBQ",
+      "name": "Dubuque Regional Airport",
+      "lat": 42.402,
+      "lon": -90.7095,
+      "distance_miles": 28
+    },
+    "static_data": {
+      "crime_score": 8.8,
+      "school_score": 7.8,
+      "real_estate_score": 7.5,
+      "median_home_price": 265000
+    },
+    "culture_tags": [
+      "Historic",
+      "Presidential history",
+      "Antiques",
+      "Arts",
+      "Scenic bluffs"
+    ]
+  },
+  {
+    "id": "eureka_springs_ar",
+    "name": "Eureka Springs",
+    "state": "AR",
+    "county": "Carroll County",
+    "lat": 36.4012,
+    "lon": -93.7388,
+    "population": 2137,
+    "elevation_ft": 1463,
+    "region": "Ozark Mountains",
+    "description": "Eureka Springs is the most architecturally peculiar small town in the Ozarks — built entirely on steep limestone hillsides with no two streets intersecting at right angles, creating a labyrinthine streetscape of Victorian houses, art studios, and New Age spiritual centers that tumble down the hillsides in every direction. Founded as a mineral spring health resort in 1879, it became one of the most fashionable spa towns in the Southwest before evolving into its current identity as a quirky arts colony and LGBTQ-friendly community in the Ozark mountains. The Crescent Hotel, known as 'America's Most Haunted Hotel,' and the Christ of the Ozarks statue (a 67-foot white marble figure visible for miles) are among the town's most distinctive landmarks. The surrounding Ozark National Forest provides excellent hiking, caving, and river floating on the Buffalo National River (America's first nationally designated wild and scenic river). Northwest Arkansas's thriving tech, arts, and culinary economy — including Crystal Bridges Museum — is just an hour away.",
+    "metro": {
+      "name": "Rogers, AR",
+      "lat": 36.332,
+      "lon": -94.1186,
+      "population": 68572,
+      "distance_miles": 57
+    },
+    "major_airport": {
+      "code": "XNA",
+      "name": "Northwest Arkansas National Airport",
+      "lat": 36.2819,
+      "lon": -94.3069,
+      "distance_miles": 62
+    },
+    "static_data": {
+      "crime_score": 7.5,
+      "school_score": 6.8,
+      "real_estate_score": 8.5,
+      "median_home_price": 235000
+    },
+    "culture_tags": [
+      "Arts",
+      "Historic spa town",
+      "Quirky character",
+      "LGBTQ-friendly",
+      "Ozarks access"
+    ]
+  },
+  {
+    "id": "walla_walla_wa",
+    "name": "Walla Walla",
+    "state": "WA",
+    "county": "Walla Walla County",
+    "lat": 46.0646,
+    "lon": -118.343,
+    "population": 33799,
+    "elevation_ft": 949,
+    "region": "Pacific Northwest",
+    "description": "Walla Walla has transformed from a wheat and onion farming town into one of Washington State's premier wine destinations, with over 100 wineries and tasting rooms in the city and surrounding valley producing Cabernet Sauvignon, Syrah, and Merlot of national acclaim — and doing so in a downtown that remains genuinely livable and affordable rather than touristified. Whitman College, a respected liberal arts institution, anchors an intellectual and artistic community that supports an excellent public library, performing arts center, and museum. The downtown core has an outstanding collection of independent restaurants, bookshops, and shops in well-maintained historic commercial buildings, and the Walla Walla farmers market operates spring through fall. The Blue Mountains rise to the southeast, providing hiking, skiing at Bluewood, and beautiful drives. Portland is four hours west, and the Walla Walla Regional Airport has daily service to Seattle.",
+    "metro": {
+      "name": "Walla Walla",
+      "lat": 46.0646,
+      "lon": -118.343,
+      "population": 33799,
+      "distance_miles": 0
+    },
+    "major_airport": {
+      "code": "ALW",
+      "name": "Walla Walla Regional Airport",
+      "lat": 46.0949,
+      "lon": -118.2887,
+      "distance_miles": 4
+    },
+    "static_data": {
+      "crime_score": 6.8,
+      "school_score": 7.5,
+      "real_estate_score": 7.5,
+      "median_home_price": 295000
+    },
+    "culture_tags": [
+      "Wine country",
+      "College town",
+      "Walkable",
+      "Outdoor recreation",
+      "Historic"
+    ]
+  },
+  {
+    "id": "banner_elk_nc",
+    "name": "Banner Elk",
+    "state": "NC",
+    "county": "Avery County",
+    "lat": 36.1618,
+    "lon": -81.8707,
+    "population": 1087,
+    "elevation_ft": 3739,
+    "region": "Blue Ridge / Southern Appalachian",
+    "description": "Banner Elk is a small High Country community at 3,739 feet in Avery County, North Carolina, where the combination of altitude and surrounding hardwood forests produces some of the finest fall foliage in the entire Appalachian region — the Elk River and Grandfather Mountain viewshed are breathtaking in October. Beech Mountain and Sugar Mountain ski resorts are minutes away, and Lees-McRae College adds a modest academic presence. The small downtown has restaurants and shops serving the ski and summer tourism community, and the community has a peaceful, unhurried character outside of peak seasons. Blowing Rock and Boone are 15 miles south for more extensive services and cultural amenities. The surrounding countryside has some of the most beautiful mountain farms and meadows in western North Carolina.",
+    "metro": {
+      "name": "Boone, NC",
+      "lat": 36.2168,
+      "lon": -81.6746,
+      "population": 19205,
+      "distance_miles": 15
+    },
+    "major_airport": {
+      "code": "CLT",
+      "name": "Charlotte Douglas International",
+      "lat": 35.2144,
+      "lon": -80.9473,
+      "distance_miles": 115
+    },
+    "static_data": {
+      "crime_score": 9.0,
+      "school_score": 7.0,
+      "real_estate_score": 6.5,
+      "median_home_price": 370000
+    },
+    "culture_tags": [
+      "Skiing",
+      "Fall foliage",
+      "Mountain access",
+      "Outdoor recreation",
+      "Small mountain community"
+    ]
+  },
+  {
+    "id": "sylva_nc",
+    "name": "Sylva",
+    "state": "NC",
+    "county": "Jackson County",
+    "lat": 35.3734,
+    "lon": -83.2263,
+    "population": 2643,
+    "elevation_ft": 2047,
+    "region": "Blue Ridge / Southern Appalachian",
+    "description": "Sylva is the county seat of Jackson County and a gateway town to the Great Smoky Mountains with more character and community depth than its small size might suggest. The historic courthouse, perched dramatically on a hill above downtown, is one of the most photographed images in western North Carolina, and the Main Street below has an eclectic mix of independent shops, restaurants, and breweries with a genuine local patronage. Western Carolina University in nearby Cullowhee (6 miles east) brings students and academic programming that enriches the community. The Tuckasegee River provides excellent trout fishing through the valley, and the Nantahala National Forest and Great Smoky Mountains begin immediately at the edges of the county. Housing is affordable by western NC standards, and the town has an authentic, unpretentious mountain character.",
+    "metro": {
+      "name": "Asheville, NC",
+      "lat": 35.5951,
+      "lon": -82.5515,
+      "population": 94589,
+      "distance_miles": 52
+    },
+    "major_airport": {
+      "code": "AVL",
+      "name": "Asheville Regional Airport",
+      "lat": 35.4362,
+      "lon": -82.5418,
+      "distance_miles": 52
+    },
+    "static_data": {
+      "crime_score": 7.5,
+      "school_score": 7.0,
+      "real_estate_score": 8.5,
+      "median_home_price": 235000
+    },
+    "culture_tags": [
+      "Mountain access",
+      "Affordable",
+      "University adjacent",
+      "Small town character",
+      "Great Smokies"
+    ]
+  },
+  {
+    "id": "bryson_city_nc",
+    "name": "Bryson City",
+    "state": "NC",
+    "county": "Swain County",
+    "lat": 35.4318,
+    "lon": -83.4499,
+    "population": 1490,
+    "elevation_ft": 1736,
+    "region": "Blue Ridge / Southern Appalachian",
+    "description": "Bryson City is a small Appalachian town on the Tuckasegee River at the edge of Swain County, North Carolina, and it serves as one of the most intimate gateway communities to the Great Smoky Mountains National Park — the Deep Creek area, with its beloved tubing, waterfall hikes, and camping, begins just outside town. The Great Smoky Mountains Railroad, operating since 1988, makes excursion runs through spectacular river gorges to Dillsboro and into the Nantahala Gorge on vintage diesel and steam locomotives, and has become the town's signature attraction. The Nantahala Outdoor Center, one of America's premier whitewater outfitters, operates just 8 miles south in the Nantahala Gorge. Main Street has an improving collection of breweries, restaurants, and outdoor outfitters serving the growing adventure tourism economy. Housing is among the most affordable in the Great Smoky Mountains region.",
+    "metro": {
+      "name": "Asheville, NC",
+      "lat": 35.5951,
+      "lon": -82.5515,
+      "population": 94589,
+      "distance_miles": 58
+    },
+    "major_airport": {
+      "code": "AVL",
+      "name": "Asheville Regional Airport",
+      "lat": 35.4362,
+      "lon": -82.5418,
+      "distance_miles": 58
+    },
+    "static_data": {
+      "crime_score": 7.5,
+      "school_score": 6.5,
+      "real_estate_score": 9.0,
+      "median_home_price": 210000
+    },
+    "culture_tags": [
+      "National Park gateway",
+      "Whitewater",
+      "Train excursions",
+      "Affordable",
+      "Outdoor recreation"
+    ]
+  },
+  {
+    "id": "galax_va",
+    "name": "Galax",
+    "state": "VA",
+    "county": "Independent City",
+    "lat": 36.6618,
+    "lon": -80.9237,
+    "population": 6837,
+    "elevation_ft": 2593,
+    "region": "Southwest Virginia / Appalachian",
+    "description": "Galax calls itself the 'World's Capital of Old Time Mountain Music,' and the claim is backed by substance — the Galax Fiddlers' Convention, held continuously since 1935, is the oldest and largest old-time and bluegrass music contest in the world, drawing hundreds of bands and thousands of listeners to the Rex Theatre and local parks each August. The Blue Ridge Parkway begins just north of town, and the New River Trail State Park — 57 miles of rail-trail along the New River — provides excellent cycling and hiking. The town has a working-class, authentic Appalachian character with low housing costs and a strong local identity rooted in traditional music, textile manufacturing history, and mountain farming culture. The community is genuinely welcoming to newcomers who respect its heritage, and the surrounding landscape of the Carroll and Grayson County highlands is spectacular. Roanoke is 70 miles north for full urban services.",
+    "metro": {
+      "name": "Galax/Fries area",
+      "lat": 36.6618,
+      "lon": -80.9237,
+      "population": 6837,
+      "distance_miles": 0
+    },
+    "major_airport": {
+      "code": "ROA",
+      "name": "Roanoke-Blacksburg Regional Airport",
+      "lat": 37.3255,
+      "lon": -79.9754,
+      "distance_miles": 70
+    },
+    "static_data": {
+      "crime_score": 6.5,
+      "school_score": 6.5,
+      "real_estate_score": 9.5,
+      "median_home_price": 160000
+    },
+    "culture_tags": [
+      "Old-time music",
+      "Blue Ridge Parkway",
+      "Affordable",
+      "Appalachian culture",
+      "Trail access"
+    ]
+  },
+  {
+    "id": "covington_va",
+    "name": "Covington",
+    "state": "VA",
+    "county": "Independent City",
+    "lat": 37.7937,
+    "lon": -79.9939,
+    "population": 5961,
+    "elevation_ft": 1240,
+    "region": "Shenandoah / Blue Ridge",
+    "description": "Covington is a small Allegheny Highlands city that has remained largely undiscovered while offering remarkable mountain access at rock-bottom prices — Lake Moomaw (a pristine mountain reservoir created by the Gathright Dam) is 10 miles north, Douthat State Park (with some of Virginia's best hiking trails) is 10 miles east, and the Warm Springs pools — natural thermal springs used since the 18th century — are just 20 miles west in Bath County. The Allegheny Highlands region surrounding Covington is genuinely remote and beautiful, with the George Washington National Forest covering much of the landscape. The community has a paper mill heritage and a working-town character that keeps home prices exceptionally low even by Virginia standards. Roanoke's full services and hospital system are 36 miles east, and the Roanoke-Blacksburg Regional Airport is under 40 miles away.",
+    "metro": {
+      "name": "Roanoke, VA",
+      "lat": 37.271,
+      "lon": -79.9414,
+      "population": 100011,
+      "distance_miles": 36
+    },
+    "major_airport": {
+      "code": "ROA",
+      "name": "Roanoke-Blacksburg Regional Airport",
+      "lat": 37.3255,
+      "lon": -79.9754,
+      "distance_miles": 37
+    },
+    "static_data": {
+      "crime_score": 6.5,
+      "school_score": 6.5,
+      "real_estate_score": 9.8,
+      "median_home_price": 145000
+    },
+    "culture_tags": [
+      "Affordable",
+      "Mountain access",
+      "Lake access",
+      "Remote",
+      "Allegheny Highlands"
+    ]
+  },
+  {
+    "id": "chelan_wa",
+    "name": "Chelan",
+    "state": "WA",
+    "county": "Chelan County",
+    "lat": 47.8401,
+    "lon": -120.0207,
+    "population": 3962,
+    "elevation_ft": 1129,
+    "region": "Pacific Northwest",
+    "description": "Chelan sits at the southern tip of Lake Chelan — a glacier-carved fjord stretching 55 miles into the Cascade Mountains, one of the deepest lakes in the United States — and the town has a distinctly Mediterranean character with apple orchards on the hillsides, warm summer sunshine, and a wine-producing region that has emerged as one of Washington State's finest. The town serves as the hub for the Lake Chelan National Recreation Area, and the passenger ferry to Stehekin — the most remote community in the contiguous United States, accessible only by ferry, small plane, or foot — departs from Chelan's dock. The Cascade Mountains surround the lake on three sides with hiking, backpacking, and spectacular wildflower meadows. The Chelan downtown has an improving restaurant and winery tasting room scene, and the summer economy is robust. Wenatchee is 38 miles south for full services.",
+    "metro": {
+      "name": "Wenatchee, WA",
+      "lat": 47.4235,
+      "lon": -120.3103,
+      "population": 34060,
+      "distance_miles": 38
+    },
+    "major_airport": {
+      "code": "EAT",
+      "name": "Pangborn Memorial Airport",
+      "lat": 47.3988,
+      "lon": -120.2077,
+      "distance_miles": 40
+    },
+    "static_data": {
+      "crime_score": 8.0,
+      "school_score": 7.5,
+      "real_estate_score": 5.5,
+      "median_home_price": 460000
+    },
+    "culture_tags": [
+      "Lakeside",
+      "Wine country",
+      "Cascade access",
+      "Outdoor recreation",
+      "Scenic beauty"
+    ]
+  },
+  {
+    "id": "lewisburg_wv_2",
+    "name": "Charles Town",
+    "state": "WV",
+    "county": "Jefferson County",
+    "lat": 39.2887,
+    "lon": -77.8594,
+    "population": 5862,
+    "elevation_ft": 535,
+    "region": "Shenandoah / Blue Ridge",
+    "description": "Charles Town is a historic Eastern Panhandle community where John Brown was tried and hanged in 1859, setting in motion the final events leading to the Civil War — a history that gives the town a gravity unusual even for Virginia or West Virginia. The Jefferson County courthouse where Brown was convicted still stands downtown, and Harpers Ferry National Historical Park is just 8 miles north, one of the most important and evocative Civil War sites in America. The Appalachian Trail crosses the Potomac River at Harpers Ferry, making the area a major corridor for thru-hikers. The Eastern Panhandle has become a bedroom community for Washington DC workers seeking affordable housing — the Virginia Railway Express and MARC commuter trains provide service to the DC metro area. Charles Town Races & Slots operates a gaming facility that funds county services, and the community has a mix of long-time West Virginians and DC-area transplants.",
+    "metro": {
+      "name": "Martinsburg, WV",
+      "lat": 39.4565,
+      "lon": -77.9639,
+      "population": 19597,
+      "distance_miles": 12
+    },
+    "major_airport": {
+      "code": "IAD",
+      "name": "Washington Dulles International",
+      "lat": 38.9531,
+      "lon": -77.4565,
+      "distance_miles": 47
+    },
+    "static_data": {
+      "crime_score": 7.0,
+      "school_score": 7.0,
+      "real_estate_score": 8.0,
+      "median_home_price": 280000
+    },
+    "culture_tags": [
+      "Civil War history",
+      "Appalachian Trail",
+      "DC commutable",
+      "Historic",
+      "Harpers Ferry adjacent"
+    ]
+  },
+  {
+    "id": "telluride_co",
+    "name": "Telluride",
+    "state": "CO",
+    "county": "San Miguel County",
+    "lat": 37.9375,
+    "lon": -107.8123,
+    "population": 2575,
+    "elevation_ft": 8750,
+    "region": "Colorado Mountain West",
+    "description": "Telluride is arguably the most spectacularly situated town in the United States — a box canyon ringed by 13,000-foot walls, with the town's Victorian streetscape accessible by a free gondola from the adjacent Mountain Village resort and Bridal Veil Falls (Colorado's highest free-falling waterfall) visible from every corner of town. The Telluride Bluegrass Festival, Telluride Film Festival, and Telluride Jazz Celebration bring world-class cultural programming each summer to complement the extraordinary skiing. The town is a National Historic Landmark for its well-preserved mining-era architecture, and the Telluride Historical Museum chronicles the boisterous silver boom era when Butch Cassidy robbed his first bank here in 1889. The community is genuinely tight-knit — roughly 2,500 permanent residents — with a fierce independent spirit and commitment to preserving the town's character against overdevelopment. Home prices are extraordinary, but the setting and quality of life are unmatched.",
+    "metro": {
+      "name": "Montrose, CO",
+      "lat": 38.4783,
+      "lon": -107.8762,
+      "population": 20042,
+      "distance_miles": 65
+    },
+    "major_airport": {
+      "code": "TEX",
+      "name": "Telluride Regional Airport",
+      "lat": 37.9538,
+      "lon": -107.9087,
+      "distance_miles": 5
+    },
+    "static_data": {
+      "crime_score": 9.0,
+      "school_score": 9.0,
+      "real_estate_score": 1.5,
+      "median_home_price": 1800000
+    },
+    "culture_tags": [
+      "Skiing",
+      "Film festival",
+      "National Historic Landmark",
+      "Mountain scenery",
+      "Arts festival"
+    ]
+  },
+  {
+    "id": "cle_elum_wa",
+    "name": "Cle Elum",
+    "state": "WA",
+    "county": "Kittitas County",
+    "lat": 47.1951,
+    "lon": -120.9382,
+    "population": 2166,
+    "elevation_ft": 1868,
+    "region": "Pacific Northwest",
+    "description": "Cle Elum is a small coal-mining heritage town in the Kittitas Valley on the eastern slopes of the Cascades, positioned along I-90 as the first significant community east of Snoqualmie Pass — giving it exceptional highway access to both Seattle (80 miles west) and the outdoor recreation of the Stuart Range and the Alpine Lakes Wilderness. The town has a genuine working-class Pacific Northwest character with brick commercial buildings on First Street, local diners, and community events like the annual Threshing Bee that celebrate its agricultural and logging heritage. Snoqualmie Pass ski area (with four resorts in one), Lake Cle Elum for boating and fishing, the John Wayne Pioneer Trail, and hiking in the Teanaway Community Forest provide outstanding outdoor recreation year-round. The surrounding Kittitas Valley wine region has several tasting rooms, and the town is attracting remote workers seeking affordable mountain living. Roslyn, a neighboring town famous as the exterior filming location for 'Northern Exposure,' is just 2 miles away.",
+    "metro": {
+      "name": "Ellensburg, WA",
+      "lat": 46.9965,
+      "lon": -120.5478,
+      "population": 22047,
+      "distance_miles": 25
+    },
+    "major_airport": {
+      "code": "SEA",
+      "name": "Seattle-Tacoma International Airport",
+      "lat": 47.4502,
+      "lon": -122.3088,
+      "distance_miles": 80
+    },
+    "static_data": {
+      "crime_score": 8.0,
+      "school_score": 7.5,
+      "real_estate_score": 6.5,
+      "median_home_price": 360000
+    },
+    "culture_tags": [
+      "Seattle accessible",
+      "Mountain access",
+      "Outdoor recreation",
+      "Affordable",
+      "Heritage character"
+    ]
+  },
+  {
+    "id": "montpelier_vt",
+    "name": "Montpelier",
+    "state": "VT",
+    "county": "Washington County",
+    "lat": 44.2601,
+    "lon": -72.5754,
+    "population": 8074,
+    "elevation_ft": 525,
+    "region": "New England Foothills",
+    "description": "Montpelier is the smallest state capital in the United States by population — under 8,000 residents — and it punches astonishingly far above its weight in civic culture, local food, independent bookshops, and community engagement. The Vermont Law School, the New England Culinary Institute (now relocated but leaving a lasting restaurant culture), and a concentration of state government professionals have created an educated, civically active community. The golden dome of the State House is visible from the main commercial street, and the food co-op, weekly farmers market, and excellent restaurants make Montpelier nationally known as a model of sustainable local food culture. The Green Mountains are immediately accessible to the east and west for hiking and skiing at Sugarbush and Mad River Glen. The community has a fierce local identity and a warmth toward newcomers that is authentically Vermont.",
+    "metro": {
+      "name": "Burlington, VT",
+      "lat": 44.4759,
+      "lon": -73.2121,
+      "population": 45012,
+      "distance_miles": 38
+    },
+    "major_airport": {
+      "code": "BTV",
+      "name": "Burlington International Airport",
+      "lat": 44.472,
+      "lon": -73.1533,
+      "distance_miles": 38
+    },
+    "static_data": {
+      "crime_score": 8.5,
+      "school_score": 8.8,
+      "real_estate_score": 7.0,
+      "median_home_price": 295000
+    },
+    "culture_tags": [
+      "State capital",
+      "Vermont character",
+      "Local food culture",
+      "Arts",
+      "Small community"
+    ]
+  },
+  {
+    "id": "blowing_rock_nc",
+    "name": "Blowing Rock",
+    "state": "NC",
+    "county": "Watauga County",
+    "lat": 36.1335,
+    "lon": -81.6762,
+    "population": 1441,
+    "elevation_ft": 3580,
+    "region": "Blue Ridge / Southern Appalachian",
+    "description": "Blowing Rock is a Blue Ridge Parkway resort village perched at 3,580 feet with spectacular views across the Johns River Gorge that gave the town its name — legend holds that the gorge's updrafts blow light objects back upward. The compact Main Street has an upscale collection of galleries, boutiques, and restaurants with a long tradition of summer tourism dating to the 19th century when wealthy lowlanders came to escape the heat. The Blowing Rock Art and History Museum, the Appalachian Heritage Museum, and a calendar of festivals anchor the cultural scene. The Tweetsie Railroad — a narrow-gauge steam railway and Western theme park beloved by generations of NC mountain families — is just north of town. Boone's full services and Appalachian State University are 9 miles away, and the Blue Ridge Parkway connections to Grandfather Mountain and Moses Cone Memorial Park are minutes from downtown.",
+    "metro": {
+      "name": "Boone, NC",
+      "lat": 36.2168,
+      "lon": -81.6746,
+      "population": 19205,
+      "distance_miles": 9
+    },
+    "major_airport": {
+      "code": "CLT",
+      "name": "Charlotte Douglas International",
+      "lat": 35.2144,
+      "lon": -80.9473,
+      "distance_miles": 107
+    },
+    "static_data": {
+      "crime_score": 9.2,
+      "school_score": 8.0,
+      "real_estate_score": 4.5,
+      "median_home_price": 580000
+    },
+    "culture_tags": [
+      "Arts",
+      "Blue Ridge Parkway",
+      "Historic resort",
+      "Mountain views",
+      "Boone adjacent"
+    ]
+  },
+  {
+    "id": "erwin_tn",
+    "name": "Erwin",
+    "state": "TN",
+    "county": "Unicoi County",
+    "lat": 36.1437,
+    "lon": -82.4171,
+    "population": 6326,
+    "elevation_ft": 1706,
+    "region": "Blue Ridge / Southern Appalachian",
+    "description": "Erwin is an Appalachian Trail town with a genuine, unvarnished mountain character — the famous Nolichucky Gorge section of the AT passes through here, and the Nolichucky River is one of the finest whitewater rivers in the East, drawing kayakers and rafters from across the region. Unaka Mountain (5,200 feet) rises immediately to the east in the Cherokee National Forest, and the surrounding Iron Mountains provide exceptional hiking and the famous Appalachian Trail stretches. The town has a working-class Appalachian character with low housing costs and a tight, neighborly community, and a small but growing collection of trail-focused businesses serving hikers and outdoor enthusiasts. Johnson City's hospitals, airport, and East Tennessee State University are just 17 miles north. Home prices are among the lowest of any mountain-adjacent town in the entire Appalachian region.",
+    "metro": {
+      "name": "Johnson City, TN",
+      "lat": 36.3134,
+      "lon": -82.3535,
+      "population": 71046,
+      "distance_miles": 17
+    },
+    "major_airport": {
+      "code": "TRI",
+      "name": "Tri-Cities Regional Airport",
+      "lat": 36.4752,
+      "lon": -82.4074,
+      "distance_miles": 23
+    },
+    "static_data": {
+      "crime_score": 6.8,
+      "school_score": 6.5,
+      "real_estate_score": 9.5,
+      "median_home_price": 155000
+    },
+    "culture_tags": [
+      "Appalachian Trail",
+      "Whitewater",
+      "Mountain access",
+      "Affordable",
+      "Trail town"
+    ]
+  },
+  {
+    "id": "grants_pass_or",
+    "name": "Grants Pass",
+    "state": "OR",
+    "county": "Josephine County",
+    "lat": 42.4388,
+    "lon": -123.3284,
+    "population": 38988,
+    "elevation_ft": 948,
+    "region": "Pacific Northwest",
+    "description": "Grants Pass is a Southern Oregon river town at a sweet spot between mountains and mild climate — warm, dry summers, mild winters, and the Rogue River running through town make it an exceptional base for outdoor recreation at a fraction of the cost of Asheville or other Appalachian mountain towns with comparable recreation. The Rogue River is one of the original eight Wild and Scenic Rivers designated by Congress in 1968, with world-class rafting, jet boating, and fly fishing from town down through the Rogue River-Siskiyou National Forest. The Grants Pass Cavemen and the Tuesday-Saturday farmers market reflect a strong local identity rooted in Southern Oregon's independent character. The downtown has an improving restaurant and arts scene, and the Josephine County area has a strong small farm and food production community. Medford and the Rogue Valley International Airport are just 28 miles east.",
+    "metro": {
+      "name": "Medford, OR",
+      "lat": 42.3265,
+      "lon": -122.8756,
+      "population": 83450,
+      "distance_miles": 28
+    },
+    "major_airport": {
+      "code": "MFR",
+      "name": "Rogue Valley International-Medford Airport",
+      "lat": 42.3742,
+      "lon": -122.8735,
+      "distance_miles": 29
+    },
+    "static_data": {
+      "crime_score": 5.8,
+      "school_score": 6.5,
+      "real_estate_score": 7.5,
+      "median_home_price": 285000
+    },
+    "culture_tags": [
+      "Rogue River",
+      "Outdoor recreation",
+      "Affordable",
+      "Wild and Scenic River",
+      "Medford adjacent"
+    ]
+  },
+  {
+    "id": "port_townsend_wa",
+    "name": "Port Townsend",
+    "state": "WA",
+    "county": "Jefferson County",
+    "lat": 48.1181,
+    "lon": -122.7601,
+    "population": 9996,
+    "elevation_ft": 39,
+    "region": "Pacific Northwest",
+    "description": "Port Townsend is an extraordinary Victorian seaport on the Olympic Peninsula — a town that was expected to become the major Pacific Northwest port and whose ambitions produced an architectural legacy of Victorian commercial and residential buildings unmatched in the Pacific Northwest, now preserved as a National Historic District. The town's maritime heritage lives on in the Northwest Maritime Center, the annual Wooden Boat Festival (one of the world's largest), and a working boatyard and marina that still builds and restores wooden vessels. The arts community is robust and intentional — Centrum brings world-class arts residencies and workshops to Fort Worden State Park, and the literary and musical scenes are exceptional for a town of 10,000. The Olympic Mountains rise directly behind town, and ferry service to Whidbey Island and Seattle connects Port Townsend to the broader Puget Sound region. The climate is unusually dry for the Olympic Peninsula, benefiting from a rain shadow.",
+    "metro": {
+      "name": "Seattle, WA",
+      "lat": 47.6062,
+      "lon": -122.3321,
+      "population": 749256,
+      "distance_miles": 55
+    },
+    "major_airport": {
+      "code": "SEA",
+      "name": "Seattle-Tacoma International Airport",
+      "lat": 47.4502,
+      "lon": -122.3088,
+      "distance_miles": 60
+    },
+    "static_data": {
+      "crime_score": 8.0,
+      "school_score": 8.5,
+      "real_estate_score": 5.5,
+      "median_home_price": 475000
+    },
+    "culture_tags": [
+      "Maritime heritage",
+      "Victorian architecture",
+      "Arts",
+      "Wooden boats",
+      "Olympic Peninsula"
+    ]
+  },
+  {
+    "id": "franklin_nc",
+    "name": "Franklin",
+    "state": "NC",
+    "county": "Macon County",
+    "lat": 35.1829,
+    "lon": -83.3813,
+    "population": 3849,
+    "elevation_ft": 2113,
+    "region": "Blue Ridge / Southern Appalachian",
+    "description": "Franklin is the 'Gem Capital of the World,' because the surrounding hills of Macon County contain ruby, sapphire, rhodolite garnet, and other precious stones that visitors can mine for themselves at dozens of gem mines operating on traditional sluice-and-bucket operations — a genuinely unique American small-town tradition. The town sits in a broad valley at 2,113 feet, surrounded by the Nantahala National Forest, with easy access to the Appalachian Trail, the Nantahala River whitewater gorge, and the Cullasaja Gorge (a scenic drive with multiple waterfalls). Main Street has an improving collection of restaurants, boutiques, and the Franklin Gem and Mineral Museum, and the Saturday farmers market has a strong local following. Housing is exceptionally affordable relative to comparable mountain communities in western North Carolina. Asheville is 67 miles northeast for full urban services.",
+    "metro": {
+      "name": "Asheville, NC",
+      "lat": 35.5951,
+      "lon": -82.5515,
+      "population": 94589,
+      "distance_miles": 67
+    },
+    "major_airport": {
+      "code": "AVL",
+      "name": "Asheville Regional Airport",
+      "lat": 35.4362,
+      "lon": -82.5418,
+      "distance_miles": 67
+    },
+    "static_data": {
+      "crime_score": 7.8,
+      "school_score": 6.8,
+      "real_estate_score": 9.0,
+      "median_home_price": 215000
+    },
+    "culture_tags": [
+      "Gem mining",
+      "Mountain access",
+      "Affordable",
+      "Outdoor recreation",
+      "Nantahala access"
+    ]
+  }
+]

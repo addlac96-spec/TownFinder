@@ -1,0 +1,179 @@
+{
+  "id": "golden_co",
+  "name": "Golden",
+  "state": "CO",
+  "county": "Jefferson County",
+  "lat": 39.7555,
+  "lon": -105.2211,
+  "population": 20467,
+  "elevation_ft": 5675,
+  "region": "Colorado Front Range",
+  "description": "Golden is an exceptionally livable Colorado foothill city that manages to combine authentic Rocky Mountain character with genuine urban amenities — Clear Creek runs through downtown, red rock formations frame the city's western edge, and more than 200 miles of trails are accessible directly from town. Colorado School of Mines gives the city an intellectual dimension, and the craft beer scene (anchored by Coors Brewery but now encompassing a dozen local breweries) and excellent restaurant culture make downtown Golden one of the most pleasant in the Front Range. The Table Mesa neighborhood and South Table Mountain offer direct trail access, and the Mount Falcon and White Ranch Open Space parks are minutes away. Denver is just 16 miles east via US-6 or I-70, giving residents access to the city's full airport, entertainment, and cultural offerings. The foothills climate is somewhat drier and sunnier than Denver proper.",
+  "metro": {
+    "name": "Denver, CO",
+    "lat": 39.7392,
+    "lon": -104.9903,
+    "population": 749144,
+    "distance_miles": 16
+  },
+  "major_airport": {
+    "code": "DEN",
+    "name": "Denver International Airport",
+    "lat": 39.8561,
+    "lon": -104.6737,
+    "distance_miles": 35
+  },
+  "static_data": {
+    "crime_score": 7.8,
+    "school_score": 8.5,
+    "real_estate_score": 4.5,
+    "median_home_price": 580000
+  },
+  "culture_tags": [
+    "Mountain access",
+    "Outdoor recreation",
+    "Craft beer",
+    "College town",
+    "Denver adjacent"
+  ],
+  "collected": {
+    "crime": {
+      "score": 7.8,
+      "raw": {
+        "score": 7.8,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.5,
+      "raw": {
+        "score": 8.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 8.1,
+      "raw": {
+        "airport_code": "DEN",
+        "airport_name": "Denver International Airport",
+        "airport_distance_miles": 35,
+        "airport_score": 9.0,
+        "metro_name": "Denver, CO",
+        "metro_population": 749144,
+        "metro_distance_miles": 16,
+        "metro_score": 7.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 8.0,
+      "raw": {
+        "population": 20467,
+        "elevation_ft": 5675,
+        "region": "Colorado Front Range",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.74,
+      "raw": {
+        "avg_summer_high_f": 84.3,
+        "avg_winter_low_f": 18.6,
+        "annual_snowfall_inches": 20.1,
+        "annual_sunshine_hours": 3780,
+        "annual_precip_days": 82,
+        "fall_temp_swing_f": 26.1
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 7.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 1.56,
+      "raw": {
+        "median_home_value": 833389,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 8.26,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 8,
+          "dining": 15,
+          "services": 2,
+          "recreation": 80,
+          "transit": 4
+        },
+        "within_10min_walk": {
+          "daily_needs": 13,
+          "dining": 19,
+          "services": 2,
+          "recreation": 259,
+          "transit": 10
+        },
+        "within_20min_walk": {
+          "daily_needs": 16,
+          "dining": 26,
+          "services": 2,
+          "recreation": 409,
+          "transit": 17
+        },
+        "category_scores": {
+          "daily_needs": 9.4,
+          "dining": 7.5,
+          "services": 5.5,
+          "recreation": 10.0,
+          "transit": 10.0
+        },
+        "total_nodes_found": 475
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 4.35,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 175,
+        "downtown_amenities": 48,
+        "natural_features": 346,
+        "sports_recreation": 6745,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 10,
+          "downtown": 10,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

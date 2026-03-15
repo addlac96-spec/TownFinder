@@ -1,0 +1,144 @@
+{
+  "id": "franklin_nc",
+  "name": "Franklin",
+  "state": "NC",
+  "county": "Macon County",
+  "lat": 35.1829,
+  "lon": -83.3813,
+  "population": 3849,
+  "elevation_ft": 2113,
+  "region": "Blue Ridge / Southern Appalachian",
+  "description": "Gem capital of the world, with a friendly small-town feel, affordable land, and access to Nantahala National Forest and the Appalachian Trail.",
+  "metro": {
+    "name": "Asheville, NC",
+    "lat": 35.5951,
+    "lon": -82.5515,
+    "population": 94589,
+    "distance_miles": 67
+  },
+  "major_airport": {
+    "code": "AVL",
+    "name": "Asheville Regional Airport",
+    "lat": 35.4362,
+    "lon": -82.5418,
+    "distance_miles": 67
+  },
+  "static_data": {
+    "crime_score": 7.8,
+    "school_score": 6.8,
+    "real_estate_score": 9.0,
+    "median_home_price": 215000
+  },
+  "collected": {
+    "crime": {
+      "score": 7.8,
+      "raw": {
+        "score": 7.8,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 6.8,
+      "raw": {
+        "score": 6.8,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 5.4,
+      "raw": {
+        "airport_code": "AVL",
+        "airport_name": "Asheville Regional Airport",
+        "airport_distance_miles": 67,
+        "airport_score": 4.5,
+        "metro_name": "Asheville, NC",
+        "metro_population": 94589,
+        "metro_distance_miles": 67,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 3849,
+        "elevation_ft": 2113,
+        "region": "Blue Ridge / Southern Appalachian",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.02,
+      "raw": {
+        "avg_summer_high_f": 82.6,
+        "avg_winter_low_f": 33.8,
+        "annual_snowfall_inches": 2.4,
+        "annual_sunshine_hours": 3302,
+        "annual_precip_days": 134,
+        "fall_temp_swing_f": 20.9
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 5.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 7.25,
+      "raw": {
+        "median_home_value": 287537,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 2.93,
+      "raw": {
+        "historic_sites": 39,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 0,
+        "downtown_amenities": 0,
+        "natural_features": 0,
+        "sports_recreation": 385,
+        "component_scores": {
+          "historic": 8.5,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 0,
+          "downtown": 0,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

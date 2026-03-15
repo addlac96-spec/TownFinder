@@ -1,0 +1,179 @@
+{
+  "id": "durango_co",
+  "name": "Durango",
+  "state": "CO",
+  "county": "La Plata County",
+  "lat": 37.2753,
+  "lon": -107.8801,
+  "population": 19071,
+  "elevation_ft": 6512,
+  "region": "Southwest Mountains",
+  "description": "Durango is one of Colorado's finest and most complete small mountain cities — a town with a genuine Main Avenue, excellent schools, a historic narrow-gauge railroad, world-class outdoor recreation, and a vibrant arts and dining scene, all surrounded by the spectacular San Juan Mountains. The Durango & Silverton Narrow Gauge Railroad, a National Historic Landmark, makes daily runs through breathtaking mountain scenery each summer and has operated continuously since 1882. Fort Lewis College brings a young, diverse population and cultural programming to the community, and the outdoor recreation is legendary: skiing at Purgatory, mountain biking on the famous Colorado Trail, fly-fishing on the Animas River, and hiking in the Weminuche Wilderness. Durango has its own commercial airport with daily flights to Denver, Phoenix, and Denver. It offers a quality of life comparable to Aspen or Telluride at a fraction of the price.",
+  "metro": {
+    "name": "Farmington, NM",
+    "lat": 36.7281,
+    "lon": -108.2087,
+    "population": 45877,
+    "distance_miles": 52
+  },
+  "major_airport": {
+    "code": "DRO",
+    "name": "Durango-La Plata County Airport",
+    "lat": 37.1515,
+    "lon": -107.7537,
+    "distance_miles": 14
+  },
+  "static_data": {
+    "crime_score": 7.8,
+    "school_score": 8.2,
+    "real_estate_score": 5.0,
+    "median_home_price": 520000
+  },
+  "culture_tags": [
+    "Mountain access",
+    "Skiing",
+    "Railroad heritage",
+    "College town",
+    "Four seasons"
+  ],
+  "collected": {
+    "crime": {
+      "score": 7.8,
+      "raw": {
+        "score": 7.8,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.2,
+      "raw": {
+        "score": 8.2,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 6.7,
+      "raw": {
+        "airport_code": "DRO",
+        "airport_name": "Durango-La Plata County Airport",
+        "airport_distance_miles": 14,
+        "airport_score": 10.0,
+        "metro_name": "Farmington, NM",
+        "metro_population": 45877,
+        "metro_distance_miles": 52,
+        "metro_score": 4.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 9.5,
+      "raw": {
+        "population": 19071,
+        "elevation_ft": 6512,
+        "region": "Southwest Mountains",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.47,
+      "raw": {
+        "avg_summer_high_f": 84.6,
+        "avg_winter_low_f": 14.5,
+        "annual_snowfall_inches": 20.4,
+        "annual_sunshine_hours": 3938,
+        "annual_precip_days": 74,
+        "fall_temp_swing_f": 26.9
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 1.9,
+      "raw": {
+        "median_home_value": 730134,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 8.7,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 5,
+          "dining": 10,
+          "services": 3,
+          "recreation": 3,
+          "transit": 0
+        },
+        "within_10min_walk": {
+          "daily_needs": 16,
+          "dining": 23,
+          "services": 6,
+          "recreation": 8,
+          "transit": 0
+        },
+        "within_20min_walk": {
+          "daily_needs": 19,
+          "dining": 24,
+          "services": 9,
+          "recreation": 15,
+          "transit": 0
+        },
+        "category_scores": {
+          "daily_needs": 9.8,
+          "dining": 8.1,
+          "services": 9.0,
+          "recreation": 9.5,
+          "transit": 1.0
+        },
+        "total_nodes_found": 74
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 7.9,
+      "raw": {
+        "historic_sites": 153,
+        "tourism_attractions": 0,
+        "parks_nature": 94,
+        "restaurants": 56,
+        "downtown_amenities": 41,
+        "natural_features": 159,
+        "sports_recreation": 61,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 1,
+          "parks": 10,
+          "restaurants": 8,
+          "downtown": 10,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

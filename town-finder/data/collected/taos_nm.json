@@ -1,0 +1,151 @@
+{
+  "id": "taos_nm",
+  "name": "Taos",
+  "state": "NM",
+  "county": "Taos County",
+  "lat": 36.4072,
+  "lon": -105.5731,
+  "population": 6175,
+  "elevation_ft": 6969,
+  "region": "Southwest Mountains",
+  "description": "Taos is one of the most culturally layered places in the United States — a thousand-year-old Pueblo community, a 300-year-old Spanish colonial town, and a 20th-century bohemian arts colony all occupying the same spectacular high desert valley below the Sangre de Cristo Mountains. The Taos Pueblo, a UNESCO World Heritage Site, has been continuously inhabited for over a millennium and remains a living community. The art community here has attracted Georgia O'Keeffe, D.H. Lawrence, Ansel Adams, and hundreds of artists who found inspiration in the extraordinary quality of light and landscape. Taos Ski Valley offers some of the finest expert skiing in the country (recently expanded with new lifts and a gondola), and the Rio Grande Gorge — a 800-foot-deep chasm 10 miles west — is one of New Mexico's most dramatic natural wonders. The combination of Indigenous, Hispanic, and Anglo cultures creates a rich and sometimes tense social fabric that is genuinely unlike anywhere else.",
+  "metro": {
+    "name": "Santa Fe, NM",
+    "lat": 35.687,
+    "lon": -105.9378,
+    "population": 84683,
+    "distance_miles": 71
+  },
+  "major_airport": {
+    "code": "ABQ",
+    "name": "Albuquerque International Sunport",
+    "lat": 35.0402,
+    "lon": -106.609,
+    "distance_miles": 135
+  },
+  "static_data": {
+    "crime_score": 5.5,
+    "school_score": 6.0,
+    "real_estate_score": 6.5,
+    "median_home_price": 360000
+  },
+  "culture_tags": [
+    "Indigenous culture",
+    "Arts",
+    "Skiing",
+    "Historic",
+    "Southwest culture"
+  ],
+  "collected": {
+    "crime": {
+      "score": 5.5,
+      "raw": {
+        "score": 5.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 6.0,
+      "raw": {
+        "score": 6.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 3.9,
+      "raw": {
+        "airport_code": "ABQ",
+        "airport_name": "Albuquerque International Sunport",
+        "airport_distance_miles": 135,
+        "airport_score": 0.75,
+        "metro_name": "Santa Fe, NM",
+        "metro_population": 84683,
+        "metro_distance_miles": 71,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 6175,
+        "elevation_ft": 6969,
+        "region": "Southwest Mountains",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.7,
+      "raw": {
+        "avg_summer_high_f": 82.9,
+        "avg_winter_low_f": 16.7,
+        "annual_snowfall_inches": 16.2,
+        "annual_sunshine_hours": 3990,
+        "annual_precip_days": 68,
+        "fall_temp_swing_f": 25.6
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 5.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 4.97,
+      "raw": {
+        "median_home_value": 427135,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 8.75,
+      "raw": {
+        "historic_sites": 48,
+        "tourism_attractions": 104,
+        "parks_nature": 48,
+        "restaurants": 62,
+        "downtown_amenities": 39,
+        "natural_features": 0,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 10,
+          "parks": 10,
+          "restaurants": 8,
+          "downtown": 8.5,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

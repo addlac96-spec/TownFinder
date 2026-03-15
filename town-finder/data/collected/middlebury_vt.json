@@ -1,0 +1,151 @@
+{
+  "id": "middlebury_vt",
+  "name": "Middlebury",
+  "state": "VT",
+  "county": "Addison County",
+  "lat": 44.0154,
+  "lon": -73.1673,
+  "population": 8496,
+  "elevation_ft": 397,
+  "region": "New England Foothills",
+  "description": "Middlebury is a quintessential Vermont college town built around Middlebury College, one of the finest liberal arts institutions in the United States, and the resulting cultural richness — museums, theaters, arts events, lectures, international students — is remarkable for a town of under 10,000 people. It sits in the Champlain Valley between the Adirondacks (visible to the west across Lake Champlain) and the Green Mountains (a short drive east), with outstanding hiking, skiing, and lake recreation easily accessible. The downtown is walkable, charming, and full of independent restaurants, a co-op grocery, bookstores, and community events anchored by the farmers market. Schools in Middlebury benefit from the college's presence and are among the strongest in Vermont. Vermont's combination of natural beauty, civic culture, and intellectual community makes Middlebury one of the most complete small-town packages in the country.",
+  "metro": {
+    "name": "Burlington, VT",
+    "lat": 44.4759,
+    "lon": -73.2121,
+    "population": 45012,
+    "distance_miles": 33
+  },
+  "major_airport": {
+    "code": "BTV",
+    "name": "Burlington International Airport",
+    "lat": 44.472,
+    "lon": -73.1533,
+    "distance_miles": 30
+  },
+  "static_data": {
+    "crime_score": 9.0,
+    "school_score": 9.5,
+    "real_estate_score": 5.5,
+    "median_home_price": 450000
+  },
+  "culture_tags": [
+    "College town",
+    "Vermont character",
+    "Walkable",
+    "Mountain access",
+    "Arts"
+  ],
+  "collected": {
+    "crime": {
+      "score": 9.0,
+      "raw": {
+        "score": 9.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 9.5,
+      "raw": {
+        "score": 9.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 7.2,
+      "raw": {
+        "airport_code": "BTV",
+        "airport_name": "Burlington International Airport",
+        "airport_distance_miles": 30,
+        "airport_score": 9.0,
+        "metro_name": "Burlington, VT",
+        "metro_population": 45012,
+        "metro_distance_miles": 33,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10.0,
+      "raw": {
+        "population": 8496,
+        "elevation_ft": 397,
+        "region": "New England Foothills",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.4,
+      "raw": {
+        "avg_summer_high_f": 79.2,
+        "avg_winter_low_f": 17.6,
+        "annual_snowfall_inches": 20.4,
+        "annual_sunshine_hours": 2895,
+        "annual_precip_days": 138,
+        "fall_temp_swing_f": 15.4
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 4.88,
+      "raw": {
+        "median_home_value": 434269,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 2.88,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 47,
+        "downtown_amenities": 34,
+        "natural_features": 0,
+        "sports_recreation": 533,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 6.5,
+          "downtown": 8.5,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

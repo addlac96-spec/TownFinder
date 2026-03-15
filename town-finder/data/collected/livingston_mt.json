@@ -1,0 +1,144 @@
+{
+  "id": "livingston_mt",
+  "name": "Livingston",
+  "state": "MT",
+  "county": "Park County",
+  "lat": 45.6627,
+  "lon": -110.5608,
+  "population": 7344,
+  "elevation_ft": 4503,
+  "region": "Montana / Northern Rockies",
+  "description": "Classic Western railroad town on the Yellowstone River, gateway to Yellowstone National Park, with an authentic character and strong arts community.",
+  "metro": {
+    "name": "Bozeman, MT",
+    "lat": 45.677,
+    "lon": -111.0429,
+    "population": 53293,
+    "distance_miles": 26
+  },
+  "major_airport": {
+    "code": "BZN",
+    "name": "Bozeman Yellowstone International Airport",
+    "lat": 45.7777,
+    "lon": -111.1527,
+    "distance_miles": 30
+  },
+  "static_data": {
+    "crime_score": 7.5,
+    "school_score": 7.5,
+    "real_estate_score": 6.0,
+    "median_home_price": 420000
+  },
+  "collected": {
+    "crime": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 8.4,
+      "raw": {
+        "airport_code": "BZN",
+        "airport_name": "Bozeman Yellowstone International Airport",
+        "airport_distance_miles": 30,
+        "airport_score": 9.0,
+        "metro_name": "Bozeman, MT",
+        "metro_population": 53293,
+        "metro_distance_miles": 26,
+        "metro_score": 8.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 7344,
+        "elevation_ft": 4503,
+        "region": "Montana / Northern Rockies",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.16,
+      "raw": {
+        "avg_summer_high_f": 78.1,
+        "avg_winter_low_f": 16.2,
+        "annual_snowfall_inches": 26.7,
+        "annual_sunshine_hours": 3546,
+        "annual_precip_days": 101,
+        "fall_temp_swing_f": 21.4
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 5.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 3.9,
+      "raw": {
+        "median_home_value": 510282,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 2.03,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 37,
+        "downtown_amenities": 0,
+        "natural_features": 0,
+        "sports_recreation": 188,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 6.5,
+          "downtown": 0,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

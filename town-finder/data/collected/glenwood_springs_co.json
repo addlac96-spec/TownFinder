@@ -1,0 +1,151 @@
+{
+  "id": "glenwood_springs_co",
+  "name": "Glenwood Springs",
+  "state": "CO",
+  "county": "Garfield County",
+  "lat": 39.5505,
+  "lon": -107.3248,
+  "population": 10001,
+  "elevation_ft": 5763,
+  "region": "Colorado Mountain West",
+  "description": "Glenwood Springs is one of Colorado's great historic resort towns, built around Glenwood Hot Springs — the world's largest natural hot springs pool — in a spectacular canyon where the Colorado and Roaring Fork rivers meet. The town's Victorian-era Hotel Colorado hosted Presidents Theodore Roosevelt and William Howard Taft, and the historic downtown retains a grandeur that few Colorado mountain towns can match. Glenwood Canyon, just east of town, is widely considered the most dramatically beautiful stretch of Interstate 70 in the country. Aspen is 42 miles south, and Vail is an hour east, making Glenwood Springs a more affordable base from which to access two of America's premier ski resorts. The combination of hot springs, canyon scenery, river sports, and mountain biking on Sunlight Mountain makes it a compelling four-season destination.",
+  "metro": {
+    "name": "Aspen, CO",
+    "lat": 39.1911,
+    "lon": -106.8175,
+    "population": 7004,
+    "distance_miles": 42
+  },
+  "major_airport": {
+    "code": "EGE",
+    "name": "Eagle County Regional Airport",
+    "lat": 39.6426,
+    "lon": -106.9175,
+    "distance_miles": 33
+  },
+  "static_data": {
+    "crime_score": 7.5,
+    "school_score": 7.5,
+    "real_estate_score": 5.5,
+    "median_home_price": 420000
+  },
+  "culture_tags": [
+    "Hot springs",
+    "Historic",
+    "Mountain access",
+    "Colorado River",
+    "Aspen adjacent"
+  ],
+  "collected": {
+    "crime": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 7.2,
+      "raw": {
+        "airport_code": "EGE",
+        "airport_name": "Eagle County Regional Airport",
+        "airport_distance_miles": 33,
+        "airport_score": 9.0,
+        "metro_name": "Aspen, CO",
+        "metro_population": 7004,
+        "metro_distance_miles": 42,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 9.5,
+      "raw": {
+        "population": 10001,
+        "elevation_ft": 5763,
+        "region": "Colorado Mountain West",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.88,
+      "raw": {
+        "avg_summer_high_f": 84.4,
+        "avg_winter_low_f": 17.1,
+        "annual_snowfall_inches": 46.7,
+        "annual_sunshine_hours": 3817,
+        "annual_precip_days": 106,
+        "fall_temp_swing_f": 24.7
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 1.5,
+      "raw": {
+        "median_home_value": 848924,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 5.65,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 95,
+        "restaurants": 72,
+        "downtown_amenities": 49,
+        "natural_features": 105,
+        "sports_recreation": 143,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 10,
+          "restaurants": 8,
+          "downtown": 10,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

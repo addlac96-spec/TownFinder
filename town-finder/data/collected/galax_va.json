@@ -1,0 +1,144 @@
+{
+  "id": "galax_va",
+  "name": "Galax",
+  "state": "VA",
+  "county": "Independent City",
+  "lat": 36.6618,
+  "lon": -80.9237,
+  "population": 6837,
+  "elevation_ft": 2593,
+  "region": "Southwest Virginia / Appalachian",
+  "description": "Self-proclaimed 'World's Capital of Old Time Mountain Music,' with the famous Galax Fiddlers' Convention and Blue Ridge Parkway access.",
+  "metro": {
+    "name": "Galax/Fries area",
+    "lat": 36.6618,
+    "lon": -80.9237,
+    "population": 6837,
+    "distance_miles": 0
+  },
+  "major_airport": {
+    "code": "ROA",
+    "name": "Roanoke-Blacksburg Regional Airport",
+    "lat": 37.3255,
+    "lon": -79.9754,
+    "distance_miles": 70
+  },
+  "static_data": {
+    "crime_score": 6.5,
+    "school_score": 6.5,
+    "real_estate_score": 9.5,
+    "median_home_price": 160000
+  },
+  "collected": {
+    "crime": {
+      "score": 6.5,
+      "raw": {
+        "score": 6.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 6.5,
+      "raw": {
+        "score": 6.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 3.6,
+      "raw": {
+        "airport_code": "ROA",
+        "airport_name": "Roanoke-Blacksburg Regional Airport",
+        "airport_distance_miles": 70,
+        "airport_score": 4.5,
+        "metro_name": "Galax/Fries area",
+        "metro_population": 6837,
+        "metro_distance_miles": 0.0,
+        "metro_score": 3.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 6837,
+        "elevation_ft": 2593,
+        "region": "Southwest Virginia / Appalachian",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.62,
+      "raw": {
+        "avg_summer_high_f": 80.0,
+        "avg_winter_low_f": 28.7,
+        "annual_snowfall_inches": 5.5,
+        "annual_sunshine_hours": 3304,
+        "annual_precip_days": 130,
+        "fall_temp_swing_f": 18.0
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 8.78,
+      "raw": {
+        "median_home_value": 172094,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 4.45,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 56,
+        "parks_nature": 112,
+        "restaurants": 0,
+        "downtown_amenities": 0,
+        "natural_features": 0,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 10,
+          "parks": 10,
+          "restaurants": 0,
+          "downtown": 0,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

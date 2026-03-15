@@ -1,0 +1,151 @@
+{
+  "id": "elkins_wv",
+  "name": "Elkins",
+  "state": "WV",
+  "county": "Randolph County",
+  "lat": 38.9254,
+  "lon": -79.8464,
+  "population": 7078,
+  "elevation_ft": 1993,
+  "region": "Shenandoah / Blue Ridge",
+  "description": "Elkins is a mountain railroad town in the heart of the Monongahela National Forest, one of the most spectacular wilderness areas in the eastern United States, with Seneca Rocks, Spruce Knob, and the Blackwater Falls all within an hour. Davis & Elkins College brings an academic and cultural dimension to the community, and the Augusta Heritage Center — one of America's premier traditional arts and music education programs — draws folk musicians, dancers, and craftspeople from across the country each summer. The Elkins Depot Welcome Center celebrates the town's railroad heritage, and the mountain character of the community is genuine and deeply rooted. Cost of living and home prices are extremely low, and the surrounding national forest land provides essentially unlimited outdoor recreation. It is the most remote town in this guide but rewards that remoteness with unmatched natural beauty.",
+  "metro": {
+    "name": "Morgantown, WV",
+    "lat": 39.6295,
+    "lon": -79.9559,
+    "population": 30855,
+    "distance_miles": 60
+  },
+  "major_airport": {
+    "code": "EKN",
+    "name": "Elkins-Randolph County Airport",
+    "lat": 38.8894,
+    "lon": -79.8571,
+    "distance_miles": 4
+  },
+  "static_data": {
+    "crime_score": 6.5,
+    "school_score": 6.5,
+    "real_estate_score": 9.5,
+    "median_home_price": 155000
+  },
+  "culture_tags": [
+    "National Forest",
+    "Folk arts",
+    "Mountain access",
+    "Affordable",
+    "Railroad heritage"
+  ],
+  "collected": {
+    "crime": {
+      "score": 6.5,
+      "raw": {
+        "score": 6.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 6.5,
+      "raw": {
+        "score": 6.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 6.7,
+      "raw": {
+        "airport_code": "EKN",
+        "airport_name": "Elkins-Randolph County Airport",
+        "airport_distance_miles": 4,
+        "airport_score": 10.0,
+        "metro_name": "Morgantown, WV",
+        "metro_population": 30855,
+        "metro_distance_miles": 60,
+        "metro_score": 4.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 7078,
+        "elevation_ft": 1993,
+        "region": "Shenandoah / Blue Ridge",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.85,
+      "raw": {
+        "avg_summer_high_f": 78.2,
+        "avg_winter_low_f": 26.7,
+        "annual_snowfall_inches": 16.5,
+        "annual_sunshine_hours": 2971,
+        "annual_precip_days": 180,
+        "fall_temp_swing_f": 17.4
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 8.86,
+      "raw": {
+        "median_home_value": 163929,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 3.53,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 32,
+        "downtown_amenities": 15,
+        "natural_features": 212,
+        "sports_recreation": 137,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 6.5,
+          "downtown": 7,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

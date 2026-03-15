@@ -1,0 +1,151 @@
+{
+  "id": "salida_co",
+  "name": "Salida",
+  "state": "CO",
+  "county": "Chaffee County",
+  "lat": 38.5347,
+  "lon": -106.0008,
+  "population": 6009,
+  "elevation_ft": 7083,
+  "region": "Colorado Mountain West",
+  "description": "Salida has emerged as one of Colorado's most beloved small mountain towns — a former railroad hub in the Arkansas River valley that has transformed into a thriving outdoor recreation and arts destination while retaining an authentic, unpretentious character. Downtown's Sackett Street arts district has galleries, studios, breweries, and restaurants that draw visitors from across the state, and the First Friday art walks are genuine community events. The Arkansas River through Salida is one of the best whitewater rivers in the country (Browns Canyon National Monument begins just south), and the town is surrounded by 14ers — Colorado's 14,000-foot peaks — including eight accessible within the Collegiate Peaks wilderness. The annual Fibark whitewater festival is one of the oldest river festivals in the country. Salida is genuinely affordable by Colorado mountain town standards and has a welcoming, egalitarian community.",
+  "metro": {
+    "name": "Colorado Springs, CO",
+    "lat": 38.8339,
+    "lon": -104.8214,
+    "population": 478961,
+    "distance_miles": 100
+  },
+  "major_airport": {
+    "code": "COS",
+    "name": "Colorado Springs Airport",
+    "lat": 38.8059,
+    "lon": -104.7007,
+    "distance_miles": 95
+  },
+  "static_data": {
+    "crime_score": 8.0,
+    "school_score": 7.5,
+    "real_estate_score": 6.0,
+    "median_home_price": 390000
+  },
+  "culture_tags": [
+    "Outdoor recreation",
+    "Arts",
+    "Whitewater",
+    "14er access",
+    "Affordable"
+  ],
+  "collected": {
+    "crime": {
+      "score": 8.0,
+      "raw": {
+        "score": 8.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 4.0,
+      "raw": {
+        "airport_code": "COS",
+        "airport_name": "Colorado Springs Airport",
+        "airport_distance_miles": 95,
+        "airport_score": 2.5,
+        "metro_name": "Colorado Springs, CO",
+        "metro_population": 478961,
+        "metro_distance_miles": 100,
+        "metro_score": 5.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 6009,
+        "elevation_ft": 7083,
+        "region": "Colorado Mountain West",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.25,
+      "raw": {
+        "avg_summer_high_f": 82.7,
+        "avg_winter_low_f": 9.1,
+        "annual_snowfall_inches": 18.7,
+        "annual_sunshine_hours": 3955,
+        "annual_precip_days": 67,
+        "fall_temp_swing_f": 31.6
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 7.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 2.13,
+      "raw": {
+        "median_home_value": 687177,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 9.12,
+      "raw": {
+        "historic_sites": 42,
+        "tourism_attractions": 42,
+        "parks_nature": 22,
+        "restaurants": 47,
+        "downtown_amenities": 36,
+        "natural_features": 185,
+        "sports_recreation": 66,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 10,
+          "parks": 9,
+          "restaurants": 6.5,
+          "downtown": 8.5,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

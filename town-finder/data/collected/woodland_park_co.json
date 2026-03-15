@@ -1,0 +1,151 @@
+{
+  "id": "woodland_park_co",
+  "name": "Woodland Park",
+  "state": "CO",
+  "county": "Teller County",
+  "lat": 38.9938,
+  "lon": -105.0569,
+  "population": 7659,
+  "elevation_ft": 8465,
+  "region": "Colorado Front Range",
+  "description": "Woodland Park sits at 8,465 feet on the Ute Pass corridor between Colorado Springs and the Rockies, earning it the nickname 'City Above the Clouds.' From its ridge-top position, views extend north to Pikes Peak and south across the Colorado Springs valley — on clear days, one of the most dramatic panoramas in the Front Range. The community has grown significantly in recent decades as a suburban extension of Colorado Springs, but it maintains a genuine mountain character with excellent trail access to Mueller State Park and the Collegiate Peaks Scenic Byway. The Pikes National Forest surrounds the town on three sides, and Florissant Fossil Beds National Monument is a short drive west. Schools in Teller County receive strong reviews, and the community has a family-oriented, outdoors-focused character.",
+  "metro": {
+    "name": "Colorado Springs, CO",
+    "lat": 38.8339,
+    "lon": -104.8214,
+    "population": 478961,
+    "distance_miles": 18
+  },
+  "major_airport": {
+    "code": "COS",
+    "name": "Colorado Springs Airport",
+    "lat": 38.8059,
+    "lon": -104.7007,
+    "distance_miles": 22
+  },
+  "static_data": {
+    "crime_score": 8.0,
+    "school_score": 7.8,
+    "real_estate_score": 6.0,
+    "median_home_price": 390000
+  },
+  "culture_tags": [
+    "Mountain views",
+    "Colorado Springs adjacent",
+    "Outdoor recreation",
+    "Family-friendly",
+    "High elevation"
+  ],
+  "collected": {
+    "crime": {
+      "score": 8.0,
+      "raw": {
+        "score": 8.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.8,
+      "raw": {
+        "score": 7.8,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 8.1,
+      "raw": {
+        "airport_code": "COS",
+        "airport_name": "Colorado Springs Airport",
+        "airport_distance_miles": 22,
+        "airport_score": 9.0,
+        "metro_name": "Colorado Springs, CO",
+        "metro_population": 478961,
+        "metro_distance_miles": 18,
+        "metro_score": 7.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 7659,
+        "elevation_ft": 8465,
+        "region": "Colorado Front Range",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.65,
+      "raw": {
+        "avg_summer_high_f": 73.0,
+        "avg_winter_low_f": 18.6,
+        "annual_snowfall_inches": 28.5,
+        "annual_sunshine_hours": 3913,
+        "annual_precip_days": 120,
+        "fall_temp_swing_f": 18.9
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 7.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 3.78,
+      "raw": {
+        "median_home_value": 521708,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 6.6,
+      "raw": {
+        "historic_sites": 151,
+        "tourism_attractions": 307,
+        "parks_nature": 0,
+        "restaurants": 0,
+        "downtown_amenities": 19,
+        "natural_features": 202,
+        "sports_recreation": 1741,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 10,
+          "parks": 2,
+          "restaurants": 0,
+          "downtown": 7,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

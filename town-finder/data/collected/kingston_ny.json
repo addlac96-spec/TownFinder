@@ -1,0 +1,179 @@
+{
+  "id": "kingston_ny",
+  "name": "Kingston",
+  "state": "NY",
+  "county": "Ulster County",
+  "lat": 41.9279,
+  "lon": -74.0059,
+  "population": 24082,
+  "elevation_ft": 305,
+  "region": "Upstate New York",
+  "description": "Kingston was New York's first capital city, and its Stockade district — a remarkable grid of stone and brick buildings dating to the 17th and 18th centuries — is one of the best-preserved historic urban landscapes in the mid-Atlantic. The city experienced a long post-industrial decline but is now in the midst of a genuine creative renaissance, attracting artists, chefs, entrepreneurs, and remote workers from New York City drawn by affordable housing (by regional standards), a vibrant arts scene, and access to the Catskill Mountains just 20 minutes west. The Broadway-Rondout Historic District along the Hudson River has been revitalized with breweries, galleries, boutiques, and restaurants. Kingston sits at the southern gateway to the Catskills and at the edge of the Hudson Valley wine trail, giving residents extraordinary outdoor and cultural access. Catskill Center's hiking trails, paddling on the Hudson, and weekend farm markets complete the picture.",
+  "metro": {
+    "name": "Poughkeepsie, NY",
+    "lat": 41.7004,
+    "lon": -73.9209,
+    "population": 30515,
+    "distance_miles": 24
+  },
+  "major_airport": {
+    "code": "SWF",
+    "name": "Stewart International Airport",
+    "lat": 41.5041,
+    "lon": -74.1048,
+    "distance_miles": 30
+  },
+  "static_data": {
+    "crime_score": 6.8,
+    "school_score": 6.5,
+    "real_estate_score": 6.5,
+    "median_home_price": 320000
+  },
+  "culture_tags": [
+    "Historic",
+    "Arts",
+    "Creative renaissance",
+    "Catskills",
+    "Hudson River"
+  ],
+  "collected": {
+    "crime": {
+      "score": 6.8,
+      "raw": {
+        "score": 6.8,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 6.5,
+      "raw": {
+        "score": 6.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 6.3,
+      "raw": {
+        "airport_code": "SWF",
+        "airport_name": "Stewart International Airport",
+        "airport_distance_miles": 30,
+        "airport_score": 9.0,
+        "metro_name": "Poughkeepsie, NY",
+        "metro_population": 30515,
+        "metro_distance_miles": 24,
+        "metro_score": 4.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 7.5,
+      "raw": {
+        "population": 24082,
+        "elevation_ft": 305,
+        "region": "Upstate New York",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.82,
+      "raw": {
+        "avg_summer_high_f": 82.9,
+        "avg_winter_low_f": 23.2,
+        "annual_snowfall_inches": 13.3,
+        "annual_sunshine_hours": 3064,
+        "annual_precip_days": 126,
+        "fall_temp_swing_f": 16.8
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 6.5,
+      "raw": {
+        "median_home_value": 320000,
+        "estimated": true
+      },
+      "source": "Pre-researched estimate (Zillow / Realtor.com)",
+      "error": "Zillow CSV not available; using bundled estimate"
+    },
+    "walkability": {
+      "score": 5.76,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 3,
+          "dining": 10,
+          "services": 0,
+          "recreation": 2,
+          "transit": 0
+        },
+        "within_10min_walk": {
+          "daily_needs": 4,
+          "dining": 12,
+          "services": 0,
+          "recreation": 6,
+          "transit": 1
+        },
+        "within_20min_walk": {
+          "daily_needs": 24,
+          "dining": 25,
+          "services": 3,
+          "recreation": 18,
+          "transit": 2
+        },
+        "category_scores": {
+          "daily_needs": 6.3,
+          "dining": 6.4,
+          "services": 1.0,
+          "recreation": 9.8,
+          "transit": 5.5
+        },
+        "total_nodes_found": 74
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 9.0,
+      "raw": {
+        "historic_sites": 219,
+        "tourism_attractions": 610,
+        "parks_nature": 1042,
+        "restaurants": 138,
+        "downtown_amenities": 0,
+        "natural_features": 378,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 10,
+          "parks": 10,
+          "restaurants": 10,
+          "downtown": 0,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

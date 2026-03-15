@@ -1,0 +1,179 @@
+{
+  "id": "woodstock_ny",
+  "name": "Woodstock",
+  "state": "NY",
+  "county": "Ulster County",
+  "lat": 42.0401,
+  "lon": -74.1188,
+  "population": 6037,
+  "elevation_ft": 618,
+  "region": "Upstate New York",
+  "description": "Woodstock, New York, is one of the most storied arts colonies in America — founded as an artists' community in 1902, it was already a nationally famous center of painting, music, and theater long before the 1969 festival that immortalized its name (which was actually held in Bethel, 60 miles away). The town today retains an intensely creative, bohemian character with galleries, recording studios, yoga centers, independent bookshops, excellent restaurants, and a community of musicians and artists who chose to stay permanently. The Catskill Mountains begin immediately at the edge of town, providing excellent hiking, swimming holes, and fall foliage within walking distance of Main Street. Hudson, Woodstock, and the Catskills region have become one of the most sought-after weekend and relocation destinations for New Yorkers, which has driven prices up significantly but also enriched the local cultural scene enormously. The community has a strong environmental ethic and a welcoming, inclusive character.",
+  "metro": {
+    "name": "Kingston, NY",
+    "lat": 41.9279,
+    "lon": -74.0059,
+    "population": 24082,
+    "distance_miles": 16
+  },
+  "major_airport": {
+    "code": "ALB",
+    "name": "Albany International Airport",
+    "lat": 42.7483,
+    "lon": -73.8017,
+    "distance_miles": 55
+  },
+  "static_data": {
+    "crime_score": 8.5,
+    "school_score": 8.0,
+    "real_estate_score": 4.5,
+    "median_home_price": 550000
+  },
+  "culture_tags": [
+    "Arts",
+    "Music heritage",
+    "Catskills",
+    "Bohemian",
+    "NYC accessible"
+  ],
+  "collected": {
+    "crime": {
+      "score": 8.5,
+      "raw": {
+        "score": 8.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.0,
+      "raw": {
+        "score": 8.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 5.3,
+      "raw": {
+        "airport_code": "ALB",
+        "airport_name": "Albany International Airport",
+        "airport_distance_miles": 55,
+        "airport_score": 6.5,
+        "metro_name": "Kingston, NY",
+        "metro_population": 24082,
+        "metro_distance_miles": 16,
+        "metro_score": 4.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10.0,
+      "raw": {
+        "population": 6037,
+        "elevation_ft": 618,
+        "region": "Upstate New York",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.76,
+      "raw": {
+        "avg_summer_high_f": 80.1,
+        "avg_winter_low_f": 22.8,
+        "annual_snowfall_inches": 17.1,
+        "annual_sunshine_hours": 3059,
+        "annual_precip_days": 130,
+        "fall_temp_swing_f": 15.4
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 4.5,
+      "raw": {
+        "median_home_value": 550000,
+        "estimated": true
+      },
+      "source": "Pre-researched estimate (Zillow / Realtor.com)",
+      "error": "Zillow CSV not available; using bundled estimate"
+    },
+    "walkability": {
+      "score": 7.34,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 5,
+          "dining": 9,
+          "services": 1,
+          "recreation": 11,
+          "transit": 0
+        },
+        "within_10min_walk": {
+          "daily_needs": 8,
+          "dining": 12,
+          "services": 3,
+          "recreation": 15,
+          "transit": 0
+        },
+        "within_20min_walk": {
+          "daily_needs": 8,
+          "dining": 12,
+          "services": 3,
+          "recreation": 15,
+          "transit": 0
+        },
+        "category_scores": {
+          "daily_needs": 8.2,
+          "dining": 6.4,
+          "services": 7.0,
+          "recreation": 9.5,
+          "transit": 1.0
+        },
+        "total_nodes_found": 39
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 6.27,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 540,
+        "parks_nature": 523,
+        "restaurants": 30,
+        "downtown_amenities": 26,
+        "natural_features": 0,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 10,
+          "parks": 10,
+          "restaurants": 6.5,
+          "downtown": 8.5,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

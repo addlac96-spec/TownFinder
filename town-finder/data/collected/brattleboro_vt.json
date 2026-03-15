@@ -1,0 +1,179 @@
+{
+  "id": "brattleboro_vt",
+  "name": "Brattleboro",
+  "state": "VT",
+  "county": "Windham County",
+  "lat": 42.8509,
+  "lon": -72.5579,
+  "population": 12046,
+  "elevation_ft": 238,
+  "region": "New England Foothills",
+  "description": "Brattleboro is Vermont's most progressive and artsy town, a small city on the Connecticut River where independent bookshops, a cooperative grocery, alternative health practitioners, folk music venues, and a bohemian spirit have thrived since the 1970s counterculture movements. The Brattleboro Museum & Art Center, a year-round farmers market, and a schedule of folk, chamber music, and arts events make it culturally one of the richest small towns in New England. Kipling wrote 'The Jungle Book' and 'Captain Courageous' at a home just north of town, and the region's literary heritage runs deep. Both the Vermont and New Hampshire mountains are easily accessible — the Connecticut River Valley opens into ski country in multiple directions. Burlington and Boston are each within two hours, but Brattleboro feels like a complete world unto itself.",
+  "metro": {
+    "name": "Keene, NH",
+    "lat": 42.9334,
+    "lon": -72.2776,
+    "population": 23409,
+    "distance_miles": 20
+  },
+  "major_airport": {
+    "code": "BOS",
+    "name": "Boston Logan International",
+    "lat": 42.3656,
+    "lon": -71.0096,
+    "distance_miles": 110
+  },
+  "static_data": {
+    "crime_score": 7.5,
+    "school_score": 7.8,
+    "real_estate_score": 7.0,
+    "median_home_price": 295000
+  },
+  "culture_tags": [
+    "Arts",
+    "Progressive community",
+    "Vermont character",
+    "River town",
+    "Literary heritage"
+  ],
+  "collected": {
+    "crime": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.8,
+      "raw": {
+        "score": 7.8,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 3.7,
+      "raw": {
+        "airport_code": "BOS",
+        "airport_name": "Boston Logan International",
+        "airport_distance_miles": 110,
+        "airport_score": 2.5,
+        "metro_name": "Keene, NH",
+        "metro_population": 23409,
+        "metro_distance_miles": 20,
+        "metro_score": 4.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 9.0,
+      "raw": {
+        "population": 12046,
+        "elevation_ft": 238,
+        "region": "New England Foothills",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.72,
+      "raw": {
+        "avg_summer_high_f": 81.5,
+        "avg_winter_low_f": 19.7,
+        "annual_snowfall_inches": 21.0,
+        "annual_sunshine_hours": 3071,
+        "annual_precip_days": 130,
+        "fall_temp_swing_f": 17.2
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 6.79,
+      "raw": {
+        "median_home_value": 310372,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 6.23,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 1,
+          "dining": 10,
+          "services": 3,
+          "recreation": 1,
+          "transit": 2
+        },
+        "within_10min_walk": {
+          "daily_needs": 2,
+          "dining": 10,
+          "services": 3,
+          "recreation": 4,
+          "transit": 2
+        },
+        "within_20min_walk": {
+          "daily_needs": 2,
+          "dining": 10,
+          "services": 5,
+          "recreation": 9,
+          "transit": 2
+        },
+        "category_scores": {
+          "daily_needs": 5.0,
+          "dining": 6.0,
+          "services": 7.0,
+          "recreation": 8.7,
+          "transit": 5.5
+        },
+        "total_nodes_found": 29
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 9.17,
+      "raw": {
+        "historic_sites": 81,
+        "tourism_attractions": 184,
+        "parks_nature": 655,
+        "restaurants": 34,
+        "downtown_amenities": 21,
+        "natural_features": 633,
+        "sports_recreation": 687,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 10,
+          "parks": 10,
+          "restaurants": 6.5,
+          "downtown": 7,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

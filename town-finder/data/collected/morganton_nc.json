@@ -1,0 +1,151 @@
+{
+  "id": "morganton_nc",
+  "name": "Morganton",
+  "state": "NC",
+  "county": "Burke County",
+  "lat": 35.7454,
+  "lon": -81.6849,
+  "population": 16485,
+  "elevation_ft": 1182,
+  "region": "Blue Ridge / Southern Appalachian",
+  "description": "Morganton is a historic courthouse town at the foothills of the Blue Ridge, with a handsome downtown and a surprisingly strong arts and food scene for a city its size. The surrounding landscape includes Lake James — a clean mountain lake with excellent water recreation — Linville Gorge (sometimes called the 'Grand Canyon of the East'), and Table Rock mountain, all within 20 minutes. The Old Jail Arts Center, the Western Piedmont Symphony, and a growing brewery scene have energized the downtown in recent years. Morganton's location makes it one of the most accessible mountain towns from Charlotte (60 miles), and the Catawba Valley Medical Center gives it healthcare services above its size. Home prices are among the most affordable in any mountain-adjacent town in North Carolina.",
+  "metro": {
+    "name": "Hickory, NC",
+    "lat": 35.7396,
+    "lon": -81.3413,
+    "population": 41171,
+    "distance_miles": 28
+  },
+  "major_airport": {
+    "code": "CLT",
+    "name": "Charlotte Douglas International",
+    "lat": 35.2144,
+    "lon": -80.9473,
+    "distance_miles": 60
+  },
+  "static_data": {
+    "crime_score": 6.5,
+    "school_score": 6.8,
+    "real_estate_score": 9.0,
+    "median_home_price": 195000
+  },
+  "culture_tags": [
+    "Affordable",
+    "Mountain access",
+    "Arts",
+    "Lake access",
+    "Historic courthouse"
+  ],
+  "collected": {
+    "crime": {
+      "score": 6.5,
+      "raw": {
+        "score": 6.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 6.8,
+      "raw": {
+        "score": 6.8,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 6.2,
+      "raw": {
+        "airport_code": "CLT",
+        "airport_name": "Charlotte Douglas International",
+        "airport_distance_miles": 60,
+        "airport_score": 6.5,
+        "metro_name": "Hickory, NC",
+        "metro_population": 41171,
+        "metro_distance_miles": 28,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 9.1,
+      "raw": {
+        "population": 16485,
+        "elevation_ft": 1182,
+        "region": "Blue Ridge / Southern Appalachian",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 6.64,
+      "raw": {
+        "avg_summer_high_f": 86.2,
+        "avg_winter_low_f": 33.8,
+        "annual_snowfall_inches": 2.1,
+        "annual_sunshine_hours": 3335,
+        "annual_precip_days": 120,
+        "fall_temp_swing_f": 19.4
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 8.0,
+      "raw": {
+        "median_home_value": 249920,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 6.43,
+      "raw": {
+        "historic_sites": 34,
+        "tourism_attractions": 0,
+        "parks_nature": 259,
+        "restaurants": 71,
+        "downtown_amenities": 23,
+        "natural_features": 0,
+        "sports_recreation": 710,
+        "component_scores": {
+          "historic": 8.5,
+          "tourism": 1,
+          "parks": 10,
+          "restaurants": 8,
+          "downtown": 7,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

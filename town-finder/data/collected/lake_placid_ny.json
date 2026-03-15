@@ -1,0 +1,151 @@
+{
+  "id": "lake_placid_ny",
+  "name": "Lake Placid",
+  "state": "NY",
+  "county": "Essex County",
+  "lat": 44.2795,
+  "lon": -73.9821,
+  "population": 2633,
+  "elevation_ft": 1857,
+  "region": "Upstate New York",
+  "description": "Lake Placid is the only town in the world to have hosted two Winter Olympics (1932 and 1980), and the Olympic heritage is woven into its identity — the bobsled run, ski jumps, and speed skating oval are all open to visitors and athletes training year-round. The village sits on Mirror Lake with the High Peaks of the Adirondacks rising behind it, providing some of the finest mountain scenery in the eastern United States and world-class hiking, including access to 46 High Peaks, the Adirondack's highest summits. The main street has a sophisticated collection of restaurants, galleries, and shops, and the community has a year-round vibrancy unusual for a resort town. Lake Placid hosts major events year-round, from the Lake Placid Horse Shows (the oldest in America) to international ski competitions to the Ironman Triathlon. It's expensive, but the outdoor recreation and scenery are unrivaled.",
+  "metro": {
+    "name": "Plattsburgh, NY",
+    "lat": 44.6995,
+    "lon": -73.4529,
+    "population": 19686,
+    "distance_miles": 50
+  },
+  "major_airport": {
+    "code": "PBG",
+    "name": "Plattsburgh International Airport",
+    "lat": 44.6509,
+    "lon": -73.4682,
+    "distance_miles": 50
+  },
+  "static_data": {
+    "crime_score": 8.8,
+    "school_score": 8.0,
+    "real_estate_score": 5.0,
+    "median_home_price": 480000
+  },
+  "culture_tags": [
+    "Olympic heritage",
+    "Skiing",
+    "Adirondacks",
+    "Mountain access",
+    "Outdoor recreation"
+  ],
+  "collected": {
+    "crime": {
+      "score": 8.8,
+      "raw": {
+        "score": 8.8,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.0,
+      "raw": {
+        "score": 8.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 6.2,
+      "raw": {
+        "airport_code": "PBG",
+        "airport_name": "Plattsburgh International Airport",
+        "airport_distance_miles": 50,
+        "airport_score": 6.5,
+        "metro_name": "Plattsburgh, NY",
+        "metro_population": 19686,
+        "metro_distance_miles": 50,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 8.1,
+      "raw": {
+        "population": 2633,
+        "elevation_ft": 1857,
+        "region": "Upstate New York",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 6.87,
+      "raw": {
+        "avg_summer_high_f": 73.3,
+        "avg_winter_low_f": 12.5,
+        "annual_snowfall_inches": 36.5,
+        "annual_sunshine_hours": 2698,
+        "annual_precip_days": 180,
+        "fall_temp_swing_f": 14.5
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 5.97,
+      "raw": {
+        "median_home_value": 352321,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 5.45,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 293,
+        "parks_nature": 81,
+        "restaurants": 0,
+        "downtown_amenities": 44,
+        "natural_features": 0,
+        "sports_recreation": 200,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 10,
+          "parks": 10,
+          "restaurants": 0,
+          "downtown": 10,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

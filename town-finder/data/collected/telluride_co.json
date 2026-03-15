@@ -1,0 +1,144 @@
+{
+  "id": "telluride_co",
+  "name": "Telluride",
+  "state": "CO",
+  "county": "San Miguel County",
+  "lat": 37.9375,
+  "lon": -107.8123,
+  "population": 2575,
+  "elevation_ft": 8750,
+  "region": "Colorado Mountain West",
+  "description": "Remote box canyon ski and film festival town with a stunning Victorian streetscape, world-class skiing, and an extraordinarily vibrant cultural life.",
+  "metro": {
+    "name": "Montrose, CO",
+    "lat": 38.4783,
+    "lon": -107.8762,
+    "population": 20042,
+    "distance_miles": 65
+  },
+  "major_airport": {
+    "code": "TEX",
+    "name": "Telluride Regional Airport",
+    "lat": 37.9538,
+    "lon": -107.9087,
+    "distance_miles": 5
+  },
+  "static_data": {
+    "crime_score": 9.0,
+    "school_score": 9.0,
+    "real_estate_score": 1.5,
+    "median_home_price": 1800000
+  },
+  "collected": {
+    "crime": {
+      "score": 9.0,
+      "raw": {
+        "score": 9.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 9.0,
+      "raw": {
+        "score": 9.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 6.7,
+      "raw": {
+        "airport_code": "TEX",
+        "airport_name": "Telluride Regional Airport",
+        "airport_distance_miles": 5,
+        "airport_score": 10.0,
+        "metro_name": "Montrose, CO",
+        "metro_population": 20042,
+        "metro_distance_miles": 65,
+        "metro_score": 4.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 8.5,
+      "raw": {
+        "population": 2575,
+        "elevation_ft": 8750,
+        "region": "Colorado Mountain West",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 6.51,
+      "raw": {
+        "avg_summer_high_f": 71.1,
+        "avg_winter_low_f": 9.9,
+        "annual_snowfall_inches": 44.5,
+        "annual_sunshine_hours": 3852,
+        "annual_precip_days": 128,
+        "fall_temp_swing_f": 25.7
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 0,
+      "raw": {
+        "median_home_value": 2224723,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 4.25,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 96,
+        "parks_nature": 25,
+        "restaurants": 0,
+        "downtown_amenities": 0,
+        "natural_features": 0,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 10,
+          "parks": 9,
+          "restaurants": 0,
+          "downtown": 0,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

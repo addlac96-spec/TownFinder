@@ -1,0 +1,144 @@
+{
+  "id": "cottage_grove_or",
+  "name": "Cottage Grove",
+  "state": "OR",
+  "county": "Lane County",
+  "lat": 43.7993,
+  "lon": -123.0579,
+  "population": 9686,
+  "elevation_ft": 648,
+  "region": "Pacific Northwest",
+  "description": "The 'Covered Bridge Capital of Oregon' near Eugene, with a charming downtown, Dorena Lake, and access to the Umpqua National Forest.",
+  "metro": {
+    "name": "Eugene, OR",
+    "lat": 44.0521,
+    "lon": -123.0868,
+    "population": 176654,
+    "distance_miles": 24
+  },
+  "major_airport": {
+    "code": "EUG",
+    "name": "Eugene Airport",
+    "lat": 44.1245,
+    "lon": -123.2119,
+    "distance_miles": 27
+  },
+  "static_data": {
+    "crime_score": 6.5,
+    "school_score": 7.0,
+    "real_estate_score": 7.5,
+    "median_home_price": 300000
+  },
+  "collected": {
+    "crime": {
+      "score": 6.5,
+      "raw": {
+        "score": 6.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.0,
+      "raw": {
+        "score": 7.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 7.2,
+      "raw": {
+        "airport_code": "EUG",
+        "airport_name": "Eugene Airport",
+        "airport_distance_miles": 27,
+        "airport_score": 9.0,
+        "metro_name": "Eugene, OR",
+        "metro_population": 176654,
+        "metro_distance_miles": 24,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10.0,
+      "raw": {
+        "population": 9686,
+        "elevation_ft": 648,
+        "region": "Pacific Northwest",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.21,
+      "raw": {
+        "avg_summer_high_f": 81.4,
+        "avg_winter_low_f": 36.3,
+        "annual_snowfall_inches": 12.1,
+        "annual_sunshine_hours": 3130,
+        "annual_precip_days": 134,
+        "fall_temp_swing_f": 19.2
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 6.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 5.5,
+      "raw": {
+        "median_home_value": 387386,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.2,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 2.85,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 0,
+        "downtown_amenities": 42,
+        "natural_features": 209,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 0,
+          "downtown": 10,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

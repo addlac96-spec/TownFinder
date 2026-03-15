@@ -1,0 +1,179 @@
+{
+  "id": "jonesborough_tn",
+  "name": "Jonesborough",
+  "state": "TN",
+  "county": "Washington County",
+  "lat": 36.2943,
+  "lon": -82.4749,
+  "population": 5754,
+  "elevation_ft": 1617,
+  "region": "Blue Ridge / Southern Appalachian",
+  "description": "Jonesborough is Tennessee's oldest town, founded in 1779, and it has one of the most beautifully preserved historic Main Streets in the entire Appalachian region — a compact, pedestrian-friendly corridor of Federal and Victorian buildings that feel genuinely lived-in rather than museumified. It is nationally famous as the home of the International Storytelling Center, which hosts the National Storytelling Festival each October — one of the most beloved folk events in America. The town sits in the upper Nolichucky River valley surrounded by forested ridges, with Roan Mountain State Park and Cherokee National Forest within 30 minutes. Johnson City's full urban services — including a major medical center — are just 10 miles away, giving Jonesborough the best of both worlds. It has a strong community identity, very low crime, and housing that remains remarkably affordable for its cultural quality.",
+  "metro": {
+    "name": "Johnson City, TN",
+    "lat": 36.3134,
+    "lon": -82.3535,
+    "population": 71046,
+    "distance_miles": 10
+  },
+  "major_airport": {
+    "code": "TRI",
+    "name": "Tri-Cities Regional Airport",
+    "lat": 36.4752,
+    "lon": -82.4074,
+    "distance_miles": 15
+  },
+  "static_data": {
+    "crime_score": 8.5,
+    "school_score": 7.5,
+    "real_estate_score": 9.5,
+    "median_home_price": 185000
+  },
+  "culture_tags": [
+    "Historic",
+    "Storytelling",
+    "Arts",
+    "Mountain access",
+    "Affordable"
+  ],
+  "collected": {
+    "crime": {
+      "score": 8.5,
+      "raw": {
+        "score": 8.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 7.6,
+      "raw": {
+        "airport_code": "TRI",
+        "airport_name": "Tri-Cities Regional Airport",
+        "airport_distance_miles": 15,
+        "airport_score": 10.0,
+        "metro_name": "Johnson City, TN",
+        "metro_population": 71046,
+        "metro_distance_miles": 10,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 5754,
+        "elevation_ft": 1617,
+        "region": "Blue Ridge / Southern Appalachian",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.02,
+      "raw": {
+        "avg_summer_high_f": 84.4,
+        "avg_winter_low_f": 32.5,
+        "annual_snowfall_inches": 3.6,
+        "annual_sunshine_hours": 3279,
+        "annual_precip_days": 141,
+        "fall_temp_swing_f": 19.9
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 5.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 6.53,
+      "raw": {
+        "median_home_value": 323256,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 6.12,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 3,
+          "dining": 2,
+          "services": 4,
+          "recreation": 5,
+          "transit": 0
+        },
+        "within_10min_walk": {
+          "daily_needs": 4,
+          "dining": 3,
+          "services": 6,
+          "recreation": 6,
+          "transit": 0
+        },
+        "within_20min_walk": {
+          "daily_needs": 6,
+          "dining": 3,
+          "services": 6,
+          "recreation": 9,
+          "transit": 0
+        },
+        "category_scores": {
+          "daily_needs": 6.3,
+          "dining": 3.0,
+          "services": 9.0,
+          "recreation": 8.7,
+          "transit": 1.0
+        },
+        "total_nodes_found": 24
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 8.97,
+      "raw": {
+        "historic_sites": 59,
+        "tourism_attractions": 89,
+        "parks_nature": 176,
+        "restaurants": 41,
+        "downtown_amenities": 8,
+        "natural_features": 356,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 10,
+          "parks": 10,
+          "restaurants": 6.5,
+          "downtown": 5,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "ketchum_id",
+  "name": "Ketchum",
+  "state": "ID",
+  "county": "Blaine County",
+  "lat": 43.6808,
+  "lon": -114.3635,
+  "population": 2689,
+  "elevation_ft": 5820,
+  "region": "Idaho / Inland Northwest",
+  "description": "Ernest Hemingway's final home, adjacent to the Sun Valley ski resort, with a sophisticated small-town feel, great dining, and summer arts festivals.",
+  "metro": {
+    "name": "Twin Falls, ID",
+    "lat": 42.5629,
+    "lon": -114.4609,
+    "population": 51807,
+    "distance_miles": 75
+  },
+  "major_airport": {
+    "code": "SUN",
+    "name": "Friedman Memorial Airport",
+    "lat": 43.5048,
+    "lon": -114.2963,
+    "distance_miles": 13
+  },
+  "static_data": {
+    "crime_score": 8.5,
+    "school_score": 8.5,
+    "real_estate_score": 2.5,
+    "median_home_price": 980000
+  },
+  "collected": {
+    "crime": {
+      "score": 8.5,
+      "raw": {
+        "score": 8.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.5,
+      "raw": {
+        "score": 8.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 7.6,
+      "raw": {
+        "airport_code": "SUN",
+        "airport_name": "Friedman Memorial Airport",
+        "airport_distance_miles": 13,
+        "airport_score": 10.0,
+        "metro_name": "Twin Falls, ID",
+        "metro_population": 51807,
+        "metro_distance_miles": 75,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 8.5,
+      "raw": {
+        "population": 2689,
+        "elevation_ft": 5820,
+        "region": "Idaho / Inland Northwest",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.5,
+      "raw": {
+        "avg_summer_high_f": 77.5,
+        "avg_winter_low_f": 11.6,
+        "annual_snowfall_inches": 36.5,
+        "annual_sunshine_hours": 3704,
+        "annual_precip_days": 90,
+        "fall_temp_swing_f": 25.4
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 5.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 0.44,
+      "raw": {
+        "median_home_value": 1561996,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 6.4,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 2.5,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 19,
+        "downtown_amenities": 17,
+        "natural_features": 0,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 5,
+          "downtown": 7,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

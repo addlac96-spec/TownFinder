@@ -1,0 +1,151 @@
+{
+  "id": "manitou_springs_co",
+  "name": "Manitou Springs",
+  "state": "CO",
+  "county": "El Paso County",
+  "lat": 38.86,
+  "lon": -104.9158,
+  "population": 5288,
+  "elevation_ft": 6412,
+  "region": "Colorado Front Range",
+  "description": "Manitou Springs is one of Colorado's most distinctive and lovably eccentric towns — a Victorian spa community at the base of Pikes Peak, built around nine natural mineral springs that attracted health seekers and wealthy tourists in the 19th century. Today it has evolved into a genuine arts community, with galleries, studios, the Emma Crawford coffin races (yes, really), and a Mardi Gras celebration that reflects its funky, irreverent character. The town's position between Colorado Springs (just 5 miles east) and the Garden of the Gods means residents have direct access to world-class red rock hiking immediately out the back door and full urban services a short drive away. The Pikes Peak Cog Railway departs from Manitou Springs, and the Barr Trail — 13 miles of hiking to the summit — begins in town. The community has a strong local identity and welcomes artists, outdoor enthusiasts, and independent thinkers.",
+  "metro": {
+    "name": "Colorado Springs, CO",
+    "lat": 38.8339,
+    "lon": -104.8214,
+    "population": 478961,
+    "distance_miles": 5
+  },
+  "major_airport": {
+    "code": "COS",
+    "name": "Colorado Springs Airport",
+    "lat": 38.8059,
+    "lon": -104.7007,
+    "distance_miles": 10
+  },
+  "static_data": {
+    "crime_score": 7.5,
+    "school_score": 7.5,
+    "real_estate_score": 6.5,
+    "median_home_price": 350000
+  },
+  "culture_tags": [
+    "Arts",
+    "Historic spa town",
+    "Outdoor recreation",
+    "Pikes Peak access",
+    "Bohemian"
+  ],
+  "collected": {
+    "crime": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 7.0,
+      "raw": {
+        "airport_code": "COS",
+        "airport_name": "Colorado Springs Airport",
+        "airport_distance_miles": 10,
+        "airport_score": 10.0,
+        "metro_name": "Colorado Springs, CO",
+        "metro_population": 478961,
+        "metro_distance_miles": 5,
+        "metro_score": 5.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 5288,
+        "elevation_ft": 6412,
+        "region": "Colorado Front Range",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.37,
+      "raw": {
+        "avg_summer_high_f": 79.6,
+        "avg_winter_low_f": 19.2,
+        "annual_snowfall_inches": 31.0,
+        "annual_sunshine_hours": 3915,
+        "annual_precip_days": 117,
+        "fall_temp_swing_f": 22.8
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 7.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 3.7,
+      "raw": {
+        "median_home_value": 529730,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 4.35,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 287,
+        "parks_nature": 0,
+        "restaurants": 180,
+        "downtown_amenities": 0,
+        "natural_features": 0,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 10,
+          "parks": 2,
+          "restaurants": 10,
+          "downtown": 0,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

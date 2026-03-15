@@ -1,0 +1,179 @@
+{
+  "id": "wytheville_va",
+  "name": "Wytheville",
+  "state": "VA",
+  "county": "Wythe County",
+  "lat": 36.9487,
+  "lon": -81.0848,
+  "population": 8254,
+  "elevation_ft": 2313,
+  "region": "Southwest Virginia / Appalachian",
+  "description": "Wytheville is a mountain crossroads town positioned where two major interstates meet in the heart of southwest Virginia, which has historically made it an important stopping point but hasn't diminished its authentic small-town character. Its courthouse square and historic downtown retain 19th-century buildings, and the town has a genuine Appalachian identity. The New River Trail State Park — 57 miles of converted rail trail through spectacular river gorges — starts nearby, and the Appalachian Trail, Mount Rogers National Recreation Area, and several Virginia state parks are all within easy reach. Outdoor recreation here ranges from whitewater kayaking to mountain biking to rock climbing, all at a fraction of the cost of better-known mountain towns. Home prices are among the lowest in the region, and the community has the tight, unhurried character of a place that has never been fully discovered.",
+  "metro": {
+    "name": "Radford, VA",
+    "lat": 37.1318,
+    "lon": -80.5764,
+    "population": 17630,
+    "distance_miles": 35
+  },
+  "major_airport": {
+    "code": "ROA",
+    "name": "Roanoke-Blacksburg Regional Airport",
+    "lat": 37.3255,
+    "lon": -79.9754,
+    "distance_miles": 50
+  },
+  "static_data": {
+    "crime_score": 7.5,
+    "school_score": 6.8,
+    "real_estate_score": 9.5,
+    "median_home_price": 175000
+  },
+  "culture_tags": [
+    "Affordable",
+    "Trail town",
+    "Mountain access",
+    "Appalachian",
+    "Outdoor recreation"
+  ],
+  "collected": {
+    "crime": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 6.8,
+      "raw": {
+        "score": 6.8,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 6.2,
+      "raw": {
+        "airport_code": "ROA",
+        "airport_name": "Roanoke-Blacksburg Regional Airport",
+        "airport_distance_miles": 50,
+        "airport_score": 6.5,
+        "metro_name": "Radford, VA",
+        "metro_population": 17630,
+        "metro_distance_miles": 35,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 8254,
+        "elevation_ft": 2313,
+        "region": "Southwest Virginia / Appalachian",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.92,
+      "raw": {
+        "avg_summer_high_f": 81.2,
+        "avg_winter_low_f": 28.2,
+        "annual_snowfall_inches": 6.1,
+        "annual_sunshine_hours": 3249,
+        "annual_precip_days": 129,
+        "fall_temp_swing_f": 19.9
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 8.36,
+      "raw": {
+        "median_home_value": 214442,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 4.85,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 1,
+          "dining": 2,
+          "services": 1,
+          "recreation": 2,
+          "transit": 0
+        },
+        "within_10min_walk": {
+          "daily_needs": 2,
+          "dining": 5,
+          "services": 1,
+          "recreation": 2,
+          "transit": 0
+        },
+        "within_20min_walk": {
+          "daily_needs": 12,
+          "dining": 7,
+          "services": 4,
+          "recreation": 4,
+          "transit": 0
+        },
+        "category_scores": {
+          "daily_needs": 5.0,
+          "dining": 5.0,
+          "services": 4.0,
+          "recreation": 6.7,
+          "transit": 1.0
+        },
+        "total_nodes_found": 27
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 2.35,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 0,
+        "downtown_amenities": 10,
+        "natural_features": 277,
+        "sports_recreation": 254,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 0,
+          "downtown": 5,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

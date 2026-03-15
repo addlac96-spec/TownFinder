@@ -1,0 +1,144 @@
+{
+  "id": "sisters_or",
+  "name": "Sisters",
+  "state": "OR",
+  "county": "Deschutes County",
+  "lat": 44.2907,
+  "lon": -121.549,
+  "population": 2978,
+  "elevation_ft": 3180,
+  "region": "Pacific Northwest",
+  "description": "Western-themed Cascade mountain town near the Three Sisters peaks, with excellent outdoor recreation and a charming quilt show tradition.",
+  "metro": {
+    "name": "Bend, OR",
+    "lat": 44.0582,
+    "lon": -121.3153,
+    "population": 99178,
+    "distance_miles": 20
+  },
+  "major_airport": {
+    "code": "RDM",
+    "name": "Redmond/Bend Roberts Field Airport",
+    "lat": 44.2541,
+    "lon": -121.1497,
+    "distance_miles": 20
+  },
+  "static_data": {
+    "crime_score": 9.0,
+    "school_score": 8.5,
+    "real_estate_score": 4.5,
+    "median_home_price": 580000
+  },
+  "collected": {
+    "crime": {
+      "score": 9.0,
+      "raw": {
+        "score": 9.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.5,
+      "raw": {
+        "score": 8.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 7.6,
+      "raw": {
+        "airport_code": "RDM",
+        "airport_name": "Redmond/Bend Roberts Field Airport",
+        "airport_distance_miles": 20,
+        "airport_score": 10.0,
+        "metro_name": "Bend, OR",
+        "metro_population": 99178,
+        "metro_distance_miles": 20,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 8.3,
+      "raw": {
+        "population": 2978,
+        "elevation_ft": 3180,
+        "region": "Pacific Northwest",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 9.41,
+      "raw": {
+        "avg_summer_high_f": 82.4,
+        "avg_winter_low_f": 25.6,
+        "annual_snowfall_inches": 21.8,
+        "annual_sunshine_hours": 3442,
+        "annual_precip_days": 101,
+        "fall_temp_swing_f": 22.9
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 5.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 1.75,
+      "raw": {
+        "median_home_value": 773717,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 2.7,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 0,
+        "downtown_amenities": 29,
+        "natural_features": 303,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 0,
+          "downtown": 8.5,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

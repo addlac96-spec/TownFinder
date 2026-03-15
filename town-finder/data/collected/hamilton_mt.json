@@ -1,0 +1,144 @@
+{
+  "id": "hamilton_mt",
+  "name": "Hamilton",
+  "state": "MT",
+  "county": "Ravalli County",
+  "lat": 46.2475,
+  "lon": -114.1601,
+  "population": 4867,
+  "elevation_ft": 3572,
+  "region": "Montana / Northern Rockies",
+  "description": "Bitterroot Valley gem with the Bitterroot Range as a backdrop, known for orchards, outdoor recreation, and a peaceful rural character.",
+  "metro": {
+    "name": "Missoula, MT",
+    "lat": 46.8721,
+    "lon": -113.994,
+    "population": 75516,
+    "distance_miles": 47
+  },
+  "major_airport": {
+    "code": "MSO",
+    "name": "Missoula Montana Airport",
+    "lat": 46.9163,
+    "lon": -114.0906,
+    "distance_miles": 48
+  },
+  "static_data": {
+    "crime_score": 7.8,
+    "school_score": 7.5,
+    "real_estate_score": 6.5,
+    "median_home_price": 370000
+  },
+  "collected": {
+    "crime": {
+      "score": 7.8,
+      "raw": {
+        "score": 7.8,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 7.4,
+      "raw": {
+        "airport_code": "MSO",
+        "airport_name": "Missoula Montana Airport",
+        "airport_distance_miles": 48,
+        "airport_score": 6.5,
+        "metro_name": "Missoula, MT",
+        "metro_population": 75516,
+        "metro_distance_miles": 47,
+        "metro_score": 8.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 4867,
+        "elevation_ft": 3572,
+        "region": "Montana / Northern Rockies",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.97,
+      "raw": {
+        "avg_summer_high_f": 80.3,
+        "avg_winter_low_f": 21.5,
+        "annual_snowfall_inches": 18.5,
+        "annual_sunshine_hours": 3449,
+        "annual_precip_days": 106,
+        "fall_temp_swing_f": 24.2
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 5.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 3.95,
+      "raw": {
+        "median_home_value": 504784,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 3.05,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 51,
+        "downtown_amenities": 0,
+        "natural_features": 119,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 8,
+          "downtown": 0,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

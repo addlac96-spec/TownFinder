@@ -1,0 +1,144 @@
+{
+  "id": "blowing_rock_nc",
+  "name": "Blowing Rock",
+  "state": "NC",
+  "county": "Watauga County",
+  "lat": 36.1335,
+  "lon": -81.6762,
+  "population": 1441,
+  "elevation_ft": 3580,
+  "region": "Blue Ridge / Southern Appalachian",
+  "description": "Charming resort village on the Blue Ridge Parkway, with galleries, upscale dining, Tweetsie Railroad, and spectacular Appalachian views.",
+  "metro": {
+    "name": "Boone, NC",
+    "lat": 36.2168,
+    "lon": -81.6746,
+    "population": 19205,
+    "distance_miles": 9
+  },
+  "major_airport": {
+    "code": "CLT",
+    "name": "Charlotte Douglas International",
+    "lat": 35.2144,
+    "lon": -80.9473,
+    "distance_miles": 107
+  },
+  "static_data": {
+    "crime_score": 9.2,
+    "school_score": 8.0,
+    "real_estate_score": 4.5,
+    "median_home_price": 580000
+  },
+  "collected": {
+    "crime": {
+      "score": 9.2,
+      "raw": {
+        "score": 9.2,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.0,
+      "raw": {
+        "score": 8.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 2.8,
+      "raw": {
+        "airport_code": "CLT",
+        "airport_name": "Charlotte Douglas International",
+        "airport_distance_miles": 107,
+        "airport_score": 2.5,
+        "metro_name": "Boone, NC",
+        "metro_population": 19205,
+        "metro_distance_miles": 9,
+        "metro_score": 3.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 8.3,
+      "raw": {
+        "population": 1441,
+        "elevation_ft": 3580,
+        "region": "Blue Ridge / Southern Appalachian",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.37,
+      "raw": {
+        "avg_summer_high_f": 76.0,
+        "avg_winter_low_f": 28.3,
+        "annual_snowfall_inches": 6.6,
+        "annual_sunshine_hours": 3323,
+        "annual_precip_days": 160,
+        "fall_temp_swing_f": 15.7
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 1.92,
+      "raw": {
+        "median_home_value": 723712,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 7.1,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 4.1,
+      "raw": {
+        "historic_sites": 53,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 0,
+        "downtown_amenities": 0,
+        "natural_features": 451,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 0,
+          "downtown": 0,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

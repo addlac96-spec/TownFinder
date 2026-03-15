@@ -1,0 +1,144 @@
+{
+  "id": "charlevoix_mi",
+  "name": "Charlevoix",
+  "state": "MI",
+  "county": "Charlevoix County",
+  "lat": 45.3179,
+  "lon": -85.2582,
+  "population": 2770,
+  "elevation_ft": 607,
+  "region": "Great Lakes",
+  "description": "Charming resort town between Lake Michigan and Lake Charlevoix, famous for its mushroom houses, channel park, and summer festivals.",
+  "metro": {
+    "name": "Petoskey, MI",
+    "lat": 45.3737,
+    "lon": -84.9552,
+    "population": 5670,
+    "distance_miles": 28
+  },
+  "major_airport": {
+    "code": "PLN",
+    "name": "Pellston Regional Airport",
+    "lat": 45.5709,
+    "lon": -84.7962,
+    "distance_miles": 30
+  },
+  "static_data": {
+    "crime_score": 8.8,
+    "school_score": 8.0,
+    "real_estate_score": 5.0,
+    "median_home_price": 500000
+  },
+  "collected": {
+    "crime": {
+      "score": 8.8,
+      "raw": {
+        "score": 8.8,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.0,
+      "raw": {
+        "score": 8.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 7.2,
+      "raw": {
+        "airport_code": "PLN",
+        "airport_name": "Pellston Regional Airport",
+        "airport_distance_miles": 30,
+        "airport_score": 9.0,
+        "metro_name": "Petoskey, MI",
+        "metro_population": 5670,
+        "metro_distance_miles": 28,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 8.0,
+      "raw": {
+        "population": 2770,
+        "elevation_ft": 607,
+        "region": "Great Lakes",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.78,
+      "raw": {
+        "avg_summer_high_f": 72.4,
+        "avg_winter_low_f": 22.0,
+        "annual_snowfall_inches": 25.3,
+        "annual_sunshine_hours": 2826,
+        "annual_precip_days": 149,
+        "fall_temp_swing_f": 10.1
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 5.09,
+      "raw": {
+        "median_home_value": 418045,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 4.45,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 69,
+        "parks_nature": 402,
+        "restaurants": 0,
+        "downtown_amenities": 0,
+        "natural_features": 0,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 10,
+          "parks": 10,
+          "restaurants": 0,
+          "downtown": 0,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

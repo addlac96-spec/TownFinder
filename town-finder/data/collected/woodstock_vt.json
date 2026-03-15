@@ -1,0 +1,151 @@
+{
+  "id": "woodstock_vt",
+  "name": "Woodstock",
+  "state": "VT",
+  "county": "Windsor County",
+  "lat": 43.6237,
+  "lon": -72.5196,
+  "population": 3232,
+  "elevation_ft": 702,
+  "region": "New England Foothills",
+  "description": "Woodstock is widely considered the most picturesque village in Vermont and possibly in all of New England — its village green flanked by Federal and Greek Revival homes, four covered bridges within the township, and a picture-perfect Main Street have inspired artists and travelers for two centuries. The Rockefeller family's conservation work here preserved the surrounding landscape and established the Billings Farm & Museum, where visitors can see working 19th-century farmstead operations. The Green Mountain National Forest, Appalachian Trail, and Suicide Six ski area provide four-season outdoor recreation at world-class level. A small but exceptional dining, shopping, and gallery scene serves a community of well-educated, civically engaged residents and second-home owners from Boston and New York. It is expensive — among the priciest small towns in this guide — but for those who can afford it, few places match its combination of natural beauty, history, and quality of life.",
+  "metro": {
+    "name": "White River Junction, VT",
+    "lat": 43.6501,
+    "lon": -72.3195,
+    "population": 2576,
+    "distance_miles": 14
+  },
+  "major_airport": {
+    "code": "BTV",
+    "name": "Burlington International Airport",
+    "lat": 44.472,
+    "lon": -73.1533,
+    "distance_miles": 75
+  },
+  "static_data": {
+    "crime_score": 9.5,
+    "school_score": 9.0,
+    "real_estate_score": 4.5,
+    "median_home_price": 560000
+  },
+  "culture_tags": [
+    "Historic",
+    "Vermont character",
+    "Scenic beauty",
+    "Arts",
+    "Skiing"
+  ],
+  "collected": {
+    "crime": {
+      "score": 9.5,
+      "raw": {
+        "score": 9.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 9.0,
+      "raw": {
+        "score": 9.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 4.5,
+      "raw": {
+        "airport_code": "BTV",
+        "airport_name": "Burlington International Airport",
+        "airport_distance_miles": 75,
+        "airport_score": 4.5,
+        "metro_name": "White River Junction, VT",
+        "metro_population": 2576,
+        "metro_distance_miles": 14,
+        "metro_score": 4.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10.0,
+      "raw": {
+        "population": 3232,
+        "elevation_ft": 702,
+        "region": "New England Foothills",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.05,
+      "raw": {
+        "avg_summer_high_f": 78.5,
+        "avg_winter_low_f": 16.5,
+        "annual_snowfall_inches": 27.3,
+        "annual_sunshine_hours": 2992,
+        "annual_precip_days": 132,
+        "fall_temp_swing_f": 16.1
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 2.07,
+      "raw": {
+        "median_home_value": 692902,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 6.2,
+      "raw": {
+        "historic_sites": 90,
+        "tourism_attractions": 0,
+        "parks_nature": 445,
+        "restaurants": 0,
+        "downtown_amenities": 11,
+        "natural_features": 569,
+        "sports_recreation": 823,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 1,
+          "parks": 10,
+          "restaurants": 0,
+          "downtown": 5,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "stowe_vt",
+  "name": "Stowe",
+  "state": "VT",
+  "county": "Lamoille County",
+  "lat": 44.4651,
+  "lon": -72.6873,
+  "population": 4314,
+  "elevation_ft": 1523,
+  "region": "New England Foothills",
+  "description": "Stowe is Vermont's premier four-season resort community, centered on the iconic steeple of the Community Church and the Stowe Recreation Path — a paved trail that winds five miles through meadows and covered bridges along the West Branch River. Mount Mansfield, Vermont's highest peak, rises directly behind town and hosts Stowe Mountain Resort, consistently ranked among the best ski areas in the East. The village has a sophisticated, international character — the Von Trapp family (of Sound of Music fame) settled here, and their Austrian-style lodge still operates — with excellent dining, galleries, and a year-round calendar of events including the Stoweflake Hot Air Balloon Festival. Summer brings hiking, mountain biking, and cycling on the Stowe Rec Path, while fall transforms the surrounding landscape into one of New England's most spectacular foliage destinations. Home prices are high, but Stowe offers an extraordinary quality of outdoor and cultural life.",
+  "metro": {
+    "name": "Burlington, VT",
+    "lat": 44.4759,
+    "lon": -73.2121,
+    "population": 45012,
+    "distance_miles": 36
+  },
+  "major_airport": {
+    "code": "BTV",
+    "name": "Burlington International Airport",
+    "lat": 44.472,
+    "lon": -73.1533,
+    "distance_miles": 34
+  },
+  "static_data": {
+    "crime_score": 9.2,
+    "school_score": 8.8,
+    "real_estate_score": 3.5,
+    "median_home_price": 650000
+  },
+  "culture_tags": [
+    "Skiing",
+    "Vermont character",
+    "Four seasons",
+    "Scenic beauty",
+    "Arts"
+  ],
+  "collected": {
+    "crime": {
+      "score": 9.2,
+      "raw": {
+        "score": 9.2,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.8,
+      "raw": {
+        "score": 8.8,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 7.2,
+      "raw": {
+        "airport_code": "BTV",
+        "airport_name": "Burlington International Airport",
+        "airport_distance_miles": 34,
+        "airport_score": 9.0,
+        "metro_name": "Burlington, VT",
+        "metro_population": 45012,
+        "metro_distance_miles": 36,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 4314,
+        "elevation_ft": 1523,
+        "region": "New England Foothills",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.31,
+      "raw": {
+        "avg_summer_high_f": 76.8,
+        "avg_winter_low_f": 12.4,
+        "annual_snowfall_inches": 34.1,
+        "annual_sunshine_hours": 2760,
+        "annual_precip_days": 163,
+        "fall_temp_swing_f": 16.3
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 0.96,
+      "raw": {
+        "median_home_value": 1035552,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 7.35,
+      "raw": {
+        "historic_sites": 65,
+        "tourism_attractions": 200,
+        "parks_nature": 0,
+        "restaurants": 26,
+        "downtown_amenities": 19,
+        "natural_features": 399,
+        "sports_recreation": 847,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 10,
+          "parks": 2,
+          "restaurants": 5,
+          "downtown": 7,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

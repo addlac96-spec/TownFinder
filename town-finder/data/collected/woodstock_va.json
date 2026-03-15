@@ -1,0 +1,179 @@
+{
+  "id": "woodstock_va",
+  "name": "Woodstock",
+  "state": "VA",
+  "county": "Shenandoah County",
+  "lat": 38.8818,
+  "lon": -78.5077,
+  "population": 5097,
+  "elevation_ft": 873,
+  "region": "Shenandoah / Blue Ridge",
+  "description": "Woodstock is a quietly beautiful Shenandoah Valley town with an exceptional courthouse and a relaxed, unpretentious Main Street that serves the farming community around it. It sits at a bend of the North Fork of the Shenandoah River, and the surrounding Massanutten Mountain and George Washington National Forest offer excellent hiking, fishing, and outdoor recreation year-round. The town is small enough that everyone knows everyone, with a strong sense of local pride and community events throughout the year. It lacks some of the amenities of larger Valley towns but compensates with lower home prices and a genuinely unspoiled small-town atmosphere. Winchester's full services and the Shenandoah Valley Regional Airport are about 25 miles north.",
+  "metro": {
+    "name": "Winchester, VA",
+    "lat": 39.1857,
+    "lon": -78.1633,
+    "population": 28700,
+    "distance_miles": 24
+  },
+  "major_airport": {
+    "code": "SHD",
+    "name": "Shenandoah Valley Regional Airport",
+    "lat": 38.2638,
+    "lon": -78.8964,
+    "distance_miles": 18
+  },
+  "static_data": {
+    "crime_score": 8.2,
+    "school_score": 7.0,
+    "real_estate_score": 9.0,
+    "median_home_price": 205000
+  },
+  "culture_tags": [
+    "Small town",
+    "Mountain access",
+    "Affordable",
+    "Farming community",
+    "Quiet"
+  ],
+  "collected": {
+    "crime": {
+      "score": 8.2,
+      "raw": {
+        "score": 8.2,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.0,
+      "raw": {
+        "score": 7.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 6.7,
+      "raw": {
+        "airport_code": "SHD",
+        "airport_name": "Shenandoah Valley Regional Airport",
+        "airport_distance_miles": 18,
+        "airport_score": 10.0,
+        "metro_name": "Winchester, VA",
+        "metro_population": 28700,
+        "metro_distance_miles": 24,
+        "metro_score": 4.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10.0,
+      "raw": {
+        "population": 5097,
+        "elevation_ft": 873,
+        "region": "Shenandoah / Blue Ridge",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.69,
+      "raw": {
+        "avg_summer_high_f": 86.1,
+        "avg_winter_low_f": 28.9,
+        "annual_snowfall_inches": 7.3,
+        "annual_sunshine_hours": 3279,
+        "annual_precip_days": 119,
+        "fall_temp_swing_f": 19.1
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 6.44,
+      "raw": {
+        "median_home_value": 328192,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 4.36,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 2,
+          "dining": 1,
+          "services": 2,
+          "recreation": 0,
+          "transit": 0
+        },
+        "within_10min_walk": {
+          "daily_needs": 2,
+          "dining": 1,
+          "services": 2,
+          "recreation": 3,
+          "transit": 0
+        },
+        "within_20min_walk": {
+          "daily_needs": 2,
+          "dining": 2,
+          "services": 2,
+          "recreation": 7,
+          "transit": 0
+        },
+        "category_scores": {
+          "daily_needs": 5.0,
+          "dining": 1.0,
+          "services": 5.5,
+          "recreation": 8.1,
+          "transit": 1.0
+        },
+        "total_nodes_found": 14
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 3.65,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 176,
+        "parks_nature": 0,
+        "restaurants": 0,
+        "downtown_amenities": 0,
+        "natural_features": 380,
+        "sports_recreation": 463,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 10,
+          "parks": 2,
+          "restaurants": 0,
+          "downtown": 0,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

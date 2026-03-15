@@ -1,0 +1,144 @@
+{
+  "id": "lewisburg_wv_2",
+  "name": "Charles Town",
+  "state": "WV",
+  "county": "Jefferson County",
+  "lat": 39.2887,
+  "lon": -77.8594,
+  "population": 5862,
+  "elevation_ft": 535,
+  "region": "Shenandoah / Blue Ridge",
+  "description": "Historic Eastern Panhandle town where John Brown was tried and hanged, with Civil War history, Appalachian Trail proximity, and DC commuter access.",
+  "metro": {
+    "name": "Martinsburg, WV",
+    "lat": 39.4565,
+    "lon": -77.9639,
+    "population": 19597,
+    "distance_miles": 12
+  },
+  "major_airport": {
+    "code": "IAD",
+    "name": "Washington Dulles International",
+    "lat": 38.9531,
+    "lon": -77.4565,
+    "distance_miles": 47
+  },
+  "static_data": {
+    "crime_score": 7.0,
+    "school_score": 7.0,
+    "real_estate_score": 8.0,
+    "median_home_price": 280000
+  },
+  "collected": {
+    "crime": {
+      "score": 7.0,
+      "raw": {
+        "score": 7.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.0,
+      "raw": {
+        "score": 7.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 5.3,
+      "raw": {
+        "airport_code": "IAD",
+        "airport_name": "Washington Dulles International",
+        "airport_distance_miles": 47,
+        "airport_score": 6.5,
+        "metro_name": "Martinsburg, WV",
+        "metro_population": 19597,
+        "metro_distance_miles": 12,
+        "metro_score": 4.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10.0,
+      "raw": {
+        "population": 5862,
+        "elevation_ft": 535,
+        "region": "Shenandoah / Blue Ridge",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.62,
+      "raw": {
+        "avg_summer_high_f": 86.1,
+        "avg_winter_low_f": 28.5,
+        "annual_snowfall_inches": 6.8,
+        "annual_sunshine_hours": 3128,
+        "annual_precip_days": 123,
+        "fall_temp_swing_f": 17.8
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 5.39,
+      "raw": {
+        "median_home_value": 395771,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 4.45,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 257,
+        "parks_nature": 671,
+        "restaurants": 0,
+        "downtown_amenities": 0,
+        "natural_features": 0,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 10,
+          "parks": 10,
+          "restaurants": 0,
+          "downtown": 0,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

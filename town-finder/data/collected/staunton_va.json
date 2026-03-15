@@ -1,0 +1,179 @@
+{
+  "id": "staunton_va",
+  "name": "Staunton",
+  "state": "VA",
+  "county": "Independent City",
+  "lat": 38.1496,
+  "lon": -79.0717,
+  "population": 25108,
+  "elevation_ft": 1380,
+  "region": "Shenandoah / Blue Ridge",
+  "description": "Staunton is one of the finest Victorian cities in America, with a remarkably intact 19th-century downtown listed on the National Register of Historic Places. As the birthplace of President Woodrow Wilson and home to the American Shakespeare Center's Blackfriars Playhouse, it punches well above its weight culturally. The city sits in the broad Shenandoah Valley flanked by the Blue Ridge Mountains, with Shenandoah National Park and the Skyline Drive just minutes away. Its walkable Wharf Historic District is packed with independent restaurants, galleries, boutiques, and a thriving Saturday farmers market. Residents enjoy a tight-knit community, a low cost of living, and easy access to both Richmond and Washington DC via I-81.",
+  "metro": {
+    "name": "Charlottesville, VA",
+    "lat": 38.0293,
+    "lon": -78.4767,
+    "population": 49213,
+    "distance_miles": 35
+  },
+  "major_airport": {
+    "code": "CHO",
+    "name": "Charlottesville-Albemarle Airport",
+    "lat": 38.1386,
+    "lon": -78.4528,
+    "distance_miles": 37
+  },
+  "static_data": {
+    "crime_score": 7.2,
+    "school_score": 7.5,
+    "real_estate_score": 7.8,
+    "median_home_price": 280000
+  },
+  "culture_tags": [
+    "Historic",
+    "Arts",
+    "Walkable",
+    "Mountain access",
+    "College town"
+  ],
+  "collected": {
+    "crime": {
+      "score": 7.2,
+      "raw": {
+        "score": 7.2,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 6.8,
+      "raw": {
+        "airport_code": "CHO",
+        "airport_name": "Charlottesville-Albemarle Airport",
+        "airport_distance_miles": 37,
+        "airport_score": 8.0,
+        "metro_name": "Charlottesville, VA",
+        "metro_population": 49213,
+        "metro_distance_miles": 35,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 7.6,
+      "raw": {
+        "population": 25108,
+        "elevation_ft": 1380,
+        "region": "Shenandoah / Blue Ridge",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.78,
+      "raw": {
+        "avg_summer_high_f": 84.7,
+        "avg_winter_low_f": 28.6,
+        "annual_snowfall_inches": 6.7,
+        "annual_sunshine_hours": 3325,
+        "annual_precip_days": 112,
+        "fall_temp_swing_f": 19.5
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 7.03,
+      "raw": {
+        "median_home_value": 298686,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 8.5,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 8,
+          "dining": 18,
+          "services": 4,
+          "recreation": 110,
+          "transit": 1
+        },
+        "within_10min_walk": {
+          "daily_needs": 12,
+          "dining": 21,
+          "services": 4,
+          "recreation": 132,
+          "transit": 2
+        },
+        "within_20min_walk": {
+          "daily_needs": 20,
+          "dining": 24,
+          "services": 6,
+          "recreation": 136,
+          "transit": 2
+        },
+        "category_scores": {
+          "daily_needs": 9.2,
+          "dining": 7.8,
+          "services": 7.7,
+          "recreation": 10.0,
+          "transit": 5.5
+        },
+        "total_nodes_found": 193
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 5.73,
+      "raw": {
+        "historic_sites": 39,
+        "tourism_attractions": 0,
+        "parks_nature": 284,
+        "restaurants": 96,
+        "downtown_amenities": 0,
+        "natural_features": 0,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 8.5,
+          "tourism": 1,
+          "parks": 10,
+          "restaurants": 8,
+          "downtown": 0,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

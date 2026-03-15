@@ -1,0 +1,144 @@
+{
+  "id": "mccall_id",
+  "name": "McCall",
+  "state": "ID",
+  "county": "Valley County",
+  "lat": 44.9096,
+  "lon": -116.1005,
+  "population": 3085,
+  "elevation_ft": 5021,
+  "region": "Idaho / Inland Northwest",
+  "description": "Stunning mountain resort town on Payette Lake in central Idaho, with skiing, outdoor recreation, and a real small-town community.",
+  "metro": {
+    "name": "Boise, ID",
+    "lat": 43.615,
+    "lon": -116.2023,
+    "population": 235684,
+    "distance_miles": 100
+  },
+  "major_airport": {
+    "code": "BOI",
+    "name": "Boise Airport",
+    "lat": 43.5644,
+    "lon": -116.2228,
+    "distance_miles": 100
+  },
+  "static_data": {
+    "crime_score": 9.0,
+    "school_score": 8.0,
+    "real_estate_score": 5.5,
+    "median_home_price": 480000
+  },
+  "collected": {
+    "crime": {
+      "score": 9.0,
+      "raw": {
+        "score": 9.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.0,
+      "raw": {
+        "score": 8.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 4.0,
+      "raw": {
+        "airport_code": "BOI",
+        "airport_name": "Boise Airport",
+        "airport_distance_miles": 100,
+        "airport_score": 2.5,
+        "metro_name": "Boise, ID",
+        "metro_population": 235684,
+        "metro_distance_miles": 100,
+        "metro_score": 5.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 3085,
+        "elevation_ft": 5021,
+        "region": "Idaho / Inland Northwest",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.2,
+      "raw": {
+        "avg_summer_high_f": 75.1,
+        "avg_winter_low_f": 18.0,
+        "annual_snowfall_inches": 48.8,
+        "annual_sunshine_hours": 3433,
+        "annual_precip_days": 122,
+        "fall_temp_swing_f": 19.2
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 6.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 1.8,
+      "raw": {
+        "median_home_value": 760475,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 2.15,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 17,
+        "restaurants": 0,
+        "downtown_amenities": 0,
+        "natural_features": 0,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 7.5,
+          "restaurants": 0,
+          "downtown": 0,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

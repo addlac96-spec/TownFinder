@@ -1,0 +1,144 @@
+{
+  "id": "mineral_point_wi",
+  "name": "Mineral Point",
+  "state": "WI",
+  "county": "Iowa County",
+  "lat": 42.8601,
+  "lon": -90.1743,
+  "population": 2513,
+  "elevation_ft": 1135,
+  "region": "Great Lakes",
+  "description": "Wisconsin's most historic town, with Cornish immigrants' stone cottages, a thriving arts and studio community, and rolling Driftless hills.",
+  "metro": {
+    "name": "Madison, WI",
+    "lat": 43.0731,
+    "lon": -89.4012,
+    "population": 269840,
+    "distance_miles": 45
+  },
+  "major_airport": {
+    "code": "MSN",
+    "name": "Dane County Regional Airport",
+    "lat": 43.1399,
+    "lon": -89.3375,
+    "distance_miles": 45
+  },
+  "static_data": {
+    "crime_score": 9.0,
+    "school_score": 8.0,
+    "real_estate_score": 9.0,
+    "median_home_price": 195000
+  },
+  "collected": {
+    "crime": {
+      "score": 9.0,
+      "raw": {
+        "score": 9.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.0,
+      "raw": {
+        "score": 8.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 9.2,
+      "raw": {
+        "airport_code": "MSN",
+        "airport_name": "Dane County Regional Airport",
+        "airport_distance_miles": 45,
+        "airport_score": 8.0,
+        "metro_name": "Madison, WI",
+        "metro_population": 269840,
+        "metro_distance_miles": 45,
+        "metro_score": 10.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 8.1,
+      "raw": {
+        "population": 2513,
+        "elevation_ft": 1135,
+        "region": "Great Lakes",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.21,
+      "raw": {
+        "avg_summer_high_f": 80.6,
+        "avg_winter_low_f": 15.8,
+        "annual_snowfall_inches": 13.9,
+        "annual_sunshine_hours": 3108,
+        "annual_precip_days": 111,
+        "fall_temp_swing_f": 16.0
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 6.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 6.9,
+      "raw": {
+        "median_home_value": 304845,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 3.4,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 1.85,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 0,
+        "downtown_amenities": 0,
+        "natural_features": 60,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 0,
+          "downtown": 0,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

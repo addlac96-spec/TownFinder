@@ -1,0 +1,151 @@
+{
+  "id": "orange_va",
+  "name": "Orange",
+  "state": "VA",
+  "county": "Orange County",
+  "lat": 38.2454,
+  "lon": -78.1118,
+  "population": 4851,
+  "elevation_ft": 519,
+  "region": "Shenandoah / Blue Ridge",
+  "description": "Orange is a classic Virginia Piedmont town, steeped in history as the county seat of a landscape that includes James Madison's Montpelier and a crucial Civil War corridor along the Rapidan River. The town has a handsome courthouse square, a growing number of independent restaurants and shops, and easy access to Virginia's wine country, which has dozens of wineries within a short drive. Its position midway between Charlottesville and Washington DC makes it attractive to remote workers and retirees who want country living with urban access. The rolling hills surrounding Orange are among the most beautiful in Virginia — hunt country, horse farms, and forested ridges in every direction. Home prices remain modest relative to Charlottesville and DC, giving buyers good value in a historically rich setting.",
+  "metro": {
+    "name": "Charlottesville, VA",
+    "lat": 38.0293,
+    "lon": -78.4767,
+    "population": 49213,
+    "distance_miles": 25
+  },
+  "major_airport": {
+    "code": "CHO",
+    "name": "Charlottesville-Albemarle Airport",
+    "lat": 38.1386,
+    "lon": -78.4528,
+    "distance_miles": 28
+  },
+  "static_data": {
+    "crime_score": 7.8,
+    "school_score": 7.0,
+    "real_estate_score": 8.8,
+    "median_home_price": 220000
+  },
+  "culture_tags": [
+    "Historic",
+    "Wine country",
+    "Piedmont",
+    "Affordable",
+    "DC commutable"
+  ],
+  "collected": {
+    "crime": {
+      "score": 7.8,
+      "raw": {
+        "score": 7.8,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.0,
+      "raw": {
+        "score": 7.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 6.3,
+      "raw": {
+        "airport_code": "CHO",
+        "airport_name": "Charlottesville-Albemarle Airport",
+        "airport_distance_miles": 28,
+        "airport_score": 9.0,
+        "metro_name": "Charlottesville, VA",
+        "metro_population": 49213,
+        "metro_distance_miles": 25,
+        "metro_score": 4.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10.0,
+      "raw": {
+        "population": 4851,
+        "elevation_ft": 519,
+        "region": "Shenandoah / Blue Ridge",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 6.96,
+      "raw": {
+        "avg_summer_high_f": 87.3,
+        "avg_winter_low_f": 30.9,
+        "annual_snowfall_inches": 4.4,
+        "annual_sunshine_hours": 3253,
+        "annual_precip_days": 116,
+        "fall_temp_swing_f": 18.4
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 6.4,
+      "raw": {
+        "median_home_value": 330188,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 3.4,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 507,
+        "restaurants": 26,
+        "downtown_amenities": 0,
+        "natural_features": 0,
+        "sports_recreation": 838,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 10,
+          "restaurants": 5,
+          "downtown": 0,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

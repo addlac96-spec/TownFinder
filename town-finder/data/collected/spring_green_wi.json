@@ -1,0 +1,144 @@
+{
+  "id": "spring_green_wi",
+  "name": "Spring Green",
+  "state": "WI",
+  "county": "Sauk County",
+  "lat": 43.1726,
+  "lon": -90.0665,
+  "population": 1628,
+  "elevation_ft": 800,
+  "region": "Great Lakes",
+  "description": "Home of Frank Lloyd Wright's Taliesin, with American Players Theatre, House on the Rock, stunning Driftless bluffs, and artisan culture.",
+  "metro": {
+    "name": "Madison, WI",
+    "lat": 43.0731,
+    "lon": -89.4012,
+    "population": 269840,
+    "distance_miles": 37
+  },
+  "major_airport": {
+    "code": "MSN",
+    "name": "Dane County Regional Airport",
+    "lat": 43.1399,
+    "lon": -89.3375,
+    "distance_miles": 37
+  },
+  "static_data": {
+    "crime_score": 9.5,
+    "school_score": 8.0,
+    "real_estate_score": 9.0,
+    "median_home_price": 185000
+  },
+  "collected": {
+    "crime": {
+      "score": 9.5,
+      "raw": {
+        "score": 9.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.0,
+      "raw": {
+        "score": 8.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 9.2,
+      "raw": {
+        "airport_code": "MSN",
+        "airport_name": "Dane County Regional Airport",
+        "airport_distance_miles": 37,
+        "airport_score": 8.0,
+        "metro_name": "Madison, WI",
+        "metro_population": 269840,
+        "metro_distance_miles": 37,
+        "metro_score": 10.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 8.0,
+      "raw": {
+        "population": 1628,
+        "elevation_ft": 800,
+        "region": "Great Lakes",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.22,
+      "raw": {
+        "avg_summer_high_f": 80.9,
+        "avg_winter_low_f": 15.3,
+        "annual_snowfall_inches": 13.8,
+        "annual_sunshine_hours": 3082,
+        "annual_precip_days": 109,
+        "fall_temp_swing_f": 16.8
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 6.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 5.9,
+      "raw": {
+        "median_home_value": 357332,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 3.4,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 2.65,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 659,
+        "restaurants": 0,
+        "downtown_amenities": 0,
+        "natural_features": 0,
+        "sports_recreation": 707,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 10,
+          "restaurants": 0,
+          "downtown": 0,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "boone_nc",
+  "name": "Boone",
+  "state": "NC",
+  "county": "Watauga County",
+  "lat": 36.2168,
+  "lon": -81.6746,
+  "population": 19205,
+  "elevation_ft": 3266,
+  "region": "Blue Ridge / Southern Appalachian",
+  "description": "Boone is a vibrant university mountain town at 3,266 feet — the highest-elevation town of any significant size in the eastern United States — with spectacular scenery, four distinct seasons including real snow, and a youthful energy from Appalachian State University. The Blue Ridge Parkway bisects the area, and Beech and Sugar Mountain ski resorts, the New River (one of the oldest rivers in the world), and hundreds of miles of hiking trails are minutes away. Downtown Boone has evolved into a genuinely interesting small city with excellent restaurants, music venues, a farmers market, and an independent arts scene. Fall foliage here arrives earlier and with more intensity than anywhere in the South, making October one of the most spectacular months to be in the High Country. The university brings cultural diversity and amenities uncommon for a town of this size.",
+  "metro": {
+    "name": "Winston-Salem, NC",
+    "lat": 36.0999,
+    "lon": -80.2442,
+    "population": 249545,
+    "distance_miles": 98
+  },
+  "major_airport": {
+    "code": "CLT",
+    "name": "Charlotte Douglas International",
+    "lat": 35.2144,
+    "lon": -80.9473,
+    "distance_miles": 105
+  },
+  "static_data": {
+    "crime_score": 7.8,
+    "school_score": 8.0,
+    "real_estate_score": 6.5,
+    "median_home_price": 350000
+  },
+  "culture_tags": [
+    "College town",
+    "Mountain access",
+    "Skiing",
+    "Blue Ridge Parkway",
+    "Four seasons"
+  ],
+  "collected": {
+    "crime": {
+      "score": 7.8,
+      "raw": {
+        "score": 7.8,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.0,
+      "raw": {
+        "score": 8.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 4.0,
+      "raw": {
+        "airport_code": "CLT",
+        "airport_name": "Charlotte Douglas International",
+        "airport_distance_miles": 105,
+        "airport_score": 2.5,
+        "metro_name": "Winston-Salem, NC",
+        "metro_population": 249545,
+        "metro_distance_miles": 98,
+        "metro_score": 5.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 9.3,
+      "raw": {
+        "population": 19205,
+        "elevation_ft": 3266,
+        "region": "Blue Ridge / Southern Appalachian",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.36,
+      "raw": {
+        "avg_summer_high_f": 76.4,
+        "avg_winter_low_f": 28.8,
+        "annual_snowfall_inches": 6.6,
+        "annual_sunshine_hours": 3323,
+        "annual_precip_days": 160,
+        "fall_temp_swing_f": 15.6
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 6.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 4.42,
+      "raw": {
+        "median_home_value": 468578,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 5.15,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 618,
+        "restaurants": 120,
+        "downtown_amenities": 53,
+        "natural_features": 0,
+        "sports_recreation": 495,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 10,
+          "restaurants": 10,
+          "downtown": 10,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "id": "manchester_vt",
+  "name": "Manchester",
+  "state": "VT",
+  "county": "Bennington County",
+  "lat": 43.1626,
+  "lon": -73.0579,
+  "population": 4180,
+  "elevation_ft": 714,
+  "region": "New England Foothills",
+  "description": "Manchester is a sophisticated Vermont village where marble sidewalks (quarried from nearby Dorset marble beds) line a downtown that mixes outlet shopping, fine dining, galleries, and the ancestral Lincoln family summer home Hildene with authentic Green Mountain scenery. The surrounding Equinox and Taconic mountains offer outstanding hiking, fly-fishing on the Battenkill River (one of America's legendary trout streams), and Bromley and Stratton Mountain ski resorts just minutes away. The Orvis Company was founded here, reflecting the town's identity as a center of New England outdoor sporting culture. Manchester Center has a lively commercial district serving both locals and the significant second-home population from New York and New England cities. It's an expensive market but offers exceptional quality of life in a classically beautiful Vermont setting.",
+  "metro": {
+    "name": "Rutland, VT",
+    "lat": 43.6106,
+    "lon": -72.9726,
+    "population": 15807,
+    "distance_miles": 34
+  },
+  "major_airport": {
+    "code": "ALB",
+    "name": "Albany International Airport",
+    "lat": 42.7483,
+    "lon": -73.8017,
+    "distance_miles": 65
+  },
+  "static_data": {
+    "crime_score": 9.0,
+    "school_score": 8.8,
+    "real_estate_score": 5.0,
+    "median_home_price": 490000
+  },
+  "culture_tags": [
+    "Vermont character",
+    "Skiing",
+    "Fly-fishing",
+    "Arts",
+    "Scenic beauty"
+  ],
+  "collected": {
+    "crime": {
+      "score": 9.0,
+      "raw": {
+        "score": 9.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.8,
+      "raw": {
+        "score": 8.8,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 5.4,
+      "raw": {
+        "airport_code": "ALB",
+        "airport_name": "Albany International Airport",
+        "airport_distance_miles": 65,
+        "airport_score": 4.5,
+        "metro_name": "Rutland, VT",
+        "metro_population": 15807,
+        "metro_distance_miles": 34,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10.0,
+      "raw": {
+        "population": 4180,
+        "elevation_ft": 714,
+        "region": "New England Foothills",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.72,
+      "raw": {
+        "avg_summer_high_f": 76.8,
+        "avg_winter_low_f": 16.6,
+        "annual_snowfall_inches": 32.7,
+        "annual_sunshine_hours": 2880,
+        "annual_precip_days": 161,
+        "fall_temp_swing_f": 15.6
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 2.84,
+      "raw": {
+        "median_home_value": 615639,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 1.75,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 0,
+          "dining": 0,
+          "services": 0,
+          "recreation": 4,
+          "transit": 0
+        },
+        "within_10min_walk": {
+          "daily_needs": 0,
+          "dining": 0,
+          "services": 0,
+          "recreation": 36,
+          "transit": 0
+        },
+        "within_20min_walk": {
+          "daily_needs": 7,
+          "dining": 5,
+          "services": 2,
+          "recreation": 413,
+          "transit": 0
+        },
+        "category_scores": {
+          "daily_needs": 0.0,
+          "dining": 0.0,
+          "services": 1.0,
+          "recreation": 10.0,
+          "transit": 1.0
+        },
+        "total_nodes_found": 431
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 9.17,
+      "raw": {
+        "historic_sites": 79,
+        "tourism_attractions": 152,
+        "parks_nature": 743,
+        "restaurants": 31,
+        "downtown_amenities": 18,
+        "natural_features": 346,
+        "sports_recreation": 548,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 10,
+          "parks": 10,
+          "restaurants": 6.5,
+          "downtown": 7,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

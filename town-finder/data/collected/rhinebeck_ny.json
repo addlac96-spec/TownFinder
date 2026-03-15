@@ -1,0 +1,179 @@
+{
+  "id": "rhinebeck_ny",
+  "name": "Rhinebeck",
+  "state": "NY",
+  "county": "Dutchess County",
+  "lat": 41.9262,
+  "lon": -73.9124,
+  "population": 2789,
+  "elevation_ft": 225,
+  "region": "Upstate New York",
+  "description": "Rhinebeck is an exceptionally beautiful Hudson Valley village at the heart of Dutchess County's 'American Riviera' — rolling hills, historic estates, horse farms, and apple orchards within easy reach of the Hudson River. The Beekman Arms, established in 1766, is America's oldest continuously operating inn and anchors a charming downtown of boutiques, galleries, and farm-to-table restaurants that draw visitors from New York City on weekends. The surrounding countryside includes the FDR Presidential Library and Hyde Park, Rhinecliff with its Amtrak station, and dozens of working farms open for CSA shares and pick-your-own harvests. Life here moves at a genuinely slower pace, oriented around the land, the seasons, and a community of artists, writers, and food producers. New York City is easily reachable by train in under two hours.",
+  "metro": {
+    "name": "Poughkeepsie, NY",
+    "lat": 41.7004,
+    "lon": -73.9209,
+    "population": 30515,
+    "distance_miles": 18
+  },
+  "major_airport": {
+    "code": "ALB",
+    "name": "Albany International Airport",
+    "lat": 42.7483,
+    "lon": -73.8017,
+    "distance_miles": 55
+  },
+  "static_data": {
+    "crime_score": 9.0,
+    "school_score": 8.5,
+    "real_estate_score": 4.2,
+    "median_home_price": 590000
+  },
+  "culture_tags": [
+    "Hudson Valley",
+    "Historic",
+    "Farm-to-table",
+    "Arts",
+    "NYC accessible"
+  ],
+  "collected": {
+    "crime": {
+      "score": 9.0,
+      "raw": {
+        "score": 9.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.5,
+      "raw": {
+        "score": 8.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 5.3,
+      "raw": {
+        "airport_code": "ALB",
+        "airport_name": "Albany International Airport",
+        "airport_distance_miles": 55,
+        "airport_score": 6.5,
+        "metro_name": "Poughkeepsie, NY",
+        "metro_population": 30515,
+        "metro_distance_miles": 18,
+        "metro_score": 4.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 8.0,
+      "raw": {
+        "population": 2789,
+        "elevation_ft": 225,
+        "region": "Upstate New York",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.84,
+      "raw": {
+        "avg_summer_high_f": 82.6,
+        "avg_winter_low_f": 23.3,
+        "annual_snowfall_inches": 13.5,
+        "annual_sunshine_hours": 2996,
+        "annual_precip_days": 126,
+        "fall_temp_swing_f": 16.3
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 4.2,
+      "raw": {
+        "median_home_value": 590000,
+        "estimated": true
+      },
+      "source": "Pre-researched estimate (Zillow / Realtor.com)",
+      "error": "Zillow CSV not available; using bundled estimate"
+    },
+    "walkability": {
+      "score": 7.09,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 6,
+          "dining": 15,
+          "services": 2,
+          "recreation": 3,
+          "transit": 2
+        },
+        "within_10min_walk": {
+          "daily_needs": 6,
+          "dining": 15,
+          "services": 2,
+          "recreation": 6,
+          "transit": 2
+        },
+        "within_20min_walk": {
+          "daily_needs": 6,
+          "dining": 15,
+          "services": 2,
+          "recreation": 9,
+          "transit": 3
+        },
+        "category_scores": {
+          "daily_needs": 7.4,
+          "dining": 7.0,
+          "services": 5.5,
+          "recreation": 8.7,
+          "transit": 7.0
+        },
+        "total_nodes_found": 35
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 8.6,
+      "raw": {
+        "historic_sites": 216,
+        "tourism_attractions": 670,
+        "parks_nature": 1114,
+        "restaurants": 97,
+        "downtown_amenities": 22,
+        "natural_features": 0,
+        "sports_recreation": 1725,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 10,
+          "parks": 10,
+          "restaurants": 8,
+          "downtown": 7,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

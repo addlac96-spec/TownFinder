@@ -1,0 +1,151 @@
+{
+  "id": "evergreen_co",
+  "name": "Evergreen",
+  "state": "CO",
+  "county": "Jefferson County",
+  "lat": 39.6333,
+  "lon": -105.3325,
+  "population": 9038,
+  "elevation_ft": 7005,
+  "region": "Colorado Front Range",
+  "description": "Evergreen is an upscale mountain community 30 minutes west of Denver along I-70, set at 7,000 feet in a ponderosa pine forest along Bear Creek, and consistently ranks among the most desirable places to live in Colorado. The schools in Jefferson County (the same district as Golden) are excellent, and the community has a strong civic culture supported by an educated population of professionals, many of whom work in Denver or remotely. Evergreen Lake provides a beautiful focal point for the village center, with ice skating in winter and kayaking in summer, and the surrounding Arapaho National Forest and Jefferson County Open Space offer hundreds of miles of trails. The arts scene is strong — the Center for the Arts Evergreen and Evergreen Players theater company are among the finest community arts organizations in the Denver suburbs. It's one of the more expensive mountain communities in Colorado, but the combination of schools, trails, and Denver access makes it popular.",
+  "metro": {
+    "name": "Denver, CO",
+    "lat": 39.7392,
+    "lon": -104.9903,
+    "population": 749144,
+    "distance_miles": 30
+  },
+  "major_airport": {
+    "code": "DEN",
+    "name": "Denver International Airport",
+    "lat": 39.8561,
+    "lon": -104.6737,
+    "distance_miles": 45
+  },
+  "static_data": {
+    "crime_score": 9.0,
+    "school_score": 9.0,
+    "real_estate_score": 3.8,
+    "median_home_price": 680000
+  },
+  "culture_tags": [
+    "Mountain access",
+    "Good schools",
+    "Outdoor recreation",
+    "Denver adjacent",
+    "Arts"
+  ],
+  "collected": {
+    "crime": {
+      "score": 9.0,
+      "raw": {
+        "score": 9.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 9.0,
+      "raw": {
+        "score": 9.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 9.2,
+      "raw": {
+        "airport_code": "DEN",
+        "airport_name": "Denver International Airport",
+        "airport_distance_miles": 45,
+        "airport_score": 8.0,
+        "metro_name": "Denver, CO",
+        "metro_population": 749144,
+        "metro_distance_miles": 30,
+        "metro_score": 10.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 9038,
+        "elevation_ft": 7005,
+        "region": "Colorado Front Range",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.04,
+      "raw": {
+        "avg_summer_high_f": 78.1,
+        "avg_winter_low_f": 14.2,
+        "annual_snowfall_inches": 28.5,
+        "annual_sunshine_hours": 3799,
+        "annual_precip_days": 103,
+        "fall_temp_swing_f": 25.5
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 7.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 1.43,
+      "raw": {
+        "median_home_value": 870581,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 3.53,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 42,
+        "downtown_amenities": 24,
+        "natural_features": 375,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 6.5,
+          "downtown": 7,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

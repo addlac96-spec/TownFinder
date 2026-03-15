@@ -1,0 +1,144 @@
+{
+  "id": "red_lodge_mt",
+  "name": "Red Lodge",
+  "state": "MT",
+  "county": "Carbon County",
+  "lat": 45.1868,
+  "lon": -109.2468,
+  "population": 2168,
+  "elevation_ft": 5555,
+  "region": "Montana / Northern Rockies",
+  "description": "Charming ski town at the base of the Beartooth Mountains, gateway to Yellowstone via the stunning Beartooth All-American Road.",
+  "metro": {
+    "name": "Billings, MT",
+    "lat": 45.7833,
+    "lon": -108.5007,
+    "population": 117116,
+    "distance_miles": 58
+  },
+  "major_airport": {
+    "code": "BIL",
+    "name": "Billings Logan International Airport",
+    "lat": 45.8077,
+    "lon": -108.5428,
+    "distance_miles": 60
+  },
+  "static_data": {
+    "crime_score": 8.8,
+    "school_score": 7.8,
+    "real_estate_score": 6.0,
+    "median_home_price": 420000
+  },
+  "collected": {
+    "crime": {
+      "score": 8.8,
+      "raw": {
+        "score": 8.8,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.8,
+      "raw": {
+        "score": 7.8,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 6.2,
+      "raw": {
+        "airport_code": "BIL",
+        "airport_name": "Billings Logan International Airport",
+        "airport_distance_miles": 60,
+        "airport_score": 6.5,
+        "metro_name": "Billings, MT",
+        "metro_population": 117116,
+        "metro_distance_miles": 58,
+        "metro_score": 6.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 8.5,
+      "raw": {
+        "population": 2168,
+        "elevation_ft": 5555,
+        "region": "Montana / Northern Rockies",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.36,
+      "raw": {
+        "avg_summer_high_f": 73.6,
+        "avg_winter_low_f": 13.5,
+        "annual_snowfall_inches": 28.0,
+        "annual_sunshine_hours": 3596,
+        "annual_precip_days": 104,
+        "fall_temp_swing_f": 18.4
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 6.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 4.13,
+      "raw": {
+        "median_home_value": 490019,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 3.0,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 23,
+        "parks_nature": 0,
+        "restaurants": 23,
+        "downtown_amenities": 0,
+        "natural_features": 0,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 7,
+          "parks": 2,
+          "restaurants": 5,
+          "downtown": 0,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "front_royal_va",
+  "name": "Front Royal",
+  "state": "VA",
+  "county": "Warren County",
+  "lat": 38.9179,
+  "lon": -78.1942,
+  "population": 15236,
+  "elevation_ft": 561,
+  "region": "Shenandoah / Blue Ridge",
+  "description": "Front Royal sits at the northern tip of Skyline Drive, where the Shenandoah River splits into its two forks — making it one of the most scenically positioned towns in the Blue Ridge region. It's a popular base for kayaking and tubing on the Shenandoah, caving at Skyline Caverns, and hiking in Shenandoah National Park just minutes away. The town has a working-class, unpretentious character with affordable housing and a genuine Main Street, and it's within commuting distance of Northern Virginia suburbs and Washington DC. The Appalachian Trail crosses nearby, and the Massanutten Resort ski area is a short drive south. It attracts outdoor enthusiasts, remote workers, and families seeking mountain access with an easy connection to the DC metro area.",
+  "metro": {
+    "name": "Winchester, VA",
+    "lat": 39.1857,
+    "lon": -78.1633,
+    "population": 28700,
+    "distance_miles": 25
+  },
+  "major_airport": {
+    "code": "IAD",
+    "name": "Washington Dulles International",
+    "lat": 38.9531,
+    "lon": -77.4565,
+    "distance_miles": 52
+  },
+  "static_data": {
+    "crime_score": 6.5,
+    "school_score": 6.5,
+    "real_estate_score": 8.2,
+    "median_home_price": 255000
+  },
+  "culture_tags": [
+    "Outdoor recreation",
+    "Affordable",
+    "Mountain access",
+    "River town",
+    "DC commutable"
+  ],
+  "collected": {
+    "crime": {
+      "score": 6.5,
+      "raw": {
+        "score": 6.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 6.5,
+      "raw": {
+        "score": 6.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 5.3,
+      "raw": {
+        "airport_code": "IAD",
+        "airport_name": "Washington Dulles International",
+        "airport_distance_miles": 52,
+        "airport_score": 6.5,
+        "metro_name": "Winchester, VA",
+        "metro_population": 28700,
+        "metro_distance_miles": 25,
+        "metro_score": 4.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 9.0,
+      "raw": {
+        "population": 15236,
+        "elevation_ft": 561,
+        "region": "Shenandoah / Blue Ridge",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.46,
+      "raw": {
+        "avg_summer_high_f": 86.9,
+        "avg_winter_low_f": 30.0,
+        "annual_snowfall_inches": 7.1,
+        "annual_sunshine_hours": 3262,
+        "annual_precip_days": 119,
+        "fall_temp_swing_f": 18.1
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 5.78,
+      "raw": {
+        "median_home_value": 366281,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.0,
+      "raw": {
+        "error": "OSM query failed"
+      },
+      "source": "OSM Overpass",
+      "error": "OSM query failed; using default score"
+    },
+    "things_to_do": {
+      "score": 4.5,
+      "raw": {
+        "historic_sites": 71,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 68,
+        "downtown_amenities": 0,
+        "natural_features": 0,
+        "sports_recreation": 747,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 8,
+          "downtown": 0,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

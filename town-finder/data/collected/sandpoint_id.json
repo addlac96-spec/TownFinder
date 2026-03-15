@@ -1,0 +1,144 @@
+{
+  "id": "sandpoint_id",
+  "name": "Sandpoint",
+  "state": "ID",
+  "county": "Bonner County",
+  "lat": 48.2766,
+  "lon": -116.5535,
+  "population": 8971,
+  "elevation_ft": 2100,
+  "region": "Idaho / Inland Northwest",
+  "description": "On Lake Pend Oreille with the Selkirk Mountains as a backdrop, a vibrant arts town with a walkable downtown, skiing, and a growing food scene.",
+  "metro": {
+    "name": "Coeur d'Alene, ID",
+    "lat": 47.6788,
+    "lon": -116.7804,
+    "population": 53121,
+    "distance_miles": 48
+  },
+  "major_airport": {
+    "code": "GEG",
+    "name": "Spokane International Airport",
+    "lat": 47.6199,
+    "lon": -117.5338,
+    "distance_miles": 70
+  },
+  "static_data": {
+    "crime_score": 8.0,
+    "school_score": 8.0,
+    "real_estate_score": 5.0,
+    "median_home_price": 520000
+  },
+  "collected": {
+    "crime": {
+      "score": 8.0,
+      "raw": {
+        "score": 8.0,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.0,
+      "raw": {
+        "score": 8.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 6.6,
+      "raw": {
+        "airport_code": "GEG",
+        "airport_name": "Spokane International Airport",
+        "airport_distance_miles": 70,
+        "airport_score": 4.5,
+        "metro_name": "Coeur d'Alene, ID",
+        "metro_population": 53121,
+        "metro_distance_miles": 48,
+        "metro_score": 8.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 8971,
+        "elevation_ft": 2100,
+        "region": "Idaho / Inland Northwest",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.71,
+      "raw": {
+        "avg_summer_high_f": 79.0,
+        "avg_winter_low_f": 29.0,
+        "annual_snowfall_inches": 20.2,
+        "annual_sunshine_hours": 3135,
+        "annual_precip_days": 120,
+        "fall_temp_swing_f": 13.5
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 5.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 2.88,
+      "raw": {
+        "median_home_value": 611629,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 5.8,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 2.65,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 62,
+        "restaurants": 0,
+        "downtown_amenities": 0,
+        "natural_features": 0,
+        "sports_recreation": 141,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 10,
+          "restaurants": 0,
+          "downtown": 0,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

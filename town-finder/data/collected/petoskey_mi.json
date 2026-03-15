@@ -1,0 +1,144 @@
+{
+  "id": "petoskey_mi",
+  "name": "Petoskey",
+  "state": "MI",
+  "county": "Emmet County",
+  "lat": 45.3737,
+  "lon": -84.9552,
+  "population": 5670,
+  "elevation_ft": 681,
+  "region": "Great Lakes",
+  "description": "Hemingway's boyhood summer home, with a walkable Gaslight District, Petoskey stones, Little Traverse Bay, and access to excellent skiing.",
+  "metro": {
+    "name": "Traverse City, MI",
+    "lat": 44.7631,
+    "lon": -85.6206,
+    "population": 15678,
+    "distance_miles": 55
+  },
+  "major_airport": {
+    "code": "PLN",
+    "name": "Pellston Regional Airport",
+    "lat": 45.5709,
+    "lon": -84.7962,
+    "distance_miles": 17
+  },
+  "static_data": {
+    "crime_score": 8.5,
+    "school_score": 8.2,
+    "real_estate_score": 6.0,
+    "median_home_price": 395000
+  },
+  "collected": {
+    "crime": {
+      "score": 8.5,
+      "raw": {
+        "score": 8.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.2,
+      "raw": {
+        "score": 8.2,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 6.7,
+      "raw": {
+        "airport_code": "PLN",
+        "airport_name": "Pellston Regional Airport",
+        "airport_distance_miles": 17,
+        "airport_score": 10.0,
+        "metro_name": "Traverse City, MI",
+        "metro_population": 15678,
+        "metro_distance_miles": 55,
+        "metro_score": 4.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10.0,
+      "raw": {
+        "population": 5670,
+        "elevation_ft": 681,
+        "region": "Great Lakes",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.8,
+      "raw": {
+        "avg_summer_high_f": 74.9,
+        "avg_winter_low_f": 19.1,
+        "annual_snowfall_inches": 25.2,
+        "annual_sunshine_hours": 2846,
+        "annual_precip_days": 144,
+        "fall_temp_swing_f": 12.3
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 4.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 4.59,
+      "raw": {
+        "median_home_value": 455378,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 6.5,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 3.1,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 0,
+        "parks_nature": 0,
+        "restaurants": 51,
+        "downtown_amenities": 26,
+        "natural_features": 0,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 1,
+          "parks": 2,
+          "restaurants": 8,
+          "downtown": 8.5,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "id": "waynesville_nc",
+  "name": "Waynesville",
+  "state": "NC",
+  "county": "Haywood County",
+  "lat": 35.4887,
+  "lon": -82.9868,
+  "population": 10116,
+  "elevation_ft": 2624,
+  "region": "Blue Ridge / Southern Appalachian",
+  "description": "Waynesville is the county seat of Haywood County and one of the most underrated mountain towns in western North Carolina, with a walkable downtown full of independent shops, galleries, and restaurants at the edge of Great Smoky Mountains National Park. Its charming Main Street hosts a year-round schedule of festivals, including the acclaimed Folkmoot USA international folk dance festival each July. At 2,624 feet, Waynesville enjoys cooler summers than lower-elevation towns and spectacular fall foliage from surrounding hardwood ridges. Blue Ridge Parkway access is minutes away, and the town is positioned perfectly for weekend excursions to both the Smokies and Asheville. The community has a strong local identity, with generational families, active arts organizations, and a genuine mountain culture.",
+  "metro": {
+    "name": "Asheville, NC",
+    "lat": 35.5951,
+    "lon": -82.5515,
+    "population": 94589,
+    "distance_miles": 28
+  },
+  "major_airport": {
+    "code": "AVL",
+    "name": "Asheville Regional Airport",
+    "lat": 35.4362,
+    "lon": -82.5418,
+    "distance_miles": 27
+  },
+  "static_data": {
+    "crime_score": 7.2,
+    "school_score": 7.0,
+    "real_estate_score": 7.5,
+    "median_home_price": 290000
+  },
+  "culture_tags": [
+    "Mountain access",
+    "Arts",
+    "Walkable",
+    "Great Smoky Mountains",
+    "Affordable"
+  ],
+  "collected": {
+    "crime": {
+      "score": 7.2,
+      "raw": {
+        "score": 7.2,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.0,
+      "raw": {
+        "score": 7.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 8.4,
+      "raw": {
+        "airport_code": "AVL",
+        "airport_name": "Asheville Regional Airport",
+        "airport_distance_miles": 27,
+        "airport_score": 9.0,
+        "metro_name": "Asheville, NC",
+        "metro_population": 94589,
+        "metro_distance_miles": 28,
+        "metro_score": 8.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 9.3,
+      "raw": {
+        "population": 10116,
+        "elevation_ft": 2624,
+        "region": "Blue Ridge / Southern Appalachian",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.29,
+      "raw": {
+        "avg_summer_high_f": 80.6,
+        "avg_winter_low_f": 32.0,
+        "annual_snowfall_inches": 4.4,
+        "annual_sunshine_hours": 3387,
+        "annual_precip_days": 134,
+        "fall_temp_swing_f": 20.5
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 5.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 6.06,
+      "raw": {
+        "median_home_value": 346812,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 6.02,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 4,
+          "dining": 10,
+          "services": 1,
+          "recreation": 0,
+          "transit": 0
+        },
+        "within_10min_walk": {
+          "daily_needs": 5,
+          "dining": 11,
+          "services": 2,
+          "recreation": 1,
+          "transit": 0
+        },
+        "within_20min_walk": {
+          "daily_needs": 5,
+          "dining": 11,
+          "services": 2,
+          "recreation": 3,
+          "transit": 0
+        },
+        "category_scores": {
+          "daily_needs": 7.0,
+          "dining": 6.2,
+          "services": 5.5,
+          "recreation": 5.8,
+          "transit": 1.0
+        },
+        "total_nodes_found": 24
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 6.78,
+      "raw": {
+        "historic_sites": 54,
+        "tourism_attractions": 297,
+        "parks_nature": 0,
+        "restaurants": 48,
+        "downtown_amenities": 21,
+        "natural_features": 0,
+        "sports_recreation": 753,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 10,
+          "parks": 2,
+          "restaurants": 6.5,
+          "downtown": 7,
+          "natural": 2
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

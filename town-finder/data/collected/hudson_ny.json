@@ -1,0 +1,179 @@
+{
+  "id": "hudson_ny",
+  "name": "Hudson",
+  "state": "NY",
+  "county": "Columbia County",
+  "lat": 42.2529,
+  "lon": -73.7929,
+  "population": 6134,
+  "elevation_ft": 20,
+  "region": "Upstate New York",
+  "description": "Hudson is one of the most improbable transformations of any American small city — a post-industrial whale and fur trading center that has become one of the most vibrant arts destinations in the Northeast, with Warren Street lined with world-class antique shops, galleries, restaurants, and design studios attracting sophisticated visitors from New York City just two hours south by train. The city's 19th-century commercial architecture is remarkably well-preserved, and the views across the Hudson River to the Catskills are stunning. MASS MoCA and Dia:Beacon are within easy day-trip distance, and the Hudson Valley's farm-to-table food culture is among the finest in the country. The community has attracted a remarkable concentration of artists, writers, architects, and creative professionals who have made Hudson their primary home. Housing, while no longer cheap, remains relatively affordable compared to further south in the Hudson Valley.",
+  "metro": {
+    "name": "Albany, NY",
+    "lat": 42.6526,
+    "lon": -73.7562,
+    "population": 99224,
+    "distance_miles": 30
+  },
+  "major_airport": {
+    "code": "ALB",
+    "name": "Albany International Airport",
+    "lat": 42.7483,
+    "lon": -73.8017,
+    "distance_miles": 30
+  },
+  "static_data": {
+    "crime_score": 6.5,
+    "school_score": 7.0,
+    "real_estate_score": 5.8,
+    "median_home_price": 400000
+  },
+  "culture_tags": [
+    "Arts",
+    "Antiques",
+    "Hudson River",
+    "Creative community",
+    "Historic"
+  ],
+  "collected": {
+    "crime": {
+      "score": 6.5,
+      "raw": {
+        "score": 6.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.0,
+      "raw": {
+        "score": 7.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 8.4,
+      "raw": {
+        "airport_code": "ALB",
+        "airport_name": "Albany International Airport",
+        "airport_distance_miles": 30,
+        "airport_score": 9.0,
+        "metro_name": "Albany, NY",
+        "metro_population": 99224,
+        "metro_distance_miles": 30,
+        "metro_score": 8.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10.0,
+      "raw": {
+        "population": 6134,
+        "elevation_ft": 20,
+        "region": "Upstate New York",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.86,
+      "raw": {
+        "avg_summer_high_f": 82.6,
+        "avg_winter_low_f": 23.4,
+        "annual_snowfall_inches": 13.6,
+        "annual_sunshine_hours": 3006,
+        "annual_precip_days": 127,
+        "fall_temp_swing_f": 16.3
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 5.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 5.07,
+      "raw": {
+        "median_home_value": 420104,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 6.58,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 2,
+          "dining": 2,
+          "services": 3,
+          "recreation": 3,
+          "transit": 0
+        },
+        "within_10min_walk": {
+          "daily_needs": 3,
+          "dining": 7,
+          "services": 4,
+          "recreation": 9,
+          "transit": 2
+        },
+        "within_20min_walk": {
+          "daily_needs": 8,
+          "dining": 10,
+          "services": 5,
+          "recreation": 11,
+          "transit": 3
+        },
+        "category_scores": {
+          "daily_needs": 5.7,
+          "dining": 5.4,
+          "services": 7.7,
+          "recreation": 9.1,
+          "transit": 7.0
+        },
+        "total_nodes_found": 41
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 9.32,
+      "raw": {
+        "historic_sites": 294,
+        "tourism_attractions": 565,
+        "parks_nature": 916,
+        "restaurants": 45,
+        "downtown_amenities": 31,
+        "natural_features": 335,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 10,
+          "parks": 10,
+          "restaurants": 6.5,
+          "downtown": 8.5,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "id": "estes_park_co",
+  "name": "Estes Park",
+  "state": "CO",
+  "county": "Larimer County",
+  "lat": 40.3772,
+  "lon": -105.5217,
+  "population": 6390,
+  "elevation_ft": 7522,
+  "region": "Colorado Front Range",
+  "description": "Estes Park sits at the eastern gateway to Rocky Mountain National Park — the third most visited national park in the United States — and the park's boundaries begin essentially at the edge of town, giving residents immediate access to 415 square miles of alpine wilderness, 60 peaks over 12,000 feet, and resident elk herds that routinely walk through town in the fall rut. The village has a tourism-driven economy with gift shops, restaurants, and hotels, but the permanent community of 6,400 is fiercely proud of its mountain identity and maintains strong community institutions. The Stanley Hotel, which inspired Stephen King's 'The Shining,' sits dramatically above town and hosts year-round events. Estes Park has its own performance arts center, library, and golf course, and the Trail Ridge Road — one of America's highest continuous paved roads — opens a remarkable alpine world each summer. Fort Collins is 35 miles east.",
+  "metro": {
+    "name": "Fort Collins, CO",
+    "lat": 40.5853,
+    "lon": -105.0844,
+    "population": 169810,
+    "distance_miles": 35
+  },
+  "major_airport": {
+    "code": "DEN",
+    "name": "Denver International Airport",
+    "lat": 39.8561,
+    "lon": -104.6737,
+    "distance_miles": 65
+  },
+  "static_data": {
+    "crime_score": 8.5,
+    "school_score": 8.0,
+    "real_estate_score": 4.8,
+    "median_home_price": 520000
+  },
+  "culture_tags": [
+    "National Park gateway",
+    "Mountain access",
+    "Outdoor recreation",
+    "Four seasons",
+    "Elk habitat"
+  ],
+  "collected": {
+    "crime": {
+      "score": 8.5,
+      "raw": {
+        "score": 8.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.0,
+      "raw": {
+        "score": 8.0,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 6.6,
+      "raw": {
+        "airport_code": "DEN",
+        "airport_name": "Denver International Airport",
+        "airport_distance_miles": 65,
+        "airport_score": 4.5,
+        "metro_name": "Fort Collins, CO",
+        "metro_population": 169810,
+        "metro_distance_miles": 35,
+        "metro_score": 8.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 10,
+      "raw": {
+        "population": 6390,
+        "elevation_ft": 7522,
+        "region": "Colorado Front Range",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 7.14,
+      "raw": {
+        "avg_summer_high_f": 73.6,
+        "avg_winter_low_f": 12.9,
+        "annual_snowfall_inches": 39.5,
+        "annual_sunshine_hours": 3768,
+        "annual_precip_days": 135,
+        "fall_temp_swing_f": 24.5
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 6.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 2.34,
+      "raw": {
+        "median_home_value": 665593,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 9.35,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 7,
+          "dining": 27,
+          "services": 2,
+          "recreation": 5,
+          "transit": 5
+        },
+        "within_10min_walk": {
+          "daily_needs": 16,
+          "dining": 33,
+          "services": 7,
+          "recreation": 8,
+          "transit": 14
+        },
+        "within_20min_walk": {
+          "daily_needs": 18,
+          "dining": 33,
+          "services": 7,
+          "recreation": 9,
+          "transit": 17
+        },
+        "category_scores": {
+          "daily_needs": 9.8,
+          "dining": 9.2,
+          "services": 9.2,
+          "recreation": 8.7,
+          "transit": 10.0
+        },
+        "total_nodes_found": 84
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 5.9,
+      "raw": {
+        "historic_sites": 108,
+        "tourism_attractions": 317,
+        "parks_nature": 0,
+        "restaurants": 0,
+        "downtown_amenities": 0,
+        "natural_features": 575,
+        "sports_recreation": 1378,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 10,
+          "parks": 2,
+          "restaurants": 0,
+          "downtown": 0,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

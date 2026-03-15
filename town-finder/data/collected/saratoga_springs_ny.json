@@ -1,0 +1,179 @@
+{
+  "id": "saratoga_springs_ny",
+  "name": "Saratoga Springs",
+  "state": "NY",
+  "county": "Saratoga County",
+  "lat": 43.0834,
+  "lon": -73.7854,
+  "population": 28491,
+  "elevation_ft": 335,
+  "region": "Upstate New York",
+  "description": "Saratoga Springs is one of the great small cities of the American Northeast — a historic spa city whose Victorian architecture, mineral springs, and thoroughbred horse racing tradition give it a distinctive elegance that few towns of its size can match. Broadway (the main street) is lined with boutiques, restaurants, and the legendary Caffè Lena folk music venue, and the Saratoga Race Course transforms the city each summer into the social and sporting capital of upstate New York. The Saratoga Performing Arts Center hosts the Philadelphia Orchestra's summer residency, the New York City Ballet, and major rock and pop concerts in a beautiful outdoor amphitheater in Saratoga Spa State Park. The Adirondacks begin just 30 miles north, and Albany provides full urban services. It's an expensive but extraordinarily rich environment combining culture, history, outdoor recreation, and a vibrant year-round community.",
+  "metro": {
+    "name": "Albany, NY",
+    "lat": 42.6526,
+    "lon": -73.7562,
+    "population": 99224,
+    "distance_miles": 30
+  },
+  "major_airport": {
+    "code": "ALB",
+    "name": "Albany International Airport",
+    "lat": 42.7483,
+    "lon": -73.8017,
+    "distance_miles": 29
+  },
+  "static_data": {
+    "crime_score": 7.5,
+    "school_score": 8.2,
+    "real_estate_score": 5.5,
+    "median_home_price": 440000
+  },
+  "culture_tags": [
+    "Historic",
+    "Horse racing",
+    "Arts",
+    "Spa city",
+    "Adirondack access"
+  ],
+  "collected": {
+    "crime": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 8.2,
+      "raw": {
+        "score": 8.2,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 8.4,
+      "raw": {
+        "airport_code": "ALB",
+        "airport_name": "Albany International Airport",
+        "airport_distance_miles": 29,
+        "airport_score": 9.0,
+        "metro_name": "Albany, NY",
+        "metro_population": 99224,
+        "metro_distance_miles": 30,
+        "metro_score": 8.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 7.5,
+      "raw": {
+        "population": 28491,
+        "elevation_ft": 335,
+        "region": "Upstate New York",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.51,
+      "raw": {
+        "avg_summer_high_f": 80.5,
+        "avg_winter_low_f": 19.0,
+        "annual_snowfall_inches": 18.0,
+        "annual_sunshine_hours": 2979,
+        "annual_precip_days": 134,
+        "fall_temp_swing_f": 16.3
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 5.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 2.89,
+      "raw": {
+        "median_home_value": 610717,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 9.47,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 12,
+          "dining": 38,
+          "services": 3,
+          "recreation": 7,
+          "transit": 3
+        },
+        "within_10min_walk": {
+          "daily_needs": 12,
+          "dining": 45,
+          "services": 6,
+          "recreation": 16,
+          "transit": 11
+        },
+        "within_20min_walk": {
+          "daily_needs": 20,
+          "dining": 46,
+          "services": 10,
+          "recreation": 26,
+          "transit": 13
+        },
+        "category_scores": {
+          "daily_needs": 9.2,
+          "dining": 9.8,
+          "services": 9.0,
+          "recreation": 10.0,
+          "transit": 10.0
+        },
+        "total_nodes_found": 121
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 10,
+      "raw": {
+        "historic_sites": 399,
+        "tourism_attractions": 359,
+        "parks_nature": 871,
+        "restaurants": 134,
+        "downtown_amenities": 88,
+        "natural_features": 219,
+        "sports_recreation": 2150,
+        "component_scores": {
+          "historic": 10,
+          "tourism": 10,
+          "parks": 10,
+          "restaurants": 10,
+          "downtown": 10,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

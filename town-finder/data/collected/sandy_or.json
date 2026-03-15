@@ -1,0 +1,144 @@
+{
+  "id": "sandy_or",
+  "name": "Sandy",
+  "state": "OR",
+  "county": "Clackamas County",
+  "lat": 45.3979,
+  "lon": -122.2618,
+  "population": 11584,
+  "elevation_ft": 1000,
+  "region": "Pacific Northwest",
+  "description": "Mt. Hood gateway community with easy Portland access, surrounded by forests, with a friendly small-town character and outdoor recreation.",
+  "metro": {
+    "name": "Portland, OR",
+    "lat": 45.5231,
+    "lon": -122.6765,
+    "population": 652503,
+    "distance_miles": 25
+  },
+  "major_airport": {
+    "code": "PDX",
+    "name": "Portland International Airport",
+    "lat": 45.5887,
+    "lon": -122.5975,
+    "distance_miles": 27
+  },
+  "static_data": {
+    "crime_score": 7.8,
+    "school_score": 7.5,
+    "real_estate_score": 6.5,
+    "median_home_price": 380000
+  },
+  "collected": {
+    "crime": {
+      "score": 7.8,
+      "raw": {
+        "score": 7.8,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 7.5,
+      "raw": {
+        "score": 7.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 8.1,
+      "raw": {
+        "airport_code": "PDX",
+        "airport_name": "Portland International Airport",
+        "airport_distance_miles": 27,
+        "airport_score": 9.0,
+        "metro_name": "Portland, OR",
+        "metro_population": 652503,
+        "metro_distance_miles": 25,
+        "metro_score": 7.5,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 9.1,
+      "raw": {
+        "population": 11584,
+        "elevation_ft": 1000,
+        "region": "Pacific Northwest",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 8.0,
+      "raw": {
+        "avg_summer_high_f": 77.3,
+        "avg_winter_low_f": 35.2,
+        "annual_snowfall_inches": 16.7,
+        "annual_sunshine_hours": 2890,
+        "annual_precip_days": 164,
+        "fall_temp_swing_f": 17.3
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 7.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 3.88,
+      "raw": {
+        "median_home_value": 511662,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 6.1,
+      "raw": {
+        "osm_amenity_proxy": true
+      },
+      "source": "OSM Overpass (proxy)",
+      "error": "Walk Score API key not configured; using OSM proxy"
+    },
+    "things_to_do": {
+      "score": 3.65,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 803,
+        "parks_nature": 0,
+        "restaurants": 0,
+        "downtown_amenities": 0,
+        "natural_features": 219,
+        "sports_recreation": 0,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 10,
+          "parks": 2,
+          "restaurants": 0,
+          "downtown": 0,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}

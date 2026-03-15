@@ -1,0 +1,179 @@
+{
+  "id": "greeneville_tn",
+  "name": "Greeneville",
+  "state": "TN",
+  "county": "Greene County",
+  "lat": 36.1634,
+  "lon": -82.8318,
+  "population": 15063,
+  "elevation_ft": 1553,
+  "region": "Blue Ridge / Southern Appalachian",
+  "description": "Greeneville is a mid-sized Appalachian town with a strong historical identity as the home of President Andrew Johnson, whose National Historic Site preserves his tailor shop, homestead, and presidential library in the heart of downtown. The surrounding Greene County landscape is a picturesque mix of ridge-and-valley Appalachian terrain, small farms, and access to Cherokee National Forest. Nolichucky River outfitters operate from the area, and the Appalachian Trail crosses Unaka Mountain to the south. The town has a genuine, unhurried character with local diners, a county fair tradition, and a strong farming and manufacturing heritage. Housing costs are exceptionally low, and the Tri-Cities metro's healthcare system and airport are within 45 minutes.",
+  "metro": {
+    "name": "Johnson City, TN",
+    "lat": 36.3134,
+    "lon": -82.3535,
+    "population": 71046,
+    "distance_miles": 38
+  },
+  "major_airport": {
+    "code": "TRI",
+    "name": "Tri-Cities Regional Airport",
+    "lat": 36.4752,
+    "lon": -82.4074,
+    "distance_miles": 45
+  },
+  "static_data": {
+    "crime_score": 6.8,
+    "school_score": 6.5,
+    "real_estate_score": 9.5,
+    "median_home_price": 175000
+  },
+  "culture_tags": [
+    "Historic",
+    "Presidential history",
+    "Affordable",
+    "Appalachian",
+    "Rural character"
+  ],
+  "collected": {
+    "crime": {
+      "score": 6.8,
+      "raw": {
+        "score": 6.8,
+        "scale": "0 (dangerous) to 10 (very safe)",
+        "note": "Based on FBI UCR 2022 data and public safety indices"
+      },
+      "source": "FBI UCR 2022 / AreaVibes (pre-processed)",
+      "error": null
+    },
+    "schools": {
+      "score": 6.5,
+      "raw": {
+        "score": 6.5,
+        "scale": "0 (poor) to 10 (excellent)",
+        "source_detail": "NCES CCD + state report cards",
+        "enhanced_by_api": false
+      },
+      "source": "NCES / State Report Cards (pre-processed)",
+      "error": null
+    },
+    "airports": {
+      "score": 8.0,
+      "raw": {
+        "airport_code": "TRI",
+        "airport_name": "Tri-Cities Regional Airport",
+        "airport_distance_miles": 45,
+        "airport_score": 8.0,
+        "metro_name": "Johnson City, TN",
+        "metro_population": 71046,
+        "metro_distance_miles": 38,
+        "metro_score": 8.0,
+        "weekend_destinations_count": null,
+        "weekend_score": null
+      },
+      "weekend_score": null,
+      "source": "Calculated from candidates.json data",
+      "error": null
+    },
+    "demographics": {
+      "score": 9.1,
+      "raw": {
+        "population": 15063,
+        "elevation_ft": 1553,
+        "region": "Blue Ridge / Southern Appalachian",
+        "census_enhanced": false
+      },
+      "source": "candidates.json",
+      "error": null
+    },
+    "weather": {
+      "score": 6.83,
+      "raw": {
+        "avg_summer_high_f": 85.3,
+        "avg_winter_low_f": 33.0,
+        "annual_snowfall_inches": 3.1,
+        "annual_sunshine_hours": 3322,
+        "annual_precip_days": 138,
+        "fall_temp_swing_f": 20.3
+      },
+      "source": "Open-Meteo Archive API (historical)",
+      "error": null
+    },
+    "healthcare": {
+      "score": 5.5,
+      "raw": {
+        "note": "No hospital data available; estimated from metro size"
+      },
+      "source": "Estimated",
+      "error": "CMS hospital data not available"
+    },
+    "real_estate": {
+      "score": 8.12,
+      "raw": {
+        "median_home_value": 238041,
+        "source": "Zillow ZHVI"
+      },
+      "source": "Zillow Research (ZHVI)",
+      "error": null
+    },
+    "walkability": {
+      "score": 4.62,
+      "raw": {
+        "within_5min_walk": {
+          "daily_needs": 4,
+          "dining": 1,
+          "services": 1,
+          "recreation": 5,
+          "transit": 0
+        },
+        "within_10min_walk": {
+          "daily_needs": 4,
+          "dining": 1,
+          "services": 1,
+          "recreation": 6,
+          "transit": 0
+        },
+        "within_20min_walk": {
+          "daily_needs": 5,
+          "dining": 1,
+          "services": 1,
+          "recreation": 9,
+          "transit": 0
+        },
+        "category_scores": {
+          "daily_needs": 6.3,
+          "dining": 1.0,
+          "services": 4.0,
+          "recreation": 8.7,
+          "transit": 1.0
+        },
+        "total_nodes_found": 17
+      },
+      "source": "OpenStreetMap Overpass API (multi-ring)",
+      "error": null
+    },
+    "things_to_do": {
+      "score": 6.72,
+      "raw": {
+        "historic_sites": 0,
+        "tourism_attractions": 63,
+        "parks_nature": 150,
+        "restaurants": 39,
+        "downtown_amenities": 8,
+        "natural_features": 345,
+        "sports_recreation": 410,
+        "component_scores": {
+          "historic": 1,
+          "tourism": 10,
+          "parks": 10,
+          "restaurants": 6.5,
+          "downtown": 5,
+          "natural": 10
+        }
+      },
+      "source": "OpenStreetMap Overpass API",
+      "error": null
+    }
+  }
+}
